@@ -1,6 +1,6 @@
 {
   "format": "lexico-mazo",
-  "version": 2,
+  "version": 3,
   "deck": {
     "id": "nouns-a1-100-correccion",
     "name": "Alemán · 100 sustantivos_corrección",
@@ -16,9 +16,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Familie",
-      "audio": "audio/tanja-correccion-5c0c4227776695d86a900b9a.mp3",
+      "audio": "audio/tanja-correccion-6d064f20eeb1fe89799c0a62.mp3",
       "plural": "die Familien",
-      "audioPlural": "audio/tanja-correccion-f1a55d3dbf0a02a8600e6d9f.mp3"
+      "audioPlural": "audio/tanja-correccion-81e25e82b4d40ee523323bcd.mp3"
     },
     {
       "id": "noun-a1-01-02-correccion",
@@ -29,9 +29,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Mutter",
-      "audio": "audio/tanja-correccion-a684f7ded98364581976f682.mp3",
+      "audio": "audio/tanja-correccion-563635850005d8ef1ea1a008.mp3",
       "plural": "die Mütter",
-      "audioPlural": "audio/tanja-correccion-bd9af2be37dd7aa933e360e8.mp3"
+      "audioPlural": "audio/tanja-correccion-fff4a2c445b204a5be6ef6cc.mp3"
     },
     {
       "id": "noun-a1-01-03-correccion",
@@ -42,9 +42,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Vater",
-      "audio": "audio/tanja-correccion-2f70c269dc94cdf441150e1e.mp3",
+      "audio": "audio/tanja-correccion-6a35d64e4e4c8ac04bec86e4.mp3",
       "plural": "die Väter",
-      "audioPlural": "audio/tanja-correccion-3c0211e59f24b8ddd1eb5079.mp3"
+      "audioPlural": "audio/tanja-correccion-feaa874d504525b50549f115.mp3"
     },
     {
       "id": "noun-a1-01-04-correccion",
@@ -55,9 +55,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Bruder",
-      "audio": "audio/tanja-correccion-e6dda6d1456e9ab28b674a2d.mp3",
+      "audio": "audio/tanja-correccion-3d5d144e5d0b0efb602efbd2.mp3",
       "plural": "die Brüder",
-      "audioPlural": "audio/tanja-correccion-68382ef23373915c6526f23d.mp3"
+      "audioPlural": "audio/tanja-correccion-6bebdaceb86cc86453e6464e.mp3"
     },
     {
       "id": "noun-a1-01-05-correccion",
@@ -68,9 +68,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Schwester",
-      "audio": "audio/tanja-correccion-6b9bb8f3a1a5119509af88c8.mp3",
+      "audio": "audio/tanja-correccion-e01a7c469706d8e332cb35ab.mp3",
       "plural": "die Schwestern",
-      "audioPlural": "audio/tanja-correccion-51647d2a8ccf92e320b753ad.mp3"
+      "audioPlural": "audio/tanja-correccion-44ba18bea1632a8b4e9d4d19.mp3"
     },
     {
       "id": "noun-a1-01-06-correccion",
@@ -81,9 +81,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Sohn",
-      "audio": "audio/tanja-correccion-d0e50ed238208fd5d2c70ecb.mp3",
+      "audio": "audio/tanja-correccion-7d0b15d27b54f4b7807a98a1.mp3",
       "plural": "die Söhne",
-      "audioPlural": "audio/tanja-correccion-4e4325053063ef6582690a91.mp3"
+      "audioPlural": "audio/tanja-correccion-99e6b474e697abfa4cb16006.mp3"
     },
     {
       "id": "noun-a1-01-07-correccion",
@@ -94,9 +94,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Tochter",
-      "audio": "audio/tanja-correccion-78471cfb70cc0c6fe8dda1ba.mp3",
+      "audio": "audio/tanja-correccion-4e76401831db669eda5d76b2.mp3",
       "plural": "die Töchter",
-      "audioPlural": "audio/tanja-correccion-453eb2902bf3d6448114e523.mp3"
+      "audioPlural": "audio/tanja-correccion-aa4c1e8c98d31338df4d6537.mp3"
     },
     {
       "id": "noun-a1-01-08-correccion",
@@ -107,9 +107,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Großmutter",
-      "audio": "audio/tanja-correccion-712e542a14aac8183acf0634.mp3",
+      "audio": "audio/tanja-correccion-d91e83c8163400b56da6bd63.mp3",
       "plural": "die Großmütter",
-      "audioPlural": "audio/tanja-correccion-94bfb47078e4b9532b22f29e.mp3"
+      "audioPlural": "audio/tanja-correccion-0266702b7bf0ade524f3da39.mp3"
     },
     {
       "id": "noun-a1-01-09-correccion",
@@ -120,9 +120,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Großvater",
-      "audio": "audio/tanja-correccion-c50405119f65e5277806ff7a.mp3",
+      "audio": "audio/tanja-correccion-9d477163e1d76e330d208e71.mp3",
       "plural": "die Großväter",
-      "audioPlural": "audio/tanja-correccion-80e809153870dc5a7e442d50.mp3"
+      "audioPlural": "audio/tanja-correccion-604b622d2776ae507a5c1171.mp3"
     },
     {
       "id": "noun-a1-01-10-correccion",
@@ -133,9 +133,9 @@
       "article": "das",
       "gender": "n",
       "lemma": "Kind",
-      "audio": "audio/tanja-correccion-1bf9a16f327c342b7b1c6a0c.mp3",
+      "audio": "audio/tanja-correccion-ee325174e0bc3a9166f2b4e3.mp3",
       "plural": "die Kinder",
-      "audioPlural": "audio/tanja-correccion-09594b9df4c75a26298856b5.mp3"
+      "audioPlural": "audio/tanja-correccion-123bc16c6b5dbd2544be7283.mp3"
     },
     {
       "id": "noun-a1-02-01-correccion",
@@ -146,9 +146,9 @@
       "article": "das",
       "gender": "n",
       "lemma": "Haus",
-      "audio": "audio/tanja-correccion-e537e289a34f5119d4ab0c30.mp3",
+      "audio": "audio/tanja-correccion-f7ff509387f33398901e021f.mp3",
       "plural": "die Häuser",
-      "audioPlural": "audio/tanja-correccion-767dbc597a1d7b7a519195f2.mp3"
+      "audioPlural": "audio/tanja-correccion-402e7d1f6b5258684142130f.mp3"
     },
     {
       "id": "noun-a1-02-02-correccion",
@@ -159,9 +159,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Wohnung",
-      "audio": "audio/tanja-correccion-e1a2b7aa04d084d0562a29cb.mp3",
+      "audio": "audio/tanja-correccion-4d5f9f2069d9e0be4dcc966f.mp3",
       "plural": "die Wohnungen",
-      "audioPlural": "audio/tanja-correccion-736894d97b23860fed2fa921.mp3"
+      "audioPlural": "audio/tanja-correccion-fefac0276732fb137c3ecbba.mp3"
     },
     {
       "id": "noun-a1-02-03-correccion",
@@ -172,9 +172,9 @@
       "article": "das",
       "gender": "n",
       "lemma": "Zimmer",
-      "audio": "audio/tanja-correccion-f578ef29eaf1515cfd06eb28.mp3",
+      "audio": "audio/tanja-correccion-66ea7f004982d7aba0bcd1bd.mp3",
       "plural": "die Zimmer",
-      "audioPlural": "audio/tanja-correccion-19ae32cf55e15cb56ff6f6d9.mp3"
+      "audioPlural": "audio/tanja-correccion-e0331d0df06ef3dd5e0f2427.mp3"
     },
     {
       "id": "noun-a1-02-04-correccion",
@@ -185,9 +185,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Küche",
-      "audio": "audio/tanja-correccion-c79932037e9ae0d8b49ca0b0.mp3",
+      "audio": "audio/tanja-correccion-4fa90b8c3679712c0d9496e6.mp3",
       "plural": "die Küchen",
-      "audioPlural": "audio/tanja-correccion-61028a313e3c76221c97d177.mp3"
+      "audioPlural": "audio/tanja-correccion-63ace15e68c4b883d1e7a87a.mp3"
     },
     {
       "id": "noun-a1-02-05-correccion",
@@ -198,9 +198,9 @@
       "article": "das",
       "gender": "n",
       "lemma": "Badezimmer",
-      "audio": "audio/tanja-correccion-b4faf8c48e47b254b88f8aed.mp3",
+      "audio": "audio/tanja-correccion-ddf1925dd48eb21bc261c5ef.mp3",
       "plural": "die Badezimmer",
-      "audioPlural": "audio/tanja-correccion-bbd9eb3cb09ad50f776ff46c.mp3"
+      "audioPlural": "audio/tanja-correccion-fead6d14e32639a4643828f5.mp3"
     },
     {
       "id": "noun-a1-02-06-correccion",
@@ -211,9 +211,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Tür",
-      "audio": "audio/tanja-correccion-8044cf2ea37398ccb4ad00bf.mp3",
+      "audio": "audio/tanja-correccion-cc6da23f6c7ff1288adbfd03.mp3",
       "plural": "die Türen",
-      "audioPlural": "audio/tanja-correccion-a9a0569b38f9a162c06bf52f.mp3"
+      "audioPlural": "audio/tanja-correccion-d21ca826ed3b1aee39ed5914.mp3"
     },
     {
       "id": "noun-a1-02-07-correccion",
@@ -224,9 +224,9 @@
       "article": "das",
       "gender": "n",
       "lemma": "Fenster",
-      "audio": "audio/tanja-correccion-e69cbb9a57fd606fa7cb0e92.mp3",
+      "audio": "audio/tanja-correccion-0927f44d0b9737a1ab1d4302.mp3",
       "plural": "die Fenster",
-      "audioPlural": "audio/tanja-correccion-c6cc2d49cffc0cab7eacf725.mp3"
+      "audioPlural": "audio/tanja-correccion-9d1356a3b6c1314f203b7d53.mp3"
     },
     {
       "id": "noun-a1-02-08-correccion",
@@ -237,9 +237,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Tisch",
-      "audio": "audio/tanja-correccion-4f801a6958b7136a19b367d2.mp3",
+      "audio": "audio/tanja-correccion-03a22da1d96781343e6662f8.mp3",
       "plural": "die Tische",
-      "audioPlural": "audio/tanja-correccion-dec7b0f1bba76cd60034b2b4.mp3"
+      "audioPlural": "audio/tanja-correccion-37b23428d7487945af41eca6.mp3"
     },
     {
       "id": "noun-a1-02-09-correccion",
@@ -250,9 +250,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Stuhl",
-      "audio": "audio/tanja-correccion-4fa272d3bcb0fff8d42e74e3.mp3",
+      "audio": "audio/tanja-correccion-5b9cf1470adf1785adfc3ca6.mp3",
       "plural": "die Stühle",
-      "audioPlural": "audio/tanja-correccion-4fa85eeecc82a2784921e21f.mp3"
+      "audioPlural": "audio/tanja-correccion-ddff899e58db2ac7e1232f5a.mp3"
     },
     {
       "id": "noun-a1-02-10-correccion",
@@ -263,9 +263,9 @@
       "article": "das",
       "gender": "n",
       "lemma": "Bett",
-      "audio": "audio/tanja-correccion-201d140cdf542f3b0179c06f.mp3",
+      "audio": "audio/tanja-correccion-c9c946bf9a9c6b9c695102e4.mp3",
       "plural": "die Betten",
-      "audioPlural": "audio/tanja-correccion-ff3b334b53919ee8aa8d0476.mp3"
+      "audioPlural": "audio/tanja-correccion-3728ff7f7998060df0d6ac49.mp3"
     },
     {
       "id": "noun-a1-03-01-correccion",
@@ -276,9 +276,9 @@
       "article": "das",
       "gender": "n",
       "lemma": "Brot",
-      "audio": "audio/tanja-correccion-6643f2f410cea7dc1c0b2301.mp3",
+      "audio": "audio/tanja-correccion-4993d4a086d68dd8a5061baf.mp3",
       "plural": "die Brote",
-      "audioPlural": "audio/tanja-correccion-fc039e60df8fabb1380e5351.mp3"
+      "audioPlural": "audio/tanja-correccion-95a4b100a98113717c1fa041.mp3"
     },
     {
       "id": "noun-a1-03-02-correccion",
@@ -289,7 +289,7 @@
       "article": "der",
       "gender": "m",
       "lemma": "Reis",
-      "audio": "audio/tanja-correccion-185e23dc6d5a646c66ef339d.mp3"
+      "audio": "audio/tanja-correccion-cad376e2595e5914b773fdf2.mp3"
     },
     {
       "id": "noun-a1-03-03-correccion",
@@ -300,7 +300,7 @@
       "article": "der",
       "gender": "m",
       "lemma": "Käse",
-      "audio": "audio/tanja-correccion-923a2b14be5ca8a15ad04f2e.mp3"
+      "audio": "audio/tanja-correccion-58930c592410d5c380780549.mp3"
     },
     {
       "id": "noun-a1-03-04-correccion",
@@ -311,9 +311,9 @@
       "article": "das",
       "gender": "n",
       "lemma": "Ei",
-      "audio": "audio/tanja-correccion-f7d7725651c7dcfb211d4227.mp3",
+      "audio": "audio/tanja-correccion-b60faa4142808f27bb09b8f2.mp3",
       "plural": "die Eier",
-      "audioPlural": "audio/tanja-correccion-df250f9545ea81aa45411e92.mp3"
+      "audioPlural": "audio/tanja-correccion-98344c34760f93a54fe750a5.mp3"
     },
     {
       "id": "noun-a1-03-05-correccion",
@@ -324,9 +324,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Apfel",
-      "audio": "audio/tanja-correccion-ffb93ae3703c904b6a8fa29c.mp3",
+      "audio": "audio/tanja-correccion-c786d7e37cc3bea2eae5b299.mp3",
       "plural": "die Äpfel",
-      "audioPlural": "audio/tanja-correccion-ec4b6614484cae4d30cc9b5f.mp3"
+      "audioPlural": "audio/tanja-correccion-e78a8fccb58719dc4ab87a96.mp3"
     },
     {
       "id": "noun-a1-03-06-correccion",
@@ -337,9 +337,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Banane",
-      "audio": "audio/tanja-correccion-f1f1e94ad0632cc5df3d581f.mp3",
+      "audio": "audio/tanja-correccion-f406a7d25b27f91509eeb2db.mp3",
       "plural": "die Bananen",
-      "audioPlural": "audio/tanja-correccion-5ecaf6ce803cb9a649b30532.mp3"
+      "audioPlural": "audio/tanja-correccion-138917177cdec3fd0e24e648.mp3"
     },
     {
       "id": "noun-a1-03-07-correccion",
@@ -350,9 +350,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Kartoffel",
-      "audio": "audio/tanja-correccion-b6bddbba0ac3597d7a6a82e0.mp3",
+      "audio": "audio/tanja-correccion-c50f8620a27980f54ac148e1.mp3",
       "plural": "die Kartoffeln",
-      "audioPlural": "audio/tanja-correccion-4789925564e793ebfeb2f275.mp3"
+      "audioPlural": "audio/tanja-correccion-47f3f2beb7c62350e76d82df.mp3"
     },
     {
       "id": "noun-a1-03-08-correccion",
@@ -363,9 +363,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Tomate",
-      "audio": "audio/tanja-correccion-f91c59619f59663303cd12a7.mp3",
+      "audio": "audio/tanja-correccion-ca078825a37a4a5409a15480.mp3",
       "plural": "die Tomaten",
-      "audioPlural": "audio/tanja-correccion-a43d44af11ce3aa8dd6da302.mp3"
+      "audioPlural": "audio/tanja-correccion-894ab885df79695b47a60baf.mp3"
     },
     {
       "id": "noun-a1-03-09-correccion",
@@ -376,9 +376,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Fisch",
-      "audio": "audio/tanja-correccion-31fa197389b571285c0f3a66.mp3",
+      "audio": "audio/tanja-correccion-0b070267c8d6966c89219efe.mp3",
       "plural": "die Fische",
-      "audioPlural": "audio/tanja-correccion-1d58d50e4b92dc76536dc9ba.mp3"
+      "audioPlural": "audio/tanja-correccion-dd37070fb1807ec0cc245f7e.mp3"
     },
     {
       "id": "noun-a1-03-10-correccion",
@@ -389,7 +389,7 @@
       "article": "das",
       "gender": "n",
       "lemma": "Fleisch",
-      "audio": "audio/tanja-correccion-2c69f888ece6db63e25e13cb.mp3"
+      "audio": "audio/tanja-correccion-64e69caa647f0fc6c288af82.mp3"
     },
     {
       "id": "noun-a1-04-01-correccion",
@@ -400,7 +400,7 @@
       "article": "das",
       "gender": "n",
       "lemma": "Wasser",
-      "audio": "audio/tanja-correccion-65120e5d301866e4cfe22ded.mp3"
+      "audio": "audio/tanja-correccion-4ee53c21d2efb76b765c4cb7.mp3"
     },
     {
       "id": "noun-a1-04-02-correccion",
@@ -411,7 +411,7 @@
       "article": "die",
       "gender": "f",
       "lemma": "Milch",
-      "audio": "audio/tanja-correccion-37b8826bedd45ded7bd03152.mp3"
+      "audio": "audio/tanja-correccion-f63b907cab10f304289c0882.mp3"
     },
     {
       "id": "noun-a1-04-03-correccion",
@@ -422,9 +422,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Kaffee",
-      "audio": "audio/tanja-correccion-50b3e3d5d6ecb37db423044d.mp3",
+      "audio": "audio/tanja-correccion-44695218724e7f2fa659227b.mp3",
       "plural": "die Kaffees",
-      "audioPlural": "audio/tanja-correccion-c193a5a799ba1d573bcac9ac.mp3"
+      "audioPlural": "audio/tanja-correccion-b72eee0a16e016e84cafa9b8.mp3"
     },
     {
       "id": "noun-a1-04-04-correccion",
@@ -435,9 +435,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Tee",
-      "audio": "audio/tanja-correccion-2eb4ea5c4d3b416a03408fd5.mp3",
+      "audio": "audio/tanja-correccion-e8f9d068082a7d78e0f12536.mp3",
       "plural": "die Tees",
-      "audioPlural": "audio/tanja-correccion-867295dcbab761047aff09cd.mp3"
+      "audioPlural": "audio/tanja-correccion-695280a5a2bf17d067a9259e.mp3"
     },
     {
       "id": "noun-a1-04-05-correccion",
@@ -448,9 +448,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Saft",
-      "audio": "audio/tanja-correccion-b598e73e3e6679cd5a2e98d1.mp3",
+      "audio": "audio/tanja-correccion-4b6b2d834e38874c63a6d4ac.mp3",
       "plural": "die Säfte",
-      "audioPlural": "audio/tanja-correccion-2f1b45cd3468655312e035b7.mp3"
+      "audioPlural": "audio/tanja-correccion-2050ea2efac73414f387a6e0.mp3"
     },
     {
       "id": "noun-a1-04-06-correccion",
@@ -461,9 +461,9 @@
       "article": "das",
       "gender": "n",
       "lemma": "Bier",
-      "audio": "audio/tanja-correccion-64fd5a8dc11254e561bf85ea.mp3",
+      "audio": "audio/tanja-correccion-ee8b20cb2efa6302e3a270b3.mp3",
       "plural": "die Biere",
-      "audioPlural": "audio/tanja-correccion-ef8e9106f5d60e2b23cf40ee.mp3"
+      "audioPlural": "audio/tanja-correccion-0b9c0ac33c3544e91562ee60.mp3"
     },
     {
       "id": "noun-a1-04-07-correccion",
@@ -474,9 +474,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Wein",
-      "audio": "audio/tanja-correccion-7daa8df85075e640445c4d7a.mp3",
+      "audio": "audio/tanja-correccion-ec09d3e56a4b53475b78a08c.mp3",
       "plural": "die Weine",
-      "audioPlural": "audio/tanja-correccion-daab57b3a2453d98bc2f7b8b.mp3"
+      "audioPlural": "audio/tanja-correccion-20bcfab227b99c27ad67486c.mp3"
     },
     {
       "id": "noun-a1-04-08-correccion",
@@ -487,9 +487,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Limonade",
-      "audio": "audio/tanja-correccion-94b8d017b2fd50b79955e5c2.mp3",
+      "audio": "audio/tanja-correccion-dffb0482378983d070874920.mp3",
       "plural": "die Limonaden",
-      "audioPlural": "audio/tanja-correccion-73fa2417e5ffde592e426b0e.mp3"
+      "audioPlural": "audio/tanja-correccion-30eea1e9d74f1c8af34bf39c.mp3"
     },
     {
       "id": "noun-a1-04-09-correccion",
@@ -500,9 +500,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Cola",
-      "audio": "audio/tanja-correccion-0ae164383c64a662c4dcfd3b.mp3",
+      "audio": "audio/tanja-correccion-627e3acb35ede7f3e7e16bd2.mp3",
       "plural": "die Colas",
-      "audioPlural": "audio/tanja-correccion-11d7ab889dccd484a66df29e.mp3"
+      "audioPlural": "audio/tanja-correccion-f897471aaa70596621997d99.mp3"
     },
     {
       "id": "noun-a1-04-10-correccion",
@@ -513,9 +513,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Kakao",
-      "audio": "audio/tanja-correccion-bffe2a734fd6831aca01cf59.mp3",
+      "audio": "audio/tanja-correccion-ce57c51e55a122ea700c5380.mp3",
       "plural": "die Kakaos",
-      "audioPlural": "audio/tanja-correccion-3fc6244d85e6252df43e42ed.mp3"
+      "audioPlural": "audio/tanja-correccion-8b1a4ec90c7726fc8c715746.mp3"
     },
     {
       "id": "noun-a1-05-01-correccion",
@@ -526,9 +526,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Kopf",
-      "audio": "audio/tanja-correccion-0c892ef18b20c5cb806a6672.mp3",
+      "audio": "audio/tanja-correccion-93255fcbda6ff3566f2added.mp3",
       "plural": "die Köpfe",
-      "audioPlural": "audio/tanja-correccion-aee9235b0fd30fe6746c6bb2.mp3"
+      "audioPlural": "audio/tanja-correccion-a0b57c1685b6c0b82a7c90e8.mp3"
     },
     {
       "id": "noun-a1-05-02-correccion",
@@ -539,9 +539,9 @@
       "article": "das",
       "gender": "n",
       "lemma": "Gesicht",
-      "audio": "audio/tanja-correccion-f8d3bdda23083820ea6248a5.mp3",
+      "audio": "audio/tanja-correccion-06e114f608dbf7734ba244c7.mp3",
       "plural": "die Gesichter",
-      "audioPlural": "audio/tanja-correccion-cd357e0276054d18e1b9d27c.mp3"
+      "audioPlural": "audio/tanja-correccion-da26743ca608b679955e0230.mp3"
     },
     {
       "id": "noun-a1-05-03-correccion",
@@ -552,9 +552,9 @@
       "article": "das",
       "gender": "n",
       "lemma": "Auge",
-      "audio": "audio/tanja-correccion-16d2c2fd1cf3bd6f0d78c3b9.mp3",
+      "audio": "audio/tanja-correccion-8f68bf9079422dd708d629a6.mp3",
       "plural": "die Augen",
-      "audioPlural": "audio/tanja-correccion-a4269c5f1bb54b7b489a44c7.mp3"
+      "audioPlural": "audio/tanja-correccion-aa39e80ba314e9412f29c90b.mp3"
     },
     {
       "id": "noun-a1-05-04-correccion",
@@ -565,9 +565,9 @@
       "article": "das",
       "gender": "n",
       "lemma": "Ohr",
-      "audio": "audio/tanja-correccion-0a7b2badd352f4898b7cc33a.mp3",
+      "audio": "audio/tanja-correccion-8dddb7b524057e707216fe61.mp3",
       "plural": "die Ohren",
-      "audioPlural": "audio/tanja-correccion-add3360d24a87eb752802ccd.mp3"
+      "audioPlural": "audio/tanja-correccion-0ed91f0abc4ff38b2673b499.mp3"
     },
     {
       "id": "noun-a1-05-05-correccion",
@@ -578,9 +578,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Nase",
-      "audio": "audio/tanja-correccion-8c83baf28842c47e2bfa918d.mp3",
+      "audio": "audio/tanja-correccion-6f7173c5d6f317ee9d13999a.mp3",
       "plural": "die Nasen",
-      "audioPlural": "audio/tanja-correccion-1c942efb6b8f2c7ba11d968a.mp3"
+      "audioPlural": "audio/tanja-correccion-0b54a0182c9a803db66189a2.mp3"
     },
     {
       "id": "noun-a1-05-06-correccion",
@@ -591,9 +591,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Mund",
-      "audio": "audio/tanja-correccion-d9f8dd0e53af1a70e0444706.mp3",
+      "audio": "audio/tanja-correccion-9c2c55510413d7d56c5db95e.mp3",
       "plural": "die Münder",
-      "audioPlural": "audio/tanja-correccion-a94a3c95233a26d021916d49.mp3"
+      "audioPlural": "audio/tanja-correccion-797c7e7984134efc5c002c56.mp3"
     },
     {
       "id": "noun-a1-05-07-correccion",
@@ -604,9 +604,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Arm",
-      "audio": "audio/tanja-correccion-ffec361fd651430d9b07dc79.mp3",
+      "audio": "audio/tanja-correccion-a5cbd82c485fc5f6c54b6433.mp3",
       "plural": "die Arme",
-      "audioPlural": "audio/tanja-correccion-966ed522d7d036072d834a36.mp3"
+      "audioPlural": "audio/tanja-correccion-82d09b0284c3166dbf748413.mp3"
     },
     {
       "id": "noun-a1-05-08-correccion",
@@ -617,9 +617,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Hand",
-      "audio": "audio/tanja-correccion-c86f4bd06f2a97cbaa2a08a1.mp3",
+      "audio": "audio/tanja-correccion-2091c66a31c86b07785e730e.mp3",
       "plural": "die Hände",
-      "audioPlural": "audio/tanja-correccion-3ea4f29dfd5f28ee1c7fac63.mp3"
+      "audioPlural": "audio/tanja-correccion-62e6bbafb87aee38967720dc.mp3"
     },
     {
       "id": "noun-a1-05-09-correccion",
@@ -630,9 +630,9 @@
       "article": "das",
       "gender": "n",
       "lemma": "Bein",
-      "audio": "audio/tanja-correccion-557316d6057d0434055ec59e.mp3",
+      "audio": "audio/tanja-correccion-a1337f30a72c118b1c55bdb6.mp3",
       "plural": "die Beine",
-      "audioPlural": "audio/tanja-correccion-94c2f243bff1d14de3ffc711.mp3"
+      "audioPlural": "audio/tanja-correccion-54dc505d897b8d66c24059db.mp3"
     },
     {
       "id": "noun-a1-05-10-correccion",
@@ -643,9 +643,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Fuß",
-      "audio": "audio/tanja-correccion-af03a3f0d76e155809ce0361.mp3",
+      "audio": "audio/tanja-correccion-6eb8ca21f27df434d909bb61.mp3",
       "plural": "die Füße",
-      "audioPlural": "audio/tanja-correccion-946628936887cb874a20d2a7.mp3"
+      "audioPlural": "audio/tanja-correccion-9098a55a28dfb1f9686917b0.mp3"
     },
     {
       "id": "noun-a1-06-01-correccion",
@@ -656,9 +656,9 @@
       "article": "das",
       "gender": "n",
       "lemma": "Hemd",
-      "audio": "audio/tanja-correccion-be2d6d4cb8d932267e2f8d4c.mp3",
+      "audio": "audio/tanja-correccion-ddb16306030594ae988a1497.mp3",
       "plural": "die Hemden",
-      "audioPlural": "audio/tanja-correccion-d5140ce1027c7dd97cd94d90.mp3"
+      "audioPlural": "audio/tanja-correccion-eb919eab67128ea0b4fe935c.mp3"
     },
     {
       "id": "noun-a1-06-02-correccion",
@@ -669,9 +669,9 @@
       "article": "das",
       "gender": "n",
       "lemma": "T-Shirt",
-      "audio": "audio/tanja-correccion-1d4b3b3c9d8a46a2044efb6c.mp3",
+      "audio": "audio/tanja-correccion-6ead4410cf0baaae409b1080.mp3",
       "plural": "die T-Shirts",
-      "audioPlural": "audio/tanja-correccion-cd714a7ddc918cd9c5f357d1.mp3"
+      "audioPlural": "audio/tanja-correccion-b4351fe15f6daa399129505f.mp3"
     },
     {
       "id": "noun-a1-06-03-correccion",
@@ -682,9 +682,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Hose",
-      "audio": "audio/tanja-correccion-8c7832c4846d60d8f22d4870.mp3",
+      "audio": "audio/tanja-correccion-77db2ad9413a52477e7c8cff.mp3",
       "plural": "die Hosen",
-      "audioPlural": "audio/tanja-correccion-15e98c814a70ae2f16ae92b7.mp3"
+      "audioPlural": "audio/tanja-correccion-1f8704c138dbea017e8c5a21.mp3"
     },
     {
       "id": "noun-a1-06-04-correccion",
@@ -695,9 +695,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Pullover",
-      "audio": "audio/tanja-correccion-ba2c3f3d4bb40a6344535a35.mp3",
+      "audio": "audio/tanja-correccion-8f15c1487e075efdbdb9fbab.mp3",
       "plural": "die Pullover",
-      "audioPlural": "audio/tanja-correccion-087595ab9856da3278423c01.mp3"
+      "audioPlural": "audio/tanja-correccion-66ec834478eaf95f809407cb.mp3"
     },
     {
       "id": "noun-a1-06-05-correccion",
@@ -708,9 +708,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Jacke",
-      "audio": "audio/tanja-correccion-b7894c7d6542db504a31c0c2.mp3",
+      "audio": "audio/tanja-correccion-3c15be71eeee470c84138dff.mp3",
       "plural": "die Jacken",
-      "audioPlural": "audio/tanja-correccion-e19c1f836170c97e67f9d4cd.mp3"
+      "audioPlural": "audio/tanja-correccion-dc745000edcf5bb99538a630.mp3"
     },
     {
       "id": "noun-a1-06-06-correccion",
@@ -721,9 +721,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Mantel",
-      "audio": "audio/tanja-correccion-f06828123bf65c9f1c4f6144.mp3",
+      "audio": "audio/tanja-correccion-2e37eb66c19ac46135e958cb.mp3",
       "plural": "die Mäntel",
-      "audioPlural": "audio/tanja-correccion-b5593c7cee5adf91a1e3c832.mp3"
+      "audioPlural": "audio/tanja-correccion-1c804392dd344f30585a8c7f.mp3"
     },
     {
       "id": "noun-a1-06-07-correccion",
@@ -734,9 +734,9 @@
       "article": "das",
       "gender": "n",
       "lemma": "Kleid",
-      "audio": "audio/tanja-correccion-c5acfae3ff25a1070de0ee26.mp3",
+      "audio": "audio/tanja-correccion-f1bd9d862128f39e058e7383.mp3",
       "plural": "die Kleider",
-      "audioPlural": "audio/tanja-correccion-789e936aa5150222ec104b87.mp3"
+      "audioPlural": "audio/tanja-correccion-48d7bd3ae6399b5fa55cffdc.mp3"
     },
     {
       "id": "noun-a1-06-08-correccion",
@@ -747,9 +747,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Rock",
-      "audio": "audio/tanja-correccion-2ffafc1a6f578299ef50cf02.mp3",
+      "audio": "audio/tanja-correccion-560b58a2107997572fae4aa6.mp3",
       "plural": "die Röcke",
-      "audioPlural": "audio/tanja-correccion-e32aaf7410aedddeaa356319.mp3"
+      "audioPlural": "audio/tanja-correccion-8bced7ca4cd350107d7af447.mp3"
     },
     {
       "id": "noun-a1-06-09-correccion",
@@ -760,9 +760,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Schuh",
-      "audio": "audio/tanja-correccion-effd3597334fc463e7e44cf2.mp3",
+      "audio": "audio/tanja-correccion-ee9ccbf6a72796da5d14d6c4.mp3",
       "plural": "die Schuhe",
-      "audioPlural": "audio/tanja-correccion-40ea8fd3fc7b548ab9c67862.mp3"
+      "audioPlural": "audio/tanja-correccion-bfe8b002c9927a7c57c867c8.mp3"
     },
     {
       "id": "noun-a1-06-10-correccion",
@@ -773,9 +773,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Socke",
-      "audio": "audio/tanja-correccion-62207b58c30421e848ae5836.mp3",
+      "audio": "audio/tanja-correccion-1f1c883fff96c4bb445cb0bc.mp3",
       "plural": "die Socken",
-      "audioPlural": "audio/tanja-correccion-6a120a8896fe8d0f26db1658.mp3"
+      "audioPlural": "audio/tanja-correccion-2574270338fc8a6488b2736a.mp3"
     },
     {
       "id": "noun-a1-07-01-correccion",
@@ -786,9 +786,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Stadt",
-      "audio": "audio/tanja-correccion-bf545abb127cdcd91a0d7fe9.mp3",
+      "audio": "audio/tanja-correccion-73883b52a1074a508d925354.mp3",
       "plural": "die Städte",
-      "audioPlural": "audio/tanja-correccion-e7f847f603dd321e1465f274.mp3"
+      "audioPlural": "audio/tanja-correccion-39ddb9be82c56a3c9f50d23e.mp3"
     },
     {
       "id": "noun-a1-07-02-correccion",
@@ -799,9 +799,9 @@
       "article": "das",
       "gender": "n",
       "lemma": "Dorf",
-      "audio": "audio/tanja-correccion-c23182f8e039bd40a8c0cf5e.mp3",
+      "audio": "audio/tanja-correccion-3e545c4f47cc9de31f9b4f95.mp3",
       "plural": "die Dörfer",
-      "audioPlural": "audio/tanja-correccion-9a8c150418d65f4b04b4cdc8.mp3"
+      "audioPlural": "audio/tanja-correccion-05148f11616f13af164b0c28.mp3"
     },
     {
       "id": "noun-a1-07-03-correccion",
@@ -812,9 +812,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Straße",
-      "audio": "audio/tanja-correccion-0c05438d17a67b70b3840474.mp3",
+      "audio": "audio/tanja-correccion-28983ba54aa1d2a836f0cb40.mp3",
       "plural": "die Straßen",
-      "audioPlural": "audio/tanja-correccion-f68cbdabf3003196459f3dcb.mp3"
+      "audioPlural": "audio/tanja-correccion-d24d8c8f1578bb5f8cbceba5.mp3"
     },
     {
       "id": "noun-a1-07-04-correccion",
@@ -825,9 +825,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Platz",
-      "audio": "audio/tanja-correccion-4956acd4dc782c38c8125074.mp3",
+      "audio": "audio/tanja-correccion-1f68ad5de245f4f2bd7c9a1b.mp3",
       "plural": "die Plätze",
-      "audioPlural": "audio/tanja-correccion-40cef149a36be4daab3fe0d1.mp3"
+      "audioPlural": "audio/tanja-correccion-535d8eac049b0172e7850caa.mp3"
     },
     {
       "id": "noun-a1-07-05-correccion",
@@ -838,9 +838,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Park",
-      "audio": "audio/tanja-correccion-cf6166a7f4479becc0f266b7.mp3",
+      "audio": "audio/tanja-correccion-77ebc61195cbf0ffb2f687cb.mp3",
       "plural": "die Parks",
-      "audioPlural": "audio/tanja-correccion-7ab7471915db6ca21e12d834.mp3"
+      "audioPlural": "audio/tanja-correccion-5652ceb79f087e7f2b0f9a20.mp3"
     },
     {
       "id": "noun-a1-07-06-correccion",
@@ -851,9 +851,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Supermarkt",
-      "audio": "audio/tanja-correccion-2b3632e12ff9311abf8e4d83.mp3",
+      "audio": "audio/tanja-correccion-120587a77010ae5981ec80f0.mp3",
       "plural": "die Supermärkte",
-      "audioPlural": "audio/tanja-correccion-bc531488d571ce29a64a9885.mp3"
+      "audioPlural": "audio/tanja-correccion-749e87fbc06e1e4d716cdf80.mp3"
     },
     {
       "id": "noun-a1-07-07-correccion",
@@ -864,9 +864,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Apotheke",
-      "audio": "audio/tanja-correccion-6515a708b173313b192b6316.mp3",
+      "audio": "audio/tanja-correccion-6b5fd03ab992dc28d44530ca.mp3",
       "plural": "die Apotheken",
-      "audioPlural": "audio/tanja-correccion-c922b97ee6754e440b39120d.mp3"
+      "audioPlural": "audio/tanja-correccion-a8228a02d57638065c986fff.mp3"
     },
     {
       "id": "noun-a1-07-08-correccion",
@@ -877,9 +877,9 @@
       "article": "das",
       "gender": "n",
       "lemma": "Krankenhaus",
-      "audio": "audio/tanja-correccion-4c17066bd2e5ed1a2591027c.mp3",
+      "audio": "audio/tanja-correccion-5f8f969fff650ed7742bd582.mp3",
       "plural": "die Krankenhäuser",
-      "audioPlural": "audio/tanja-correccion-f55729d55372b80405c8c1a6.mp3"
+      "audioPlural": "audio/tanja-correccion-140833cf6f692571542d39b2.mp3"
     },
     {
       "id": "noun-a1-07-09-correccion",
@@ -890,9 +890,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Bank",
-      "audio": "audio/tanja-correccion-4fad6564a7b06d66adfde7a4.mp3",
+      "audio": "audio/tanja-correccion-12c21b8d43070a34598f6769.mp3",
       "plural": "die Banken",
-      "audioPlural": "audio/tanja-correccion-7b5d9e7ba7760823f6340cf6.mp3"
+      "audioPlural": "audio/tanja-correccion-df8804962ea73e5e3bc17cd1.mp3"
     },
     {
       "id": "noun-a1-07-10-correccion",
@@ -903,9 +903,9 @@
       "article": "das",
       "gender": "n",
       "lemma": "Restaurant",
-      "audio": "audio/tanja-correccion-36c43db873bddfdb3ad4907e.mp3",
+      "audio": "audio/tanja-correccion-e38c7d98994b1e23e3f2a762.mp3",
       "plural": "die Restaurants",
-      "audioPlural": "audio/tanja-correccion-fd7f9769751811a598084689.mp3"
+      "audioPlural": "audio/tanja-correccion-0ff7822afce9129699bb22df.mp3"
     },
     {
       "id": "noun-a1-08-01-correccion",
@@ -916,9 +916,9 @@
       "article": "das",
       "gender": "n",
       "lemma": "Auto",
-      "audio": "audio/tanja-correccion-b8460049fb0b5b667303ffdf.mp3",
+      "audio": "audio/tanja-correccion-5b75eb9fc0ea60f1e5569fe1.mp3",
       "plural": "die Autos",
-      "audioPlural": "audio/tanja-correccion-1bdfaaf04008c174cdd4d793.mp3"
+      "audioPlural": "audio/tanja-correccion-0d5e94f792372860ead90fe6.mp3"
     },
     {
       "id": "noun-a1-08-02-correccion",
@@ -929,9 +929,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Bus",
-      "audio": "audio/tanja-correccion-fb3e25f5e2e7c97649f4080b.mp3",
+      "audio": "audio/tanja-correccion-3d16c4520ca899388481168d.mp3",
       "plural": "die Busse",
-      "audioPlural": "audio/tanja-correccion-f08882d18e04e3d261007963.mp3"
+      "audioPlural": "audio/tanja-correccion-164557e9409a993993043959.mp3"
     },
     {
       "id": "noun-a1-08-03-correccion",
@@ -942,9 +942,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Zug",
-      "audio": "audio/tanja-correccion-622a3c8f375789592c64175a.mp3",
+      "audio": "audio/tanja-correccion-9ef61891f76b5f4a449b6c52.mp3",
       "plural": "die Züge",
-      "audioPlural": "audio/tanja-correccion-fb9a1c68c2aa5e2a43d286a6.mp3"
+      "audioPlural": "audio/tanja-correccion-7e5265da1af03d7122f48ba8.mp3"
     },
     {
       "id": "noun-a1-08-04-correccion",
@@ -955,9 +955,9 @@
       "article": "das",
       "gender": "n",
       "lemma": "Fahrrad",
-      "audio": "audio/tanja-correccion-e1f80c7835a8ad8a68b0b3d3.mp3",
+      "audio": "audio/tanja-correccion-af786ea403e10e2efe179ad8.mp3",
       "plural": "die Fahrräder",
-      "audioPlural": "audio/tanja-correccion-f9e610085fbbccc6f1de5bd4.mp3"
+      "audioPlural": "audio/tanja-correccion-1388d66023f99c794adf9b12.mp3"
     },
     {
       "id": "noun-a1-08-05-correccion",
@@ -968,9 +968,9 @@
       "article": "das",
       "gender": "n",
       "lemma": "Motorrad",
-      "audio": "audio/tanja-correccion-96f3a37e2058345b101efd72.mp3",
+      "audio": "audio/tanja-correccion-f74ec72c860b247e1cb57aea.mp3",
       "plural": "die Motorräder",
-      "audioPlural": "audio/tanja-correccion-03bc1bf884c3680e13c355b9.mp3"
+      "audioPlural": "audio/tanja-correccion-d3e2c67955f1699651629438.mp3"
     },
     {
       "id": "noun-a1-08-06-correccion",
@@ -981,9 +981,9 @@
       "article": "das",
       "gender": "n",
       "lemma": "Flugzeug",
-      "audio": "audio/tanja-correccion-267c1070286c7e57962a3f85.mp3",
+      "audio": "audio/tanja-correccion-d01c7176c69cec39215cc400.mp3",
       "plural": "die Flugzeuge",
-      "audioPlural": "audio/tanja-correccion-fa762f756c8ae181fb0c04b2.mp3"
+      "audioPlural": "audio/tanja-correccion-b44327140f15f41c83d92972.mp3"
     },
     {
       "id": "noun-a1-08-07-correccion",
@@ -994,9 +994,9 @@
       "article": "das",
       "gender": "n",
       "lemma": "Schiff",
-      "audio": "audio/tanja-correccion-0eaefdd20969ebbe2c91b7ec.mp3",
+      "audio": "audio/tanja-correccion-8ca612fb6bafd04be4a4a940.mp3",
       "plural": "die Schiffe",
-      "audioPlural": "audio/tanja-correccion-8ebf0c0fff5e692e9c6446e8.mp3"
+      "audioPlural": "audio/tanja-correccion-2dbc6dd90ad3fa8ff7f51d3f.mp3"
     },
     {
       "id": "noun-a1-08-08-correccion",
@@ -1007,9 +1007,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Bahnhof",
-      "audio": "audio/tanja-correccion-c9daa2847c88f97416d6510c.mp3",
+      "audio": "audio/tanja-correccion-532dc192a63b44d47ee32d9e.mp3",
       "plural": "die Bahnhöfe",
-      "audioPlural": "audio/tanja-correccion-ba16e49f0ed73256c6d3cfaf.mp3"
+      "audioPlural": "audio/tanja-correccion-cde88dc02c8e8dea7ed6b95c.mp3"
     },
     {
       "id": "noun-a1-08-09-correccion",
@@ -1020,9 +1020,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Flughafen",
-      "audio": "audio/tanja-correccion-c043e33ec85c4506628e8b78.mp3",
+      "audio": "audio/tanja-correccion-d1a4a00c74ede1ddb8e298cc.mp3",
       "plural": "die Flughäfen",
-      "audioPlural": "audio/tanja-correccion-143a1b5ea24bf9490e638d36.mp3"
+      "audioPlural": "audio/tanja-correccion-10148aca183d6e4221c3ea5e.mp3"
     },
     {
       "id": "noun-a1-08-10-correccion",
@@ -1033,9 +1033,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Fahrkarte",
-      "audio": "audio/tanja-correccion-a686f51d062d36cab1e09fb9.mp3",
+      "audio": "audio/tanja-correccion-ceffd01d8e4a3cac47b96e5d.mp3",
       "plural": "die Fahrkarten",
-      "audioPlural": "audio/tanja-correccion-b2ac5a4b7b50cfffa63d2080.mp3"
+      "audioPlural": "audio/tanja-correccion-fe646db65093e217dfc734c8.mp3"
     },
     {
       "id": "noun-a1-09-01-correccion",
@@ -1046,9 +1046,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Tag",
-      "audio": "audio/tanja-correccion-721adbe100b749c4a4b652da.mp3",
+      "audio": "audio/tanja-correccion-129b1940687b14e23533b90c.mp3",
       "plural": "die Tage",
-      "audioPlural": "audio/tanja-correccion-cc8d9935313d5a2999614128.mp3"
+      "audioPlural": "audio/tanja-correccion-ad7b49502cce11f8d4ad6a90.mp3"
     },
     {
       "id": "noun-a1-09-02-correccion",
@@ -1059,9 +1059,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Woche",
-      "audio": "audio/tanja-correccion-28bb64134132b6e9624e9ee0.mp3",
+      "audio": "audio/tanja-correccion-ef05976682e8f6a65e4ecdd1.mp3",
       "plural": "die Wochen",
-      "audioPlural": "audio/tanja-correccion-7a122032f539f4a9d1335769.mp3"
+      "audioPlural": "audio/tanja-correccion-d303e63137153549a99e9826.mp3"
     },
     {
       "id": "noun-a1-09-03-correccion",
@@ -1072,9 +1072,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Monat",
-      "audio": "audio/tanja-correccion-0590a122703557be9adf5757.mp3",
+      "audio": "audio/tanja-correccion-4dca5d50ef12ac8f5bae9d27.mp3",
       "plural": "die Monate",
-      "audioPlural": "audio/tanja-correccion-e00de4f3baa86eb2a256cfe9.mp3"
+      "audioPlural": "audio/tanja-correccion-82c0eaa140f87ccca55cb54d.mp3"
     },
     {
       "id": "noun-a1-09-04-correccion",
@@ -1085,9 +1085,9 @@
       "article": "das",
       "gender": "n",
       "lemma": "Jahr",
-      "audio": "audio/tanja-correccion-3514df498a8fd9521155d303.mp3",
+      "audio": "audio/tanja-correccion-f5d2d9eda10453c5186ef9ea.mp3",
       "plural": "die Jahre",
-      "audioPlural": "audio/tanja-correccion-7569c642741b27bcf3fb0421.mp3"
+      "audioPlural": "audio/tanja-correccion-35bc0ba596edcda5b6d6db11.mp3"
     },
     {
       "id": "noun-a1-09-05-correccion",
@@ -1098,9 +1098,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Stunde",
-      "audio": "audio/tanja-correccion-ab96540f6d302a337e914eb1.mp3",
+      "audio": "audio/tanja-correccion-3db3eb1599664f682fe0ee33.mp3",
       "plural": "die Stunden",
-      "audioPlural": "audio/tanja-correccion-76f69455eb9b172b8023eb56.mp3"
+      "audioPlural": "audio/tanja-correccion-1abf01362df12ad16f9c0b1a.mp3"
     },
     {
       "id": "noun-a1-09-06-correccion",
@@ -1111,9 +1111,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Minute",
-      "audio": "audio/tanja-correccion-e25723600ca924855f20b774.mp3",
+      "audio": "audio/tanja-correccion-9712f6e42d23f8963991b759.mp3",
       "plural": "die Minuten",
-      "audioPlural": "audio/tanja-correccion-00e707d6a2dc573b8d71c501.mp3"
+      "audioPlural": "audio/tanja-correccion-79f5ee338329bff75cd03552.mp3"
     },
     {
       "id": "noun-a1-09-07-correccion",
@@ -1124,9 +1124,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Sekunde",
-      "audio": "audio/tanja-correccion-527c1ed332da19b345c8b461.mp3",
+      "audio": "audio/tanja-correccion-43dfde2f0534be2725ef2022.mp3",
       "plural": "die Sekunden",
-      "audioPlural": "audio/tanja-correccion-ca206bc0f4ccf4c317a91817.mp3"
+      "audioPlural": "audio/tanja-correccion-93759e82fa53e57b738d334f.mp3"
     },
     {
       "id": "noun-a1-09-08-correccion",
@@ -1137,7 +1137,7 @@
       "article": "der",
       "gender": "m",
       "lemma": "Morgen",
-      "audio": "audio/tanja-correccion-72947770da98be42fa8b5892.mp3"
+      "audio": "audio/tanja-correccion-64c1e80ce305aea22b479409.mp3"
     },
     {
       "id": "noun-a1-09-09-correccion",
@@ -1148,9 +1148,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Abend",
-      "audio": "audio/tanja-correccion-aee14cfdd660781845be1c6b.mp3",
+      "audio": "audio/tanja-correccion-8df13fe3822ffe88b98537eb.mp3",
       "plural": "die Abende",
-      "audioPlural": "audio/tanja-correccion-7e89aa81b3b580e02e2f5eea.mp3"
+      "audioPlural": "audio/tanja-correccion-9d9ef207c07f2a4adbeb8d8d.mp3"
     },
     {
       "id": "noun-a1-09-10-correccion",
@@ -1161,9 +1161,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Nacht",
-      "audio": "audio/tanja-correccion-afb43548321ba1b14d262b44.mp3",
+      "audio": "audio/tanja-correccion-57b2a7cef68c5591625433c1.mp3",
       "plural": "die Nächte",
-      "audioPlural": "audio/tanja-correccion-904b11bea045862ac882e857.mp3"
+      "audioPlural": "audio/tanja-correccion-ff4d4c1f09221f1804eaa28a.mp3"
     },
     {
       "id": "noun-a1-10-01-correccion",
@@ -1174,9 +1174,9 @@
       "article": "das",
       "gender": "n",
       "lemma": "Buch",
-      "audio": "audio/tanja-correccion-fa8e985dfea42293692c1730.mp3",
+      "audio": "audio/tanja-correccion-5f5876f0db61a6a683ef1681.mp3",
       "plural": "die Bücher",
-      "audioPlural": "audio/tanja-correccion-d8c6c53fbde9ea792aee9e65.mp3"
+      "audioPlural": "audio/tanja-correccion-5dbdee8cbbf77ecbd017fa02.mp3"
     },
     {
       "id": "noun-a1-10-02-correccion",
@@ -1187,9 +1187,9 @@
       "article": "das",
       "gender": "n",
       "lemma": "Heft",
-      "audio": "audio/tanja-correccion-9d7934a447bffd45a737737a.mp3",
+      "audio": "audio/tanja-correccion-5184483cc4053b5f320d7913.mp3",
       "plural": "die Hefte",
-      "audioPlural": "audio/tanja-correccion-2372679fe4660cade3804fb6.mp3"
+      "audioPlural": "audio/tanja-correccion-251d4f8d0ccb02aa7a555f47.mp3"
     },
     {
       "id": "noun-a1-10-03-correccion",
@@ -1200,9 +1200,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Stift",
-      "audio": "audio/tanja-correccion-6e36dbf7e2bbb1bb0daa9db7.mp3",
+      "audio": "audio/tanja-correccion-da6cd4eff63dc75570ff89e2.mp3",
       "plural": "die Stifte",
-      "audioPlural": "audio/tanja-correccion-942cb1b2fe6e762cfface1b2.mp3"
+      "audioPlural": "audio/tanja-correccion-526e29a3e8e22f05835de3c1.mp3"
     },
     {
       "id": "noun-a1-10-04-correccion",
@@ -1213,9 +1213,9 @@
       "article": "das",
       "gender": "n",
       "lemma": "Papier",
-      "audio": "audio/tanja-correccion-03484fb91f6e8f5708586c2e.mp3",
+      "audio": "audio/tanja-correccion-d8774536fecfc762e37250eb.mp3",
       "plural": "die Papiere",
-      "audioPlural": "audio/tanja-correccion-99d3807d8033790f7ebb6af6.mp3"
+      "audioPlural": "audio/tanja-correccion-ff96307a20a4bd73514d6c56.mp3"
     },
     {
       "id": "noun-a1-10-05-correccion",
@@ -1226,9 +1226,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Schule",
-      "audio": "audio/tanja-correccion-b447fc074b2330e82a3318c6.mp3",
+      "audio": "audio/tanja-correccion-cd6ab6e801fee75514d18519.mp3",
       "plural": "die Schulen",
-      "audioPlural": "audio/tanja-correccion-12d3f82436671826280711e1.mp3"
+      "audioPlural": "audio/tanja-correccion-703607ac31381e7558dcd069.mp3"
     },
     {
       "id": "noun-a1-10-06-correccion",
@@ -1239,9 +1239,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Universität",
-      "audio": "audio/tanja-correccion-9b2e57a3f36bc61e55616ce1.mp3",
+      "audio": "audio/tanja-correccion-69299a220d355e27defe05b3.mp3",
       "plural": "die Universitäten",
-      "audioPlural": "audio/tanja-correccion-7c70766494f6339157bb87dd.mp3"
+      "audioPlural": "audio/tanja-correccion-2deb2f6c846f7cc6e4769daa.mp3"
     },
     {
       "id": "noun-a1-10-07-correccion",
@@ -1252,9 +1252,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Lehrer",
-      "audio": "audio/tanja-correccion-c8c3576e9fbd39ff51612888.mp3",
+      "audio": "audio/tanja-correccion-38b4960921d3985f42d0b569.mp3",
       "plural": "die Lehrer",
-      "audioPlural": "audio/tanja-correccion-c39dcbb948503d40945ad871.mp3"
+      "audioPlural": "audio/tanja-correccion-536358c43d3d63d79771d53e.mp3"
     },
     {
       "id": "noun-a1-10-08-correccion",
@@ -1265,9 +1265,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Lehrerin",
-      "audio": "audio/tanja-correccion-a781c79805eb0ca77921ba81.mp3",
+      "audio": "audio/tanja-correccion-a7f6744285bf435c6f30bd92.mp3",
       "plural": "die Lehrerinnen",
-      "audioPlural": "audio/tanja-correccion-824496e7f858e43d0ee699f0.mp3"
+      "audioPlural": "audio/tanja-correccion-f52b6114f33767130c35bc18.mp3"
     },
     {
       "id": "noun-a1-10-09-correccion",
@@ -1278,9 +1278,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Prüfung",
-      "audio": "audio/tanja-correccion-35e3708652a71c9de4fa9d57.mp3",
+      "audio": "audio/tanja-correccion-938b2fef1360db7dd2c279b2.mp3",
       "plural": "die Prüfungen",
-      "audioPlural": "audio/tanja-correccion-94f36f227e9ea476b1115018.mp3"
+      "audioPlural": "audio/tanja-correccion-36b6fb85516d87f3c9163b7d.mp3"
     },
     {
       "id": "noun-a1-10-10-correccion",
@@ -1291,9 +1291,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Aufgabe",
-      "audio": "audio/tanja-correccion-30d45f925fcd63abcd90560f.mp3",
+      "audio": "audio/tanja-correccion-3ad32942db2340c18fc0ef2f.mp3",
       "plural": "die Aufgaben",
-      "audioPlural": "audio/tanja-correccion-fa135f3bd58b098dd01d1962.mp3"
+      "audioPlural": "audio/tanja-correccion-9f3e9bcc40619e544399790e.mp3"
     }
   ],
   "sourceDeck": "nouns-a1-100",

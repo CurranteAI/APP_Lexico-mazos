@@ -64,7 +64,7 @@
       "description": "Versión preliminar. Copia con artículos, género, plural y audios Microsoft Tanja (singular y plural). Conserva los 100 sustantivos originales.",
       "file": "decks/nouns-a1-100_correccion.json",
       "words": 100,
-      "version": 2
+      "version": 3
     },
     {
       "kind": "deck",
