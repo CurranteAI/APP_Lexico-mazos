@@ -59,15 +59,6 @@
     },
     {
       "kind": "deck",
-      "id": "a1-correccion",
-      "name": "Alemán · Primeros pasos_corrección",
-      "description": "Versión preliminar. Copia con artículos, género, plural y audios Microsoft Tanja (singular y plural). Pronombres con género y plural. Conserva las 168 tarjetas y añade 7 sustantivos de las expresiones.",
-      "file": "decks/a1_correccion.json",
-      "words": 175,
-      "version": 2
-    },
-    {
-      "kind": "deck",
       "id": "nouns-a1-100-correccion",
       "name": "Alemán · 100 sustantivos_corrección",
       "description": "Versión preliminar. Copia con artículos, género, plural y audios Microsoft Tanja (singular y plural). Conserva los 100 sustantivos originales.",
