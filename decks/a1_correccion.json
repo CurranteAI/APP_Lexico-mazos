@@ -1,6 +1,6 @@
 {
   "format": "lexico-mazo",
-  "version": 1,
+  "version": 2,
   "deck": {
     "id": "a1-correccion",
     "name": "Alemán · Primeros pasos_corrección",
@@ -29,7 +29,8 @@
       "de": "er",
       "es": "él",
       "sourceWord": "seed2",
-      "audio": "audio/tanja-correccion-cc7e4412564ba8a761bd32ab.mp3"
+      "audio": "audio/tanja-correccion-cc7e4412564ba8a761bd32ab.mp3",
+      "gender": "m"
     },
     {
       "id": "seed3-correccion",
@@ -37,7 +38,8 @@
       "de": "sie",
       "es": "ella",
       "sourceWord": "seed3",
-      "audio": "audio/tanja-correccion-70f0b8e6e13410a6852579ad.mp3"
+      "audio": "audio/tanja-correccion-70f0b8e6e13410a6852579ad.mp3",
+      "gender": "f"
     },
     {
       "id": "seed4-correccion",
@@ -45,7 +47,8 @@
       "de": "es",
       "es": "ello; neutro",
       "sourceWord": "seed4",
-      "audio": "audio/tanja-correccion-c0bc1e08f9743b2d50d5f160.mp3"
+      "audio": "audio/tanja-correccion-c0bc1e08f9743b2d50d5f160.mp3",
+      "gender": "n"
     },
     {
       "id": "seed5-correccion",
@@ -53,7 +56,8 @@
       "de": "wir",
       "es": "nosotros/as",
       "sourceWord": "seed5",
-      "audio": "audio/tanja-correccion-999da4de4d657b8e65d59368.mp3"
+      "audio": "audio/tanja-correccion-999da4de4d657b8e65d59368.mp3",
+      "number": "plural"
     },
     {
       "id": "seed6-correccion",
@@ -61,7 +65,8 @@
       "de": "ihr",
       "es": "vosotros/as",
       "sourceWord": "seed6",
-      "audio": "audio/tanja-correccion-f15e811721cd2c91e9696fd7.mp3"
+      "audio": "audio/tanja-correccion-f15e811721cd2c91e9696fd7.mp3",
+      "number": "plural"
     },
     {
       "id": "seed7-correccion",
@@ -69,7 +74,8 @@
       "de": "sie",
       "es": "ellos/as",
       "sourceWord": "seed7",
-      "audio": "audio/tanja-correccion-70f0b8e6e13410a6852579ad.mp3"
+      "audio": "audio/tanja-correccion-70f0b8e6e13410a6852579ad.mp3",
+      "number": "plural"
     },
     {
       "id": "seed8-correccion",
@@ -88,7 +94,9 @@
       "article": "der",
       "gender": "m",
       "lemma": "Mann",
-      "audio": "audio/tanja-correccion-05d5f842296e77f3931b926f.mp3"
+      "audio": "audio/tanja-correccion-05d5f842296e77f3931b926f.mp3",
+      "plural": "die Männer",
+      "audioPlural": "audio/tanja-correccion-00e55ae8bb7c6d5415ff7803.mp3"
     },
     {
       "id": "seed10-correccion",
@@ -99,7 +107,9 @@
       "article": "die",
       "gender": "f",
       "lemma": "Frau",
-      "audio": "audio/tanja-correccion-86d4dc95732c901f3619fa0d.mp3"
+      "audio": "audio/tanja-correccion-86d4dc95732c901f3619fa0d.mp3",
+      "plural": "die Frauen",
+      "audioPlural": "audio/tanja-correccion-cba8af6393a7b19bef73527c.mp3"
     },
     {
       "id": "seed11-correccion",
@@ -110,7 +120,9 @@
       "article": "das",
       "gender": "n",
       "lemma": "Kind",
-      "audio": "audio/tanja-correccion-1bf9a16f327c342b7b1c6a0c.mp3"
+      "audio": "audio/tanja-correccion-1bf9a16f327c342b7b1c6a0c.mp3",
+      "plural": "die Kinder",
+      "audioPlural": "audio/tanja-correccion-09594b9df4c75a26298856b5.mp3"
     },
     {
       "id": "seed12-correccion",
@@ -1393,7 +1405,9 @@
       "article": "der",
       "gender": "m",
       "source": "https://www.duden.de/rechtschreibung/Tag_Zeiteinheit",
-      "audio": "audio/tanja-correccion-721adbe100b749c4a4b652da.mp3"
+      "audio": "audio/tanja-correccion-721adbe100b749c4a4b652da.mp3",
+      "plural": "die Tage",
+      "audioPlural": "audio/tanja-correccion-cc8d9935313d5a2999614128.mp3"
     },
     {
       "id": "a1-noun-abend-correccion",
@@ -1404,7 +1418,9 @@
       "article": "der",
       "gender": "m",
       "source": "https://www.duden.de/rechtschreibung/Abend",
-      "audio": "audio/tanja-correccion-aee14cfdd660781845be1c6b.mp3"
+      "audio": "audio/tanja-correccion-aee14cfdd660781845be1c6b.mp3",
+      "plural": "die Abende",
+      "audioPlural": "audio/tanja-correccion-7e89aa81b3b580e02e2f5eea.mp3"
     },
     {
       "id": "a1-noun-nacht-correccion",
@@ -1415,7 +1431,9 @@
       "article": "die",
       "gender": "f",
       "source": "https://www.duden.de/rechtschreibung/Nacht",
-      "audio": "audio/tanja-correccion-afb43548321ba1b14d262b44.mp3"
+      "audio": "audio/tanja-correccion-afb43548321ba1b14d262b44.mp3",
+      "plural": "die Nächte",
+      "audioPlural": "audio/tanja-correccion-904b11bea045862ac882e857.mp3"
     },
     {
       "id": "a1-noun-wiedersehen-correccion",
@@ -1437,7 +1455,9 @@
       "article": "die",
       "gender": "f",
       "source": "https://www.duden.de/rechtschreibung/Entschuldigung",
-      "audio": "audio/tanja-correccion-e04928cecb85d0a84379a4d0.mp3"
+      "audio": "audio/tanja-correccion-e04928cecb85d0a84379a4d0.mp3",
+      "plural": "die Entschuldigungen",
+      "audioPlural": "audio/tanja-correccion-7bd5c5a6889be8f0fc4ca4ec.mp3"
     },
     {
       "id": "a1-noun-hilfe-correccion",
@@ -1448,7 +1468,9 @@
       "article": "die",
       "gender": "f",
       "source": "https://www.duden.de/rechtschreibung/Hilfe",
-      "audio": "audio/tanja-correccion-b3013434c74aa47df8d22754.mp3"
+      "audio": "audio/tanja-correccion-b3013434c74aa47df8d22754.mp3",
+      "plural": "die Hilfen",
+      "audioPlural": "audio/tanja-correccion-7597aa96507744e4c5c14a3d.mp3"
     }
   ],
   "sourceDeck": "a1",

@@ -8,72 +8,6 @@
   ],
   "audio": [
     {
-      "text": "Auf Wiedersehen",
-      "file": "audio/tanja-correccion-6a8284819483191d20800c8b.mp3",
-      "bytes": 13680,
-      "sha256": "76d2f3b91f59963cb407f7cae01067bf320fde05efbe3c187ea4c8a53a90705c"
-    },
-    {
-      "text": "Entschuldigung",
-      "file": "audio/tanja-correccion-e71b04791a00ccfb0a0b3732.mp3",
-      "bytes": 12384,
-      "sha256": "11dd99ee9d8cebe068626893d1a9d827072ec4c08e8d888bc5c1b49036eae371"
-    },
-    {
-      "text": "Gute Nacht",
-      "file": "audio/tanja-correccion-1a88dbfbc73aecbdc39c62e7.mp3",
-      "bytes": 12240,
-      "sha256": "d2c1ace0d6d07c96bb5497ea246aabc7ce148700bec276a5928bc22c98d11c6d"
-    },
-    {
-      "text": "Guten Abend",
-      "file": "audio/tanja-correccion-fa5eacd79f716293744c3aea.mp3",
-      "bytes": 12960,
-      "sha256": "81c869ef4304a3d30254f06182d823bd9f8e3e04f2138b096c70d9d9cce17650"
-    },
-    {
-      "text": "Guten Morgen",
-      "file": "audio/tanja-correccion-c872cd6d08e13b1c0d98910b.mp3",
-      "bytes": 13248,
-      "sha256": "498391e3f5182d3dd2b568faeea895a0a1424361aa74c1c26c9f07eb232e3d4a"
-    },
-    {
-      "text": "Guten Tag",
-      "file": "audio/tanja-correccion-6b973d266dfceb93f1bb5a68.mp3",
-      "bytes": 12240,
-      "sha256": "0d8f25f343a2924e1a994db1e8fa92026cb0da7cb0b9ab7ff523215da4a96398"
-    },
-    {
-      "text": "Hallo",
-      "file": "audio/tanja-correccion-753692ec36adb4c794c97394.mp3",
-      "bytes": 10080,
-      "sha256": "4483471a4f3348b45ca9bf24a96847ad38655a1c0637c733a23521f6c50a272d"
-    },
-    {
-      "text": "Ich brauche Hilfe.",
-      "file": "audio/tanja-correccion-da4092712b6cb476ca50287c.mp3",
-      "bytes": 14256,
-      "sha256": "617f774e25cd08ca862c44f3ac83394af5002381a653914a048b3443beffe9d7"
-    },
-    {
-      "text": "Ich heiße Roi.",
-      "file": "audio/tanja-correccion-aae5f68da5a718b7d380a814.mp3",
-      "bytes": 13104,
-      "sha256": "0a06ec25e6feff3b21f0637c17d076d7a76c175f1ac774bcb406795eca3677ab"
-    },
-    {
-      "text": "Sie",
-      "file": "audio/tanja-correccion-752dd02be4dfaa40b9511853.mp3",
-      "bytes": 8928,
-      "sha256": "7396925b5c42f49f7a06ba5990e532a84a31aafb97553b4c233e1267843bc289"
-    },
-    {
-      "text": "Tschüss",
-      "file": "audio/tanja-correccion-ae04312b91230acc75758bd3.mp3",
-      "bytes": 9504,
-      "sha256": "a9a1456dd18b82485f8571d62ecde29c78d11c55e461dc3cced9c27de76665c4"
-    },
-    {
       "text": "acht",
       "file": "audio/tanja-correccion-fb33ab7105db46d8a43042ad.mp3",
       "bytes": 9648,
@@ -144,6 +78,12 @@
       "file": "audio/tanja-correccion-f1ce4cfaa9130b286bb732aa.mp3",
       "bytes": 11232,
       "sha256": "3b94794a753b7c013ace9f86b85122be9c664340c306684b3c5a21b76ae7bf3d"
+    },
+    {
+      "text": "Auf Wiedersehen",
+      "file": "audio/tanja-correccion-6a8284819483191d20800c8b.mp3",
+      "bytes": 13680,
+      "sha256": "76d2f3b91f59963cb407f7cae01067bf320fde05efbe3c187ea4c8a53a90705c"
     },
     {
       "text": "bitte",
@@ -428,16 +368,16 @@
       "sha256": "de8f556162c5c43abef375beeae105a8486006a17cfbd2732e41db732d9a635b"
     },
     {
-      "text": "der Kopf",
-      "file": "audio/tanja-correccion-0c892ef18b20c5cb806a6672.mp3",
-      "bytes": 11088,
-      "sha256": "d1f6f085ff56e14e8f8d7a4fdf2068cbeb375d7d9cc177daea2f582b85ad21c5"
-    },
-    {
       "text": "der Käse",
       "file": "audio/tanja-correccion-923a2b14be5ca8a15ad04f2e.mp3",
       "bytes": 11232,
       "sha256": "815e6ad302cd2b95e0510cd18c0f93c8e30efe51a55c720d24ac78830a9a7b88"
+    },
+    {
+      "text": "der Kopf",
+      "file": "audio/tanja-correccion-0c892ef18b20c5cb806a6672.mp3",
+      "bytes": 11088,
+      "sha256": "d1f6f085ff56e14e8f8d7a4fdf2068cbeb375d7d9cc177daea2f582b85ad21c5"
     },
     {
       "text": "der Lehrer",
@@ -578,10 +518,34 @@
       "sha256": "e35a73e7a667f48b0954f57fe0b1e37395617ab6f75332078acaf7611af1d32b"
     },
     {
+      "text": "die Abende",
+      "file": "audio/tanja-correccion-7e89aa81b3b580e02e2f5eea.mp3",
+      "bytes": 11664,
+      "sha256": "40952d50380e000ad69e6b5f71f43ab9a64d43411b495586968dd7958f3e447a"
+    },
+    {
+      "text": "die Äpfel",
+      "file": "audio/tanja-correccion-ec4b6614484cae4d30cc9b5f.mp3",
+      "bytes": 11376,
+      "sha256": "0f1494442d7eeb82ed92d77b3f3c3db1e862f448bdfe6bc2739e19f4054df632"
+    },
+    {
       "text": "die Apotheke",
       "file": "audio/tanja-correccion-6515a708b173313b192b6316.mp3",
       "bytes": 12960,
       "sha256": "625252c05bfe6d269c596d6a6f13ffc8789ffbeda9c806a1a5b67f48c44ea8e7"
+    },
+    {
+      "text": "die Apotheken",
+      "file": "audio/tanja-correccion-c922b97ee6754e440b39120d.mp3",
+      "bytes": 12960,
+      "sha256": "2e6f04e148c4b45baceaa2b81f5eb5174fc529615907cec0fc2b4ff0ffb49c9e"
+    },
+    {
+      "text": "die Arme",
+      "file": "audio/tanja-correccion-966ed522d7d036072d834a36.mp3",
+      "bytes": 11232,
+      "sha256": "5dfb5d30b6639227d410aea3b65884fb578ff7f39e63198fd4c0f048c515c7b1"
     },
     {
       "text": "die Aufgabe",
@@ -590,10 +554,46 @@
       "sha256": "7f79f5ee56f65327c98b0b1c986e682a01579b233ae2a615cb9c898c0f9472d5"
     },
     {
+      "text": "die Aufgaben",
+      "file": "audio/tanja-correccion-fa135f3bd58b098dd01d1962.mp3",
+      "bytes": 13680,
+      "sha256": "1b9ba4e3ab148b8405e609b62e0a47f946d18d2beb0a1169f17a697c5a68c1dd"
+    },
+    {
+      "text": "die Augen",
+      "file": "audio/tanja-correccion-a4269c5f1bb54b7b489a44c7.mp3",
+      "bytes": 11664,
+      "sha256": "c3956be987974945ab2f493d5471abc846ff5f9481633008e5866652f72cfb9d"
+    },
+    {
+      "text": "die Autos",
+      "file": "audio/tanja-correccion-1bdfaaf04008c174cdd4d793.mp3",
+      "bytes": 12528,
+      "sha256": "1f047e8b26e8e92993d1f1223bd2190050fe2e95ce4054b8102d48be26b4488e"
+    },
+    {
+      "text": "die Badezimmer",
+      "file": "audio/tanja-correccion-bbd9eb3cb09ad50f776ff46c.mp3",
+      "bytes": 12816,
+      "sha256": "728344891157e3db30e902a8d590f1b3324650ffeb0c928dd1b7d74ee81467f7"
+    },
+    {
+      "text": "die Bahnhöfe",
+      "file": "audio/tanja-correccion-ba16e49f0ed73256c6d3cfaf.mp3",
+      "bytes": 12672,
+      "sha256": "981a66946f807f4d3fa87fab02a783eea74c4ff89d1879084895b99d4ae3ad4f"
+    },
+    {
       "text": "die Banane",
       "file": "audio/tanja-correccion-f1f1e94ad0632cc5df3d581f.mp3",
       "bytes": 11520,
       "sha256": "50f640835cbbfefd2627c69d11bdf9cf4f8e433a362077214975f3fd74150b3a"
+    },
+    {
+      "text": "die Bananen",
+      "file": "audio/tanja-correccion-5ecaf6ce803cb9a649b30532.mp3",
+      "bytes": 12240,
+      "sha256": "d3a66a106e813d23191f79b9d945ad309a0ae376ed8e2e8801e844cdc951c4f9"
     },
     {
       "text": "die Bank",
@@ -602,10 +602,76 @@
       "sha256": "1520bd006d53105beb944efcc4ec385067e4129dda5649b6dcdadacdaf563cec"
     },
     {
+      "text": "die Banken",
+      "file": "audio/tanja-correccion-7b5d9e7ba7760823f6340cf6.mp3",
+      "bytes": 11664,
+      "sha256": "592a454227e43fa4891177669ddf3e0778afa085ab541e939cac24733e692164"
+    },
+    {
+      "text": "die Beine",
+      "file": "audio/tanja-correccion-94c2f243bff1d14de3ffc711.mp3",
+      "bytes": 11232,
+      "sha256": "715f4ef6d9cfefb780f3832c909c3bcfef8bf58bb659e2728363cc8691b12ab4"
+    },
+    {
+      "text": "die Betten",
+      "file": "audio/tanja-correccion-ff3b334b53919ee8aa8d0476.mp3",
+      "bytes": 11232,
+      "sha256": "372f6640c8bc8d19543ea1e800515ab62879adb7bde3e054468f2468a1af6734"
+    },
+    {
+      "text": "die Biere",
+      "file": "audio/tanja-correccion-ef8e9106f5d60e2b23cf40ee.mp3",
+      "bytes": 11232,
+      "sha256": "ceff100f588cf1f5a9b776a38012b0fb6b39bc2dd9b8b2daecba0220d1303b9c"
+    },
+    {
+      "text": "die Brote",
+      "file": "audio/tanja-correccion-fc039e60df8fabb1380e5351.mp3",
+      "bytes": 11376,
+      "sha256": "8740585a53d692124ef136a5d3cdcd5d1e724ce3597d6e6234fc1eb852eda302"
+    },
+    {
+      "text": "die Brüder",
+      "file": "audio/tanja-correccion-68382ef23373915c6526f23d.mp3",
+      "bytes": 11376,
+      "sha256": "2917dfba4ee5e1292dc95457bd577b20a82c10b86e89ef0db58ec501a93ae807"
+    },
+    {
+      "text": "die Bücher",
+      "file": "audio/tanja-correccion-d8c6c53fbde9ea792aee9e65.mp3",
+      "bytes": 11232,
+      "sha256": "91db19d7f3c36adfba89ee80628f57926b11f3e11329bcd3cadea0471cf84d2b"
+    },
+    {
+      "text": "die Busse",
+      "file": "audio/tanja-correccion-f08882d18e04e3d261007963.mp3",
+      "bytes": 11232,
+      "sha256": "8c6ff322fd15989b1b80ab35355d317564968be87452bf237a40721dbdc36f7e"
+    },
+    {
       "text": "die Cola",
       "file": "audio/tanja-correccion-0ae164383c64a662c4dcfd3b.mp3",
       "bytes": 11232,
       "sha256": "a702f58644c7eb40f2a68067c283d109cdf3c7bd2530a3a261ed5ab704da4a12"
+    },
+    {
+      "text": "die Colas",
+      "file": "audio/tanja-correccion-11d7ab889dccd484a66df29e.mp3",
+      "bytes": 12240,
+      "sha256": "6842b7037533f5309b95cc10f56f7185c872dd71aeda0e061ccfb678a12072da"
+    },
+    {
+      "text": "die Dörfer",
+      "file": "audio/tanja-correccion-9a8c150418d65f4b04b4cdc8.mp3",
+      "bytes": 11664,
+      "sha256": "4d2edd315d81c7b361c3e7abefd2b6175ba672099d0cca84c0badfbba683a9df"
+    },
+    {
+      "text": "die Eier",
+      "file": "audio/tanja-correccion-df250f9545ea81aa45411e92.mp3",
+      "bytes": 11232,
+      "sha256": "197e34400cdf30e919d5c4b3fdf298ad72de53c3dc21aa7dd814f3df0354ffb9"
     },
     {
       "text": "die Entschuldigung",
@@ -614,10 +680,28 @@
       "sha256": "88df503cc4bef7ee6d6a16c164c9e80d5d83da8261f1a93bedbcb57fddadcc0f"
     },
     {
+      "text": "die Entschuldigungen",
+      "file": "audio/tanja-correccion-7bd5c5a6889be8f0fc4ca4ec.mp3",
+      "bytes": 14688,
+      "sha256": "e64f14a403353a7a075790531ca249bb9695305b5884e8b4107acf30ada21d01"
+    },
+    {
       "text": "die Fahrkarte",
       "file": "audio/tanja-correccion-a686f51d062d36cab1e09fb9.mp3",
       "bytes": 12816,
       "sha256": "c26c5c6da4e7cb5f06749ea1cbed5bc9a9c810352684321de541cadaee7c0c8f"
+    },
+    {
+      "text": "die Fahrkarten",
+      "file": "audio/tanja-correccion-b2ac5a4b7b50cfffa63d2080.mp3",
+      "bytes": 13248,
+      "sha256": "968099ae95a86678eec8a3df8f0288a3a070f43b6c23b87b0d1afc632b7af294"
+    },
+    {
+      "text": "die Fahrräder",
+      "file": "audio/tanja-correccion-f9e610085fbbccc6f1de5bd4.mp3",
+      "bytes": 12816,
+      "sha256": "cafcad4939f1594a9ac8d4d999545c969d449f4852c1a7bdd53b1b7302652087"
     },
     {
       "text": "die Familie",
@@ -626,10 +710,58 @@
       "sha256": "49adb11d3b3104399b91a883799b5ca0eeab5d49c9d8564aa7f95d7ddab09b76"
     },
     {
+      "text": "die Familien",
+      "file": "audio/tanja-correccion-f1a55d3dbf0a02a8600e6d9f.mp3",
+      "bytes": 12528,
+      "sha256": "a36d389ff3fa5b8ffef7485c5da889165fc9e10296e0675600cf9d1e8f0e9327"
+    },
+    {
+      "text": "die Fenster",
+      "file": "audio/tanja-correccion-c6cc2d49cffc0cab7eacf725.mp3",
+      "bytes": 11664,
+      "sha256": "66f74362685a91bdf2ea876e90aed5b4d8b4f3f9cfd6a502179a091446abaf22"
+    },
+    {
+      "text": "die Fische",
+      "file": "audio/tanja-correccion-1d58d50e4b92dc76536dc9ba.mp3",
+      "bytes": 11232,
+      "sha256": "184d38b498873c9bfa75e1c4b8640670afe03c1fe0c8c4020e7bddd1d653cf58"
+    },
+    {
+      "text": "die Flughäfen",
+      "file": "audio/tanja-correccion-143a1b5ea24bf9490e638d36.mp3",
+      "bytes": 13248,
+      "sha256": "a6895fc97902de40b5c8efd14f12098b707c4f0523bdb55c505558f9b919822a"
+    },
+    {
+      "text": "die Flugzeuge",
+      "file": "audio/tanja-correccion-fa762f756c8ae181fb0c04b2.mp3",
+      "bytes": 13680,
+      "sha256": "e3d48c055d721046f4d5d7a7961d0e159a29a5e3ceb0be701520cc7cab45b2d9"
+    },
+    {
       "text": "die Frau",
       "file": "audio/tanja-correccion-86d4dc95732c901f3619fa0d.mp3",
       "bytes": 10656,
       "sha256": "10672ff25a0302caa1be54116962475f8792211264e093bf58afa287252738e7"
+    },
+    {
+      "text": "die Frauen",
+      "file": "audio/tanja-correccion-cba8af6393a7b19bef73527c.mp3",
+      "bytes": 11664,
+      "sha256": "da6d5d24862bacf57f8e0651ef61e7da22eadb470d1d68117465f2db0aa0928a"
+    },
+    {
+      "text": "die Füße",
+      "file": "audio/tanja-correccion-946628936887cb874a20d2a7.mp3",
+      "bytes": 11232,
+      "sha256": "ad11788cedd0205a484a5b191c5ebbf49a858743612a70c5c0aebc8e45c80dcc"
+    },
+    {
+      "text": "die Gesichter",
+      "file": "audio/tanja-correccion-cd357e0276054d18e1b9d27c.mp3",
+      "bytes": 12240,
+      "sha256": "d22188f9637f4b440e90d945b79706e50acb0901a135e839eabbce852558566a"
     },
     {
       "text": "die Großmutter",
@@ -638,10 +770,46 @@
       "sha256": "448f53807d0d6c98fa6bf1c7146e72b22208d44d22f47eede184f3b7d6de3054"
     },
     {
+      "text": "die Großmütter",
+      "file": "audio/tanja-correccion-94bfb47078e4b9532b22f29e.mp3",
+      "bytes": 13248,
+      "sha256": "a1fde704c427ec21b39a913a85fa34f6a90bb203f5df9e7a6ce0986d6c81ead2"
+    },
+    {
+      "text": "die Großväter",
+      "file": "audio/tanja-correccion-80e809153870dc5a7e442d50.mp3",
+      "bytes": 13536,
+      "sha256": "c39af3777d21bd68d36dfa2751e48353c79d6723e2778b2f375d8d5a9fb7282d"
+    },
+    {
       "text": "die Hand",
       "file": "audio/tanja-correccion-c86f4bd06f2a97cbaa2a08a1.mp3",
       "bytes": 11088,
       "sha256": "fe834afa998650357a5813486bd8f5fc48eb9e10009a65c0d5f66f106795b306"
+    },
+    {
+      "text": "die Hände",
+      "file": "audio/tanja-correccion-3ea4f29dfd5f28ee1c7fac63.mp3",
+      "bytes": 11232,
+      "sha256": "af2c05eb003072c6a210450cc7ef551b152613118565c42e71ba47f71d56b0ef"
+    },
+    {
+      "text": "die Häuser",
+      "file": "audio/tanja-correccion-767dbc597a1d7b7a519195f2.mp3",
+      "bytes": 11376,
+      "sha256": "7c485a4ed500c9fa6a8cfdedd2ac8eaf880262b101ba66acb9fc9df76743c811"
+    },
+    {
+      "text": "die Hefte",
+      "file": "audio/tanja-correccion-2372679fe4660cade3804fb6.mp3",
+      "bytes": 11520,
+      "sha256": "dbd6c53c7e1e2a8036037f59a41b487b4bdf17498081bbd208f6e98a62ae5bfd"
+    },
+    {
+      "text": "die Hemden",
+      "file": "audio/tanja-correccion-d5140ce1027c7dd97cd94d90.mp3",
+      "bytes": 11232,
+      "sha256": "4f9097201b258e0a9d15e27abe7cbe213177d5f4dfc4006636bd6544205ce591"
     },
     {
       "text": "die Hilfe",
@@ -650,10 +818,22 @@
       "sha256": "d6ec0c608e3b17dd67a3bf2c1710847df727b33e19c927b016e790aac1a73463"
     },
     {
+      "text": "die Hilfen",
+      "file": "audio/tanja-correccion-7597aa96507744e4c5c14a3d.mp3",
+      "bytes": 11808,
+      "sha256": "7f842fba3bb71b81d58616b66226b10b5a5f6354aa8c66e51bd45e6e9c1b676a"
+    },
+    {
       "text": "die Hose",
       "file": "audio/tanja-correccion-8c7832c4846d60d8f22d4870.mp3",
       "bytes": 11376,
       "sha256": "eecfdd34c31bec50be6590d9df5b6776fb96a97d5fc9145683abcf0ca2ee87f6"
+    },
+    {
+      "text": "die Hosen",
+      "file": "audio/tanja-correccion-15e98c814a70ae2f16ae92b7.mp3",
+      "bytes": 11664,
+      "sha256": "47544b8e16667ca32e50b37e6787a042356996d6e081d49794b9c86e41c96a86"
     },
     {
       "text": "die Jacke",
@@ -662,10 +842,40 @@
       "sha256": "b10a60dda012ae9e0f3c90b3ad2a189960f9923fed37259cc14ab06fc2e1a494"
     },
     {
+      "text": "die Jacken",
+      "file": "audio/tanja-correccion-e19c1f836170c97e67f9d4cd.mp3",
+      "bytes": 11232,
+      "sha256": "8485097287a7eb31252b1d625218347f9cd47735bbc6d12b1776189d1e041109"
+    },
+    {
+      "text": "die Jahre",
+      "file": "audio/tanja-correccion-7569c642741b27bcf3fb0421.mp3",
+      "bytes": 11232,
+      "sha256": "c967bbe50f1324ae4c958797c98af659c8ab76027f9171b4224b72f768fd7106"
+    },
+    {
+      "text": "die Kaffees",
+      "file": "audio/tanja-correccion-c193a5a799ba1d573bcac9ac.mp3",
+      "bytes": 12384,
+      "sha256": "922418936738293a29728920b41726e7cd6e405eb916467482c7e4abc9fa83c9"
+    },
+    {
+      "text": "die Kakaos",
+      "file": "audio/tanja-correccion-3fc6244d85e6252df43e42ed.mp3",
+      "bytes": 12960,
+      "sha256": "1bdd6dbaa0a86e8fad6ba87e5f288919953018b3ae89dc2f35845300ffdd28b0"
+    },
+    {
       "text": "die Kartoffel",
       "file": "audio/tanja-correccion-b6bddbba0ac3597d7a6a82e0.mp3",
       "bytes": 12240,
       "sha256": "8f3545f3b38bcfbdd40473d2325e6dc3e6306aea12e20cc58e655fee577a36da"
+    },
+    {
+      "text": "die Kartoffeln",
+      "file": "audio/tanja-correccion-4789925564e793ebfeb2f275.mp3",
+      "bytes": 12960,
+      "sha256": "3fc37d1a5ed1d665a495e86ed26de4d9c8e63cbdafe08acddfab13ed4dc0b1db"
     },
     {
       "text": "die Kinder",
@@ -674,10 +884,40 @@
       "sha256": "802c3e333858a52191b585abde45b8254b224783f1914b52395f4b99b4cbcbe9"
     },
     {
+      "text": "die Kleider",
+      "file": "audio/tanja-correccion-789e936aa5150222ec104b87.mp3",
+      "bytes": 11520,
+      "sha256": "3e4f1efb3d6bc24cd469730cd624e7026d1631428613be48c19ef23111e7be87"
+    },
+    {
+      "text": "die Köpfe",
+      "file": "audio/tanja-correccion-aee9235b0fd30fe6746c6bb2.mp3",
+      "bytes": 11232,
+      "sha256": "538e4b2c4915695638252dc1e9222ccfc7e7c3dd69bc5d092ae2837127163f74"
+    },
+    {
+      "text": "die Krankenhäuser",
+      "file": "audio/tanja-correccion-f55729d55372b80405c8c1a6.mp3",
+      "bytes": 14400,
+      "sha256": "b1dbc020bc1c91c1383f75f0f6aa7b7b979bca4960f4fe8b7e8349ee0b36de43"
+    },
+    {
       "text": "die Küche",
       "file": "audio/tanja-correccion-c79932037e9ae0d8b49ca0b0.mp3",
       "bytes": 11232,
       "sha256": "5eb902ecbb9ae11e9294d2b6115bb96df542e5d455e5f44c2405b22578ff2e3a"
+    },
+    {
+      "text": "die Küchen",
+      "file": "audio/tanja-correccion-61028a313e3c76221c97d177.mp3",
+      "bytes": 11808,
+      "sha256": "40448282c3275ed14b2b5e88c98f8af39ac8252f6f340cfceb7f139c3834c3df"
+    },
+    {
+      "text": "die Lehrer",
+      "file": "audio/tanja-correccion-c39dcbb948503d40945ad871.mp3",
+      "bytes": 11520,
+      "sha256": "fa6242bb18f19b8b847c5c0c0a474e8f1853205fa9034a8490980b20eebbc30e"
     },
     {
       "text": "die Lehrerin",
@@ -686,10 +926,34 @@
       "sha256": "398495e2a85c003f660908b2b416de8cbebe6d404f5630cf9ac0537804dba317"
     },
     {
+      "text": "die Lehrerinnen",
+      "file": "audio/tanja-correccion-824496e7f858e43d0ee699f0.mp3",
+      "bytes": 13248,
+      "sha256": "dd1f6a56205bcc6703e2afb361217f14773469ae8547a8ba5927b4b93382e989"
+    },
+    {
       "text": "die Limonade",
       "file": "audio/tanja-correccion-94b8d017b2fd50b79955e5c2.mp3",
       "bytes": 12384,
       "sha256": "312e888a1e6b02d3cbcac5b6ea45a13e4715546c76889bb708fb30dcc5d3a4e9"
+    },
+    {
+      "text": "die Limonaden",
+      "file": "audio/tanja-correccion-73fa2417e5ffde592e426b0e.mp3",
+      "bytes": 12672,
+      "sha256": "14e5b635786d532a49da1443b3a8183a5f4c76f87cbfd8799496bf71d37e9618"
+    },
+    {
+      "text": "die Männer",
+      "file": "audio/tanja-correccion-00e55ae8bb7c6d5415ff7803.mp3",
+      "bytes": 11232,
+      "sha256": "34a9e581335d3879ff25b5a0f5d80847b5e7036e13f89d1a0e2d4f4c9f423135"
+    },
+    {
+      "text": "die Mäntel",
+      "file": "audio/tanja-correccion-b5593c7cee5adf91a1e3c832.mp3",
+      "bytes": 11232,
+      "sha256": "f31944c6bd0f06a2007faedc06fc0c3717c4671be25603c384f73ce7c894fca1"
     },
     {
       "text": "die Milch",
@@ -704,10 +968,40 @@
       "sha256": "23bf0da40486a054813035c6aa99ae1aaef37d5dfc5ac6f51bd6c8c50d53e3bb"
     },
     {
+      "text": "die Minuten",
+      "file": "audio/tanja-correccion-00e707d6a2dc573b8d71c501.mp3",
+      "bytes": 12240,
+      "sha256": "647e2fcb988604308a9f467c6552c4431a802c9080076432d024f59727d8359e"
+    },
+    {
+      "text": "die Monate",
+      "file": "audio/tanja-correccion-e00de4f3baa86eb2a256cfe9.mp3",
+      "bytes": 11520,
+      "sha256": "871cd79a1175ea351570cabd510dbf524de530745203c1a00fa7c146a88ae9ac"
+    },
+    {
+      "text": "die Motorräder",
+      "file": "audio/tanja-correccion-03bc1bf884c3680e13c355b9.mp3",
+      "bytes": 13824,
+      "sha256": "4264201dd2e1c8346537eff8093c23440bfd05634ba2009a527818c9286e98e5"
+    },
+    {
+      "text": "die Münder",
+      "file": "audio/tanja-correccion-a94a3c95233a26d021916d49.mp3",
+      "bytes": 11232,
+      "sha256": "4882f40d3b15f790274f96d96588967748b183f1c39b59f7c7f4697589ff938d"
+    },
+    {
       "text": "die Mutter",
       "file": "audio/tanja-correccion-a684f7ded98364581976f682.mp3",
       "bytes": 10944,
       "sha256": "6432a36f8d7ec42a146c6b4ef1c0d07837d95051d6b1c9f33188b43982402ad7"
+    },
+    {
+      "text": "die Mütter",
+      "file": "audio/tanja-correccion-bd9af2be37dd7aa933e360e8.mp3",
+      "bytes": 11376,
+      "sha256": "a1d1b9196e3621d1dcb5896566bf057f43d112273092687ffe9562aa44a33afb"
     },
     {
       "text": "die Nacht",
@@ -716,10 +1010,46 @@
       "sha256": "97f4499be32abd865b423e723544c24278766e7f11d9a1ce85d34c921fb0095d"
     },
     {
+      "text": "die Nächte",
+      "file": "audio/tanja-correccion-904b11bea045862ac882e857.mp3",
+      "bytes": 11376,
+      "sha256": "f2433bc1ab3e9858aa70579c86c10e44fc73b96938985a467931b94d68645af0"
+    },
+    {
       "text": "die Nase",
       "file": "audio/tanja-correccion-8c83baf28842c47e2bfa918d.mp3",
       "bytes": 11520,
       "sha256": "01f48a133926a5cbf389d6f6fc7ff66e4228ab567fca544e7a57393c5eb23222"
+    },
+    {
+      "text": "die Nasen",
+      "file": "audio/tanja-correccion-1c942efb6b8f2c7ba11d968a.mp3",
+      "bytes": 11520,
+      "sha256": "72f7d89f55684b8ba0e6a923bd506b279683f73f80b2f325f97c7cad8e604c64"
+    },
+    {
+      "text": "die Ohren",
+      "file": "audio/tanja-correccion-add3360d24a87eb752802ccd.mp3",
+      "bytes": 11808,
+      "sha256": "b079388b82a2fa562ea4593b2a35c7fcf95e8f7559d78497dc4b2096eda03115"
+    },
+    {
+      "text": "die Papiere",
+      "file": "audio/tanja-correccion-99d3807d8033790f7ebb6af6.mp3",
+      "bytes": 12096,
+      "sha256": "fa31802994be142bbb67f0af6635b4f48ac5258de8c40ee7679eabddda64e584"
+    },
+    {
+      "text": "die Parks",
+      "file": "audio/tanja-correccion-7ab7471915db6ca21e12d834.mp3",
+      "bytes": 11376,
+      "sha256": "f7fb294426fce1315ad5b7cc91d4ae780b31b09238bc5a9d129d3b86929fbff3"
+    },
+    {
+      "text": "die Plätze",
+      "file": "audio/tanja-correccion-40cef149a36be4daab3fe0d1.mp3",
+      "bytes": 11376,
+      "sha256": "955878cba289a3a86e127f01fc7b1cda6da655e013b3c16686af5f4484b9e38e"
     },
     {
       "text": "die Prüfung",
@@ -728,10 +1058,58 @@
       "sha256": "838db539ddaded529c13b59f69d9f9547d324f348487ffd9261115ae94beca01"
     },
     {
+      "text": "die Prüfungen",
+      "file": "audio/tanja-correccion-94f36f227e9ea476b1115018.mp3",
+      "bytes": 12816,
+      "sha256": "34c465bcc0b66ec6d787d1eb7e4bad85d5786a28a2d42388743b261dd8cc448e"
+    },
+    {
+      "text": "die Pullover",
+      "file": "audio/tanja-correccion-087595ab9856da3278423c01.mp3",
+      "bytes": 12240,
+      "sha256": "c4c3abf62df22949a14f0690ffa955c41f3f2a4b875c7f6fc17c4732331cab88"
+    },
+    {
+      "text": "die Restaurants",
+      "file": "audio/tanja-correccion-fd7f9769751811a598084689.mp3",
+      "bytes": 13680,
+      "sha256": "e93d5874fa12bfa90709ee784fcd82419ac73193ebfa97da1cca53c557827217"
+    },
+    {
+      "text": "die Röcke",
+      "file": "audio/tanja-correccion-e32aaf7410aedddeaa356319.mp3",
+      "bytes": 11232,
+      "sha256": "b4ebfd9ceb52c0d350f99711b9b6b7a38e0594b4c680b992100bdac40e69308c"
+    },
+    {
+      "text": "die Säfte",
+      "file": "audio/tanja-correccion-2f1b45cd3468655312e035b7.mp3",
+      "bytes": 11664,
+      "sha256": "b82e733d9821818ad12693d243ab3f453eec9e6cf28aba1b89fd90c6d66b7a27"
+    },
+    {
+      "text": "die Schiffe",
+      "file": "audio/tanja-correccion-8ebf0c0fff5e692e9c6446e8.mp3",
+      "bytes": 11232,
+      "sha256": "18ee481504ece3f01d210d4bd61f404ce327bd956b7ccd1f1618cf522b11085f"
+    },
+    {
+      "text": "die Schuhe",
+      "file": "audio/tanja-correccion-40ea8fd3fc7b548ab9c67862.mp3",
+      "bytes": 11232,
+      "sha256": "46c6469f8f8e1a7e8e12252ed7b872c179592b0b1517078b691cd93bdb7c0025"
+    },
+    {
       "text": "die Schule",
       "file": "audio/tanja-correccion-b447fc074b2330e82a3318c6.mp3",
       "bytes": 11520,
       "sha256": "c0932055b0b92cd1b160f4185431fe197f4c3bc0bfa106f50017387a7cbf5888"
+    },
+    {
+      "text": "die Schulen",
+      "file": "audio/tanja-correccion-12d3f82436671826280711e1.mp3",
+      "bytes": 11808,
+      "sha256": "590e21e07bedd0d89c9118942ab80bea9747b5a310e11430979a9757c3eaf73a"
     },
     {
       "text": "die Schwester",
@@ -740,10 +1118,22 @@
       "sha256": "ca5d52204a2dc485b7628270029fac2a7260b5778d64fa93c27559ce9445e060"
     },
     {
+      "text": "die Schwestern",
+      "file": "audio/tanja-correccion-51647d2a8ccf92e320b753ad.mp3",
+      "bytes": 12672,
+      "sha256": "b351e41e628a101f78ca972ed7f6a35a141bd0432df04e21333e87de6801ddd7"
+    },
+    {
       "text": "die Sekunde",
       "file": "audio/tanja-correccion-527c1ed332da19b345c8b461.mp3",
       "bytes": 12240,
       "sha256": "64f0c9673716fa70886ae83aacbf5837fad962c3bf462f857e3d7d65bd2465da"
+    },
+    {
+      "text": "die Sekunden",
+      "file": "audio/tanja-correccion-ca206bc0f4ccf4c317a91817.mp3",
+      "bytes": 12816,
+      "sha256": "64a96df60c34a42189a11e6aa363b330b77c1b6aeb562c24e275198e2f24c9e0"
     },
     {
       "text": "die Socke",
@@ -752,10 +1142,34 @@
       "sha256": "582f76f68ea63442a7919f6b5de4342705ebb576b372fc6b388bf8b045223b7b"
     },
     {
+      "text": "die Socken",
+      "file": "audio/tanja-correccion-6a120a8896fe8d0f26db1658.mp3",
+      "bytes": 11376,
+      "sha256": "b4a300072a54f729f6b23b2d52418d87e8cd35aec867f60fb8db8fae426d48a5"
+    },
+    {
+      "text": "die Söhne",
+      "file": "audio/tanja-correccion-4e4325053063ef6582690a91.mp3",
+      "bytes": 11376,
+      "sha256": "696b96d0df75c161012ad21e80487f10852ac897c8b4eb010e472d1cdabefc43"
+    },
+    {
       "text": "die Stadt",
       "file": "audio/tanja-correccion-bf545abb127cdcd91a0d7fe9.mp3",
       "bytes": 10800,
       "sha256": "1aff0f05239f74afcfa28981db64e0a94ccd984670401d5466a866ccd4cc7d05"
+    },
+    {
+      "text": "die Städte",
+      "file": "audio/tanja-correccion-e7f847f603dd321e1465f274.mp3",
+      "bytes": 11232,
+      "sha256": "48085dc6a12594f35f5eb6337167dcaaad15b80a9d25927d0d5ccad33cb5c228"
+    },
+    {
+      "text": "die Stifte",
+      "file": "audio/tanja-correccion-942cb1b2fe6e762cfface1b2.mp3",
+      "bytes": 11376,
+      "sha256": "06068496b7959b631a29859b3fd8ed6dbd2e07ca262728ef313a38e7f3067e19"
     },
     {
       "text": "die Straße",
@@ -764,10 +1178,58 @@
       "sha256": "17c429c96849e9e264d007039e9a8497bc7a86a7d4fd2e35d943bfe8eaa9570f"
     },
     {
+      "text": "die Straßen",
+      "file": "audio/tanja-correccion-f68cbdabf3003196459f3dcb.mp3",
+      "bytes": 11808,
+      "sha256": "f5016d54c4f04982f3ebc679f63f5c8c5cdf3cbf9262140dc93b5fae1c1fc15f"
+    },
+    {
+      "text": "die Stühle",
+      "file": "audio/tanja-correccion-4fa85eeecc82a2784921e21f.mp3",
+      "bytes": 11664,
+      "sha256": "20db9fa61b3e07530bdb32c2d8e645db9c99c8181096a5c9db92c98722d1b1a0"
+    },
+    {
       "text": "die Stunde",
       "file": "audio/tanja-correccion-ab96540f6d302a337e914eb1.mp3",
       "bytes": 11520,
       "sha256": "4bb66ed53eb0a5faf16c857ab3a1110b6daaa41709efd4606dc3ac5d5a7de880"
+    },
+    {
+      "text": "die Stunden",
+      "file": "audio/tanja-correccion-76f69455eb9b172b8023eb56.mp3",
+      "bytes": 11952,
+      "sha256": "c9f07354d8a6799402c7190e33d178b1cc3b1c92cdcacc59908288f9a1454437"
+    },
+    {
+      "text": "die Supermärkte",
+      "file": "audio/tanja-correccion-bc531488d571ce29a64a9885.mp3",
+      "bytes": 13968,
+      "sha256": "eca0463c3fe89f596812a74edd272287ace441d4760076aa8b47a5e54a13940e"
+    },
+    {
+      "text": "die T-Shirts",
+      "file": "audio/tanja-correccion-cd714a7ddc918cd9c5f357d1.mp3",
+      "bytes": 13392,
+      "sha256": "44fa9e87e3798112b9c8da7005945cc76b024bb8a0bb9dfc771f261749057ce5"
+    },
+    {
+      "text": "die Tage",
+      "file": "audio/tanja-correccion-cc8d9935313d5a2999614128.mp3",
+      "bytes": 11232,
+      "sha256": "d4ba6469fcd87c70428448fe55050aa5769339a62e8d27589783f4dc1fff1e0c"
+    },
+    {
+      "text": "die Tees",
+      "file": "audio/tanja-correccion-867295dcbab761047aff09cd.mp3",
+      "bytes": 11232,
+      "sha256": "628200827570f814e1670d79fedf65b682f7d34c38bb13eeb603ea334a97a508"
+    },
+    {
+      "text": "die Tische",
+      "file": "audio/tanja-correccion-dec7b0f1bba76cd60034b2b4.mp3",
+      "bytes": 11232,
+      "sha256": "eb363e027e0d4eeaac800c4565959bec6f240b34d5a0941f10bf6185e8b366d7"
     },
     {
       "text": "die Tochter",
@@ -776,10 +1238,22 @@
       "sha256": "4e2f1c10a3149246c0078e14d5fec9dfb9cf30ee1bbfd405c961d7c5d693f55d"
     },
     {
+      "text": "die Töchter",
+      "file": "audio/tanja-correccion-453eb2902bf3d6448114e523.mp3",
+      "bytes": 11232,
+      "sha256": "b390b321d32ed8872cb9a5ba6b449e29ea3e9973dd68d30ad1ba9088c0d36cd4"
+    },
+    {
       "text": "die Tomate",
       "file": "audio/tanja-correccion-f91c59619f59663303cd12a7.mp3",
       "bytes": 12384,
       "sha256": "6017c96a33f68bc9cfc5dfdb99686a855ecfd512fa02cc1b8942f09213f3f7e3"
+    },
+    {
+      "text": "die Tomaten",
+      "file": "audio/tanja-correccion-a43d44af11ce3aa8dd6da302.mp3",
+      "bytes": 12528,
+      "sha256": "d2b2f21f04855093c135057dd06210958960bd06cfba8877623a61f3945ebdb7"
     },
     {
       "text": "die Tür",
@@ -788,10 +1262,34 @@
       "sha256": "52d89cf48fb12eb315750341b4adee69e1c84223e91a34d843932900b47f03e5"
     },
     {
+      "text": "die Türen",
+      "file": "audio/tanja-correccion-a9a0569b38f9a162c06bf52f.mp3",
+      "bytes": 11664,
+      "sha256": "16b422005f159f24a481041a39e2b18923e42e4f7a25a506d82f25e94ae5c34e"
+    },
+    {
       "text": "die Universität",
       "file": "audio/tanja-correccion-9b2e57a3f36bc61e55616ce1.mp3",
       "bytes": 14544,
       "sha256": "35d90818a6c7c1f9d64c0245ef574e4f93e3c4599cf6e3513c39fa9dd6c32077"
+    },
+    {
+      "text": "die Universitäten",
+      "file": "audio/tanja-correccion-7c70766494f6339157bb87dd.mp3",
+      "bytes": 14256,
+      "sha256": "18e52ec2fed6071c75326ab15e60d1c1d8ce55c922f2271033b18a227200a522"
+    },
+    {
+      "text": "die Väter",
+      "file": "audio/tanja-correccion-3c0211e59f24b8ddd1eb5079.mp3",
+      "bytes": 11232,
+      "sha256": "8faed7e567df5d29b4189eb120b103db2986efe0b08ae8a526234e52ee140987"
+    },
+    {
+      "text": "die Weine",
+      "file": "audio/tanja-correccion-daab57b3a2453d98bc2f7b8b.mp3",
+      "bytes": 11232,
+      "sha256": "f088b0d207502aad8bfcd90528a7ff9b60de345309260f117ec738e503a03116"
     },
     {
       "text": "die Woche",
@@ -800,16 +1298,46 @@
       "sha256": "14aa9fe33d687fadf05f0b78340a5b0dbc6f3c4e930e647fa33760e9ad3dab3b"
     },
     {
+      "text": "die Wochen",
+      "file": "audio/tanja-correccion-7a122032f539f4a9d1335769.mp3",
+      "bytes": 11376,
+      "sha256": "caf24bfd7c2dfe6b9ec8df461f65e61f8b5c49e6f23547861842301e88d99c57"
+    },
+    {
       "text": "die Wohnung",
       "file": "audio/tanja-correccion-e1a2b7aa04d084d0562a29cb.mp3",
       "bytes": 11376,
       "sha256": "59d7c464c30b33e94c7be970ba80bbcd17d4928e0a252e6c2b733fa9d4527388"
     },
     {
+      "text": "die Wohnungen",
+      "file": "audio/tanja-correccion-736894d97b23860fed2fa921.mp3",
+      "bytes": 12096,
+      "sha256": "ddad83164f5d4e9912cda23c82e7c4670170e58f3d7fa680dd59602b60242950"
+    },
+    {
+      "text": "die Zimmer",
+      "file": "audio/tanja-correccion-19ae32cf55e15cb56ff6f6d9.mp3",
+      "bytes": 11232,
+      "sha256": "6671a9d39370a0f7414363a913642e84de3d09e945516031a998d04be0298de0"
+    },
+    {
+      "text": "die Züge",
+      "file": "audio/tanja-correccion-fb9a1c68c2aa5e2a43d286a6.mp3",
+      "bytes": 11520,
+      "sha256": "cf137af1c5422197b2aa58beb87f82965156baee59fb3df22cc1267cc58056b4"
+    },
+    {
       "text": "drei",
       "file": "audio/tanja-correccion-6b70e2d592dd17196b794057.mp3",
       "bytes": 9504,
       "sha256": "297d54dfc0a87d018aa15696aebd3677de359aa9e5d2044a756a7b6ad91fdb67"
+    },
+    {
+      "text": "dreißig",
+      "file": "audio/tanja-correccion-211a0073b640cb262d965613.mp3",
+      "bytes": 11232,
+      "sha256": "8f9a2dd6115b27339791f6b07723b52ab3e5e1aed4c50ccb168029bf07207b86"
     },
     {
       "text": "dreiundachtzig",
@@ -864,12 +1392,6 @@
       "file": "audio/tanja-correccion-c7c7556a0110b2d723bcaed1.mp3",
       "bytes": 11664,
       "sha256": "14f31d0576cc192ae2218581015a9cdbd296eee6df390898a343b72c16b6dbf0"
-    },
-    {
-      "text": "dreißig",
-      "file": "audio/tanja-correccion-211a0073b640cb262d965613.mp3",
-      "bytes": 11232,
-      "sha256": "8f9a2dd6115b27339791f6b07723b52ab3e5e1aed4c50ccb168029bf07207b86"
     },
     {
       "text": "du",
@@ -954,6 +1476,12 @@
       "file": "audio/tanja-correccion-780d84b20d7ae7e629291939.mp3",
       "bytes": 9504,
       "sha256": "2c67f9355a5aa8d3e19503dc057f5c74e03119ddfbd4b157d1ebf8cbe1602614"
+    },
+    {
+      "text": "Entschuldigung",
+      "file": "audio/tanja-correccion-e71b04791a00ccfb0a0b3732.mp3",
+      "bytes": 12384,
+      "sha256": "11dd99ee9d8cebe068626893d1a9d827072ec4c08e8d888bc5c1b49036eae371"
     },
     {
       "text": "er",
@@ -1064,10 +1592,40 @@
       "sha256": "dda7167e2420599551cce4a6f90921e44fd8dfef92ff4616261cae901d3039ec"
     },
     {
+      "text": "Gute Nacht",
+      "file": "audio/tanja-correccion-1a88dbfbc73aecbdc39c62e7.mp3",
+      "bytes": 12240,
+      "sha256": "d2c1ace0d6d07c96bb5497ea246aabc7ce148700bec276a5928bc22c98d11c6d"
+    },
+    {
+      "text": "Guten Abend",
+      "file": "audio/tanja-correccion-fa5eacd79f716293744c3aea.mp3",
+      "bytes": 12960,
+      "sha256": "81c869ef4304a3d30254f06182d823bd9f8e3e04f2138b096c70d9d9cce17650"
+    },
+    {
+      "text": "Guten Morgen",
+      "file": "audio/tanja-correccion-c872cd6d08e13b1c0d98910b.mp3",
+      "bytes": 13248,
+      "sha256": "498391e3f5182d3dd2b568faeea895a0a1424361aa74c1c26c9f07eb232e3d4a"
+    },
+    {
+      "text": "Guten Tag",
+      "file": "audio/tanja-correccion-6b973d266dfceb93f1bb5a68.mp3",
+      "bytes": 12240,
+      "sha256": "0d8f25f343a2924e1a994db1e8fa92026cb0da7cb0b9ab7ff523215da4a96398"
+    },
+    {
       "text": "haben",
       "file": "audio/tanja-correccion-ba9d261f6e9cec059a82b9aa.mp3",
       "bytes": 9936,
       "sha256": "ef5a54a4e7fe53aa5827117639778f6e83929b4c0a35ce9412a0a329d8da964a"
+    },
+    {
+      "text": "Hallo",
+      "file": "audio/tanja-correccion-753692ec36adb4c794c97394.mp3",
+      "bytes": 10080,
+      "sha256": "4483471a4f3348b45ca9bf24a96847ad38655a1c0637c733a23521f6c50a272d"
     },
     {
       "text": "heißen",
@@ -1086,6 +1644,18 @@
       "file": "audio/tanja-correccion-84c92d8abf326bdb52f1fc6c.mp3",
       "bytes": 8496,
       "sha256": "5d0ec2f3ddb2d3861219792747435769bc36b3b0e44be10335d6ee591f630a5a"
+    },
+    {
+      "text": "Ich brauche Hilfe.",
+      "file": "audio/tanja-correccion-da4092712b6cb476ca50287c.mp3",
+      "bytes": 14256,
+      "sha256": "617f774e25cd08ca862c44f3ac83394af5002381a653914a048b3443beffe9d7"
+    },
+    {
+      "text": "Ich heiße Roi.",
+      "file": "audio/tanja-correccion-aae5f68da5a718b7d380a814.mp3",
+      "bytes": 13104,
+      "sha256": "0a06ec25e6feff3b21f0637c17d076d7a76c175f1ac774bcb406795eca3677ab"
     },
     {
       "text": "ihr",
@@ -1310,6 +1880,12 @@
       "sha256": "7396925b5c42f49f7a06ba5990e532a84a31aafb97553b4c233e1267843bc289"
     },
     {
+      "text": "Sie",
+      "file": "audio/tanja-correccion-752dd02be4dfaa40b9511853.mp3",
+      "bytes": 8928,
+      "sha256": "7396925b5c42f49f7a06ba5990e532a84a31aafb97553b4c233e1267843bc289"
+    },
+    {
       "text": "sieben",
       "file": "audio/tanja-correccion-1e9d34deb9f9902732935c78.mp3",
       "bytes": 10656,
@@ -1392,6 +1968,12 @@
       "file": "audio/tanja-correccion-7ab5d8bd3e5fc8eb3ca25215.mp3",
       "bytes": 10656,
       "sha256": "a8baceaafca00e1ff43ab34c284ef05759fc5fa3ba54841c8d4f41a8dda842f6"
+    },
+    {
+      "text": "Tschüss",
+      "file": "audio/tanja-correccion-ae04312b91230acc75758bd3.mp3",
+      "bytes": 9504,
+      "sha256": "a9a1456dd18b82485f8571d62ecde29c78d11c55e461dc3cced9c27de76665c4"
     },
     {
       "text": "verstehen",

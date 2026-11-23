@@ -1,9 +1,9 @@
 {
   "format": "lexico-mazo",
-  "version": 1,
+  "version": 2,
   "deck": {
     "id": "gramatica-correccion",
-    "name": "Gramática_corrección",
+    "name": "Gramática completa",
     "status": "active"
   },
   "words": [

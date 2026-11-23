@@ -1,7 +1,7 @@
 {
   "format": "lexico-catalogo",
   "version": 1,
-  "updated": "2026-11-17",
+  "updated": "2026-11-23",
   "items": [
     {
       "kind": "deck",
@@ -61,28 +61,28 @@
       "kind": "deck",
       "id": "a1-correccion",
       "name": "Alemán · Primeros pasos_corrección",
-      "description": "Copia con artículos, género y audios Microsoft Tanja. Conserva las 168 tarjetas y añade 7 sustantivos de las expresiones.",
+      "description": "Versión preliminar. Copia con artículos, género, plural y audios Microsoft Tanja (singular y plural). Pronombres con género y plural. Conserva las 168 tarjetas y añade 7 sustantivos de las expresiones.",
       "file": "decks/a1_correccion.json",
       "words": 175,
-      "version": 1
+      "version": 2
     },
     {
       "kind": "deck",
       "id": "nouns-a1-100-correccion",
       "name": "Alemán · 100 sustantivos_corrección",
-      "description": "Copia con artículos, género y audios Microsoft Tanja. Conserva los 100 sustantivos originales.",
+      "description": "Versión preliminar. Copia con artículos, género, plural y audios Microsoft Tanja (singular y plural). Conserva los 100 sustantivos originales.",
       "file": "decks/nouns-a1-100_correccion.json",
       "words": 100,
-      "version": 1
+      "version": 2
     },
     {
       "kind": "deck",
       "id": "gramatica-correccion",
-      "name": "Gramática_corrección",
+      "name": "Gramática completa",
       "description": "148 tarjetas en 10 submazos. Frase completa en español y alemán; la palabra resaltada en negrita y subrayado en ambas, y la palabra alemana en la solución. Audio de cada palabra.",
       "file": "decks/gramatica_correccion.json",
       "words": 148,
-      "version": 1
+      "version": 2
     }
   ]
 }
