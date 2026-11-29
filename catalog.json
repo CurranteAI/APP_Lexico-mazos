@@ -1,7 +1,7 @@
 {
   "format": "lexico-catalogo",
   "version": 1,
-  "updated": "2026-11-23",
+  "updated": "2026-11-29",
   "items": [
     {
       "kind": "deck",
@@ -74,6 +74,24 @@
       "file": "decks/gramatica_correccion.json",
       "words": 148,
       "version": 3
+    },
+    {
+      "kind": "deck",
+      "id": "nouns-100-v2",
+      "name": "100 sustantivos v2",
+      "description": "Vocabulario revisado por temas, con audio alemán. Artículo, género y plurales de uso habitual.",
+      "file": "decks/nouns-100-v2.json",
+      "words": 100,
+      "version": 1
+    },
+    {
+      "kind": "deck",
+      "id": "adjectives-50",
+      "name": "50 adjetivos",
+      "description": "Vocabulario revisado por temas, con audio alemán.",
+      "file": "decks/adjectives-50.json",
+      "words": 50,
+      "version": 1
     }
   ]
 }

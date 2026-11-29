@@ -1,0 +1,363 @@
+{
+  "format": "lexico-mazo",
+  "version": 1,
+  "deck": {
+    "id": "adjectives-50",
+    "name": "50 adjetivos",
+    "status": "active"
+  },
+  "audioVoice": "de-DE-TanjaNeural",
+  "audioRate": "-10%",
+  "words": [
+    {
+      "id": "adjectives-50-01-01",
+      "family": "01. Personas y carácter",
+      "de": "kreativ",
+      "es": "creativo",
+      "audio": "audio/tanja-vocab-v2-f45ad1d5f26fc1254706d411.mp3"
+    },
+    {
+      "id": "adjectives-50-01-02",
+      "family": "01. Personas y carácter",
+      "de": "optimistisch",
+      "es": "optimista",
+      "audio": "audio/tanja-vocab-v2-9974062c1437a50cd3120cd2.mp3"
+    },
+    {
+      "id": "adjectives-50-01-03",
+      "family": "01. Personas y carácter",
+      "de": "sympathisch",
+      "es": "simpático",
+      "audio": "audio/tanja-vocab-v2-8fb6008ef45fa2b42ee23d70.mp3"
+    },
+    {
+      "id": "adjectives-50-01-04",
+      "family": "01. Personas y carácter",
+      "de": "nervös",
+      "es": "nervioso",
+      "audio": "audio/tanja-vocab-v2-b1b3f26e7fff0c0e366f4a3a.mp3"
+    },
+    {
+      "id": "adjectives-50-01-05",
+      "family": "01. Personas y carácter",
+      "de": "tolerant",
+      "es": "tolerante",
+      "audio": "audio/tanja-vocab-v2-ed80ec951eb5c9e17ad9204d.mp3"
+    },
+    {
+      "id": "adjectives-50-01-06",
+      "family": "01. Personas y carácter",
+      "de": "sensibel",
+      "es": "sensible",
+      "audio": "audio/tanja-vocab-v2-b7543965fce8e6d6f511aae3.mp3"
+    },
+    {
+      "id": "adjectives-50-01-07",
+      "family": "01. Personas y carácter",
+      "de": "intelligent",
+      "es": "inteligente",
+      "audio": "audio/tanja-vocab-v2-040eb379271f55d0ddbc0abc.mp3"
+    },
+    {
+      "id": "adjectives-50-01-08",
+      "family": "01. Personas y carácter",
+      "de": "spontan",
+      "es": "espontáneo",
+      "audio": "audio/tanja-vocab-v2-e5e10f7b0fbccf34e146f2c1.mp3"
+    },
+    {
+      "id": "adjectives-50-01-09",
+      "family": "01. Personas y carácter",
+      "de": "aktiv",
+      "es": "activo",
+      "audio": "audio/tanja-vocab-v2-3139fcc40f9c93f692033f7c.mp3"
+    },
+    {
+      "id": "adjectives-50-01-10",
+      "family": "01. Personas y carácter",
+      "de": "sozial",
+      "es": "social",
+      "audio": "audio/tanja-vocab-v2-b9aa32123afefcd652a0c7a7.mp3"
+    },
+    {
+      "id": "adjectives-50-02-01",
+      "family": "02. Sabores y alimentos",
+      "de": "frisch",
+      "es": "fresco",
+      "audio": "audio/tanja-vocab-v2-69e86cae43a127b0222e132d.mp3"
+    },
+    {
+      "id": "adjectives-50-02-02",
+      "family": "02. Sabores y alimentos",
+      "de": "salzig",
+      "es": "salado",
+      "audio": "audio/tanja-vocab-v2-b6ef2f2448b6629a69b81a55.mp3"
+    },
+    {
+      "id": "adjectives-50-02-03",
+      "family": "02. Sabores y alimentos",
+      "de": "bitter",
+      "es": "amargo",
+      "audio": "audio/tanja-vocab-v2-bbe8e9531e011540d71bdd2b.mp3"
+    },
+    {
+      "id": "adjectives-50-02-04",
+      "family": "02. Sabores y alimentos",
+      "de": "mild",
+      "es": "suave",
+      "audio": "audio/tanja-vocab-v2-8290c583738717f6ceea216b.mp3"
+    },
+    {
+      "id": "adjectives-50-02-05",
+      "family": "02. Sabores y alimentos",
+      "de": "aromatisch",
+      "es": "aromático",
+      "audio": "audio/tanja-vocab-v2-9b5f0d63c0fc2c3e2a088f8b.mp3"
+    },
+    {
+      "id": "adjectives-50-02-06",
+      "family": "02. Sabores y alimentos",
+      "de": "cremig",
+      "es": "cremoso",
+      "audio": "audio/tanja-vocab-v2-d3e555d88a27171693aad16c.mp3"
+    },
+    {
+      "id": "adjectives-50-02-07",
+      "family": "02. Sabores y alimentos",
+      "de": "scharf",
+      "es": "picante",
+      "audio": "audio/tanja-vocab-v2-c65b733137d39a4a9324efff.mp3"
+    },
+    {
+      "id": "adjectives-50-02-08",
+      "family": "02. Sabores y alimentos",
+      "de": "vegetarisch",
+      "es": "vegetariano",
+      "audio": "audio/tanja-vocab-v2-581e53a064af816dfb45a9a2.mp3"
+    },
+    {
+      "id": "adjectives-50-02-09",
+      "family": "02. Sabores y alimentos",
+      "de": "vegan",
+      "es": "vegano",
+      "audio": "audio/tanja-vocab-v2-1f10711a285fd3cc3ade7cce.mp3"
+    },
+    {
+      "id": "adjectives-50-02-10",
+      "family": "02. Sabores y alimentos",
+      "de": "reif",
+      "es": "maduro",
+      "audio": "audio/tanja-vocab-v2-ab50d9a54477a1a3b433cdb0.mp3"
+    },
+    {
+      "id": "adjectives-50-03-01",
+      "family": "03. Tecnología y formatos",
+      "de": "digital",
+      "es": "digital",
+      "audio": "audio/tanja-vocab-v2-cda3c373f19f1c5114f0f6ec.mp3"
+    },
+    {
+      "id": "adjectives-50-03-02",
+      "family": "03. Tecnología y formatos",
+      "de": "analog",
+      "es": "analógico",
+      "audio": "audio/tanja-vocab-v2-895f7dcdf72d7dd427df527b.mp3"
+    },
+    {
+      "id": "adjectives-50-03-03",
+      "family": "03. Tecnología y formatos",
+      "de": "automatisch",
+      "es": "automático",
+      "audio": "audio/tanja-vocab-v2-f0b7939f865a9137b698f299.mp3"
+    },
+    {
+      "id": "adjectives-50-03-04",
+      "family": "03. Tecnología y formatos",
+      "de": "elektronisch",
+      "es": "electrónico",
+      "audio": "audio/tanja-vocab-v2-8146f4e2671255d67806bd31.mp3"
+    },
+    {
+      "id": "adjectives-50-03-05",
+      "family": "03. Tecnología y formatos",
+      "de": "elektrisch",
+      "es": "eléctrico",
+      "audio": "audio/tanja-vocab-v2-9fe403871bb2703dd98e1133.mp3"
+    },
+    {
+      "id": "adjectives-50-03-06",
+      "family": "03. Tecnología y formatos",
+      "de": "mobil",
+      "es": "móvil",
+      "audio": "audio/tanja-vocab-v2-403b42efc1997638d33da8f5.mp3"
+    },
+    {
+      "id": "adjectives-50-03-07",
+      "family": "03. Tecnología y formatos",
+      "de": "interaktiv",
+      "es": "interactivo",
+      "audio": "audio/tanja-vocab-v2-52ec63c5d0bffbe11dfa6c17.mp3"
+    },
+    {
+      "id": "adjectives-50-03-08",
+      "family": "03. Tecnología y formatos",
+      "de": "kompatibel",
+      "es": "compatible",
+      "audio": "audio/tanja-vocab-v2-b81ecd1764226917651d899d.mp3"
+    },
+    {
+      "id": "adjectives-50-03-09",
+      "family": "03. Tecnología y formatos",
+      "de": "virtuell",
+      "es": "virtual",
+      "audio": "audio/tanja-vocab-v2-be7b20920e522edd5ecdf17b.mp3"
+    },
+    {
+      "id": "adjectives-50-03-10",
+      "family": "03. Tecnología y formatos",
+      "de": "dynamisch",
+      "es": "dinámico",
+      "audio": "audio/tanja-vocab-v2-be2eec241f805472da27fb45.mp3"
+    },
+    {
+      "id": "adjectives-50-04-01",
+      "family": "04. Diseño y cualidades de los objetos",
+      "de": "praktisch",
+      "es": "práctico",
+      "audio": "audio/tanja-vocab-v2-644039d078a71ca9ddb461e2.mp3"
+    },
+    {
+      "id": "adjectives-50-04-02",
+      "family": "04. Diseño y cualidades de los objetos",
+      "de": "stabil",
+      "es": "estable",
+      "audio": "audio/tanja-vocab-v2-b49f1c4fc6fc103edf27fc97.mp3"
+    },
+    {
+      "id": "adjectives-50-04-03",
+      "family": "04. Diseño y cualidades de los objetos",
+      "de": "flexibel",
+      "es": "flexible",
+      "audio": "audio/tanja-vocab-v2-f5c862f72e17967428fda038.mp3"
+    },
+    {
+      "id": "adjectives-50-04-04",
+      "family": "04. Diseño y cualidades de los objetos",
+      "de": "kompakt",
+      "es": "compacto",
+      "audio": "audio/tanja-vocab-v2-34a451d75459298a5b9800bd.mp3"
+    },
+    {
+      "id": "adjectives-50-04-05",
+      "family": "04. Diseño y cualidades de los objetos",
+      "de": "robust",
+      "es": "robusto",
+      "audio": "audio/tanja-vocab-v2-3f650dce81c641b4cf5870ea.mp3"
+    },
+    {
+      "id": "adjectives-50-04-06",
+      "family": "04. Diseño y cualidades de los objetos",
+      "de": "bequem",
+      "es": "cómodo",
+      "audio": "audio/tanja-vocab-v2-a5b27319fca9d48a5e440c13.mp3"
+    },
+    {
+      "id": "adjectives-50-04-07",
+      "family": "04. Diseño y cualidades de los objetos",
+      "de": "elastisch",
+      "es": "elástico",
+      "audio": "audio/tanja-vocab-v2-01aa0a9bcd9d93e83c6b5ce9.mp3"
+    },
+    {
+      "id": "adjectives-50-04-08",
+      "family": "04. Diseño y cualidades de los objetos",
+      "de": "elegant",
+      "es": "elegante",
+      "audio": "audio/tanja-vocab-v2-b4c3858f5f1e123198e835de.mp3"
+    },
+    {
+      "id": "adjectives-50-04-09",
+      "family": "04. Diseño y cualidades de los objetos",
+      "de": "modern",
+      "es": "moderno",
+      "audio": "audio/tanja-vocab-v2-774cdf08f6a80fc9dded9eea.mp3"
+    },
+    {
+      "id": "adjectives-50-04-10",
+      "family": "04. Diseño y cualidades de los objetos",
+      "de": "klassisch",
+      "es": "clásico",
+      "audio": "audio/tanja-vocab-v2-acc3455851492b5319d550b1.mp3"
+    },
+    {
+      "id": "adjectives-50-05-01",
+      "family": "05. Opiniones y valoraciones",
+      "de": "positiv",
+      "es": "positivo",
+      "audio": "audio/tanja-vocab-v2-59708eef00d6f524b16b2ceb.mp3"
+    },
+    {
+      "id": "adjectives-50-05-02",
+      "family": "05. Opiniones y valoraciones",
+      "de": "negativ",
+      "es": "negativo",
+      "audio": "audio/tanja-vocab-v2-f21f49f31d04ffcd422f5036.mp3"
+    },
+    {
+      "id": "adjectives-50-05-03",
+      "family": "05. Opiniones y valoraciones",
+      "de": "ideal",
+      "es": "ideal",
+      "audio": "audio/tanja-vocab-v2-cbc8a8ffa86a593fb890aea1.mp3"
+    },
+    {
+      "id": "adjectives-50-05-04",
+      "family": "05. Opiniones y valoraciones",
+      "de": "normal",
+      "es": "normal",
+      "audio": "audio/tanja-vocab-v2-317b32c143692b9939c197f6.mp3"
+    },
+    {
+      "id": "adjectives-50-05-05",
+      "family": "05. Opiniones y valoraciones",
+      "de": "logisch",
+      "es": "lógico",
+      "audio": "audio/tanja-vocab-v2-4e2bbfa78e8e2506e4b2720b.mp3"
+    },
+    {
+      "id": "adjectives-50-05-06",
+      "family": "05. Opiniones y valoraciones",
+      "de": "realistisch",
+      "es": "realista",
+      "audio": "audio/tanja-vocab-v2-26bdc6f307b53d7508df9cc4.mp3"
+    },
+    {
+      "id": "adjectives-50-05-07",
+      "family": "05. Opiniones y valoraciones",
+      "de": "typisch",
+      "es": "típico",
+      "audio": "audio/tanja-vocab-v2-4aecd0315aa7b6be5f95c1a6.mp3"
+    },
+    {
+      "id": "adjectives-50-05-08",
+      "family": "05. Opiniones y valoraciones",
+      "de": "perfekt",
+      "es": "perfecto",
+      "audio": "audio/tanja-vocab-v2-be90a010f80db4c7953850a8.mp3"
+    },
+    {
+      "id": "adjectives-50-05-09",
+      "family": "05. Opiniones y valoraciones",
+      "de": "akzeptabel",
+      "es": "aceptable",
+      "audio": "audio/tanja-vocab-v2-691f0a2d9e655b7d419a2e5b.mp3"
+    },
+    {
+      "id": "adjectives-50-05-10",
+      "family": "05. Opiniones y valoraciones",
+      "de": "korrekt",
+      "es": "correcto",
+      "audio": "audio/tanja-vocab-v2-3bf4d393f44fa9694c615e63.mp3"
+    }
+  ]
+}

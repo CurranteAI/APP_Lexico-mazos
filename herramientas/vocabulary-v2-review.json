@@ -1,0 +1,1480 @@
+{
+  "reviewed": "2026-11-29",
+  "changes": [
+    {
+      "before": "das Ticket",
+      "after": "die Fahrkarte",
+      "reason": "billete de transporte",
+      "source": "https://es.langenscheidt.com/espanol-aleman/billete"
+    },
+    {
+      "before": "die Tour",
+      "after": "der Ausflug",
+      "reason": "excursión",
+      "source": "https://es.langenscheidt.com/espanol-aleman/excursión"
+    },
+    {
+      "before": "der Manager",
+      "after": "der Geschäftsführer",
+      "reason": "gerente de empresa",
+      "source": "https://es.langenscheidt.com/espanol-aleman/gerente"
+    },
+    {
+      "before": "die Klasse",
+      "after": "der Unterricht",
+      "reason": "clase como enseñanza, no grupo de alumnos",
+      "source": "https://es.langenscheidt.com/espanol-aleman/clase"
+    },
+    {
+      "before": "pikant",
+      "after": "scharf",
+      "reason": "picante, alimentos",
+      "source": "https://es.langenscheidt.com/espanol-aleman/picante"
+    },
+    {
+      "before": "komfortabel",
+      "after": "bequem",
+      "reason": "cómodo",
+      "source": "https://es.langenscheidt.com/espanol-aleman/cómodo"
+    }
+  ],
+  "pluralSources": [
+    "https://www.duden.de/rechtschreibung/Quiz",
+    "https://www.duden.de/rechtschreibung/Kaktus",
+    "https://www.duden.de/rechtschreibung/Pasta",
+    "https://www.duden.de/rechtschreibung/Passwort"
+  ],
+  "provider": "Microsoft Edge via edge-tts",
+  "voice": "de-DE-TanjaNeural",
+  "rate": "-10%",
+  "audio": [
+    {
+      "text": "aktiv",
+      "file": "audio/tanja-vocab-v2-3139fcc40f9c93f692033f7c.mp3",
+      "bytes": 11232,
+      "sha256": "5dfafd6e5fa2895c672ebd2091b47601fdb9451e46bcdb6c5ab4090516eceb5e"
+    },
+    {
+      "text": "akzeptabel",
+      "file": "audio/tanja-vocab-v2-691f0a2d9e655b7d419a2e5b.mp3",
+      "bytes": 12672,
+      "sha256": "28cdbc8ff0d1c26de4c2fd3d5248b8f0559b38c2e94e70937f3c9a3c699020c2"
+    },
+    {
+      "text": "analog",
+      "file": "audio/tanja-vocab-v2-895f7dcdf72d7dd427df527b.mp3",
+      "bytes": 11232,
+      "sha256": "17158844570c498aeec903f3c24546550abc2d9f740a93457c696a5b51c8fe6f"
+    },
+    {
+      "text": "aromatisch",
+      "file": "audio/tanja-vocab-v2-9b5f0d63c0fc2c3e2a088f8b.mp3",
+      "bytes": 12384,
+      "sha256": "4abfbbdcd9f6db3f9c7d8283574276cee08f52dfdf8f4816f50cb5503b8cd36c"
+    },
+    {
+      "text": "automatisch",
+      "file": "audio/tanja-vocab-v2-f0b7939f865a9137b698f299.mp3",
+      "bytes": 13248,
+      "sha256": "3e9ba117fb58dad8155c744b3d8be00d90b9bef16a4c7dd3e9fe530ffb0d5d60"
+    },
+    {
+      "text": "bequem",
+      "file": "audio/tanja-vocab-v2-a5b27319fca9d48a5e440c13.mp3",
+      "bytes": 11232,
+      "sha256": "2cf541d4cfe1678feb53b109d695925766922690ed66586690584e221876b719"
+    },
+    {
+      "text": "bitter",
+      "file": "audio/tanja-vocab-v2-bbe8e9531e011540d71bdd2b.mp3",
+      "bytes": 11232,
+      "sha256": "b857923bd3984c2845964d882afcc8b5c0b9d5bb1237dbc97ee7dd7152c257f1"
+    },
+    {
+      "text": "cremig",
+      "file": "audio/tanja-vocab-v2-d3e555d88a27171693aad16c.mp3",
+      "bytes": 11232,
+      "sha256": "e5d164cb90142412c0dbdb5eda08dc9ddeddfef7d0e03294d4a9b28c8627e970"
+    },
+    {
+      "text": "das Buffet",
+      "file": "audio/tanja-vocab-v2-0102502713b2ab0a64b47f18.mp3",
+      "bytes": 11808,
+      "sha256": "8da6ad8e860e2ab053a11d55c04c66049c4a2ac5550b4557a23ba4c76d98bf0d"
+    },
+    {
+      "text": "das Dessert",
+      "file": "audio/tanja-vocab-v2-5e4d29cbf6f8fb476ff03830.mp3",
+      "bytes": 11664,
+      "sha256": "bef6ca3758e624489fa50c40213dc8391d995a39d5f49009fa922a0870e6d233"
+    },
+    {
+      "text": "das Diplom",
+      "file": "audio/tanja-vocab-v2-75c10112fc9df83d4372d118.mp3",
+      "bytes": 12096,
+      "sha256": "8d8358652ddc2851c92768eb486e91b6cbeb0e64ae0022288f56f230ee8fe61d"
+    },
+    {
+      "text": "das Festival",
+      "file": "audio/tanja-vocab-v2-5f4044b1a0bf8942abee8dad.mp3",
+      "bytes": 12960,
+      "sha256": "001bfade7e91a0432dd5228ceb593f36bb1a367d64d75e83251235242c644ca4"
+    },
+    {
+      "text": "das Golf",
+      "file": "audio/tanja-vocab-v2-1ad93c6d0c276515ba5b204e.mp3",
+      "bytes": 11376,
+      "sha256": "a1de0909e39bd030fdfab8f36ffb3433b891d010110040f4e0061bed2f566949"
+    },
+    {
+      "text": "das Hostel",
+      "file": "audio/tanja-vocab-v2-412094888aa6ca8a34ad45d9.mp3",
+      "bytes": 11808,
+      "sha256": "c507dcfdb428701f0814890c59a007108e62789bdeb563111531a260543b7c15"
+    },
+    {
+      "text": "das Hotel",
+      "file": "audio/tanja-vocab-v2-f4a438a00e1a682775bb93f0.mp3",
+      "bytes": 11520,
+      "sha256": "88b2c5ba7b4410e255ecfde4788edcb6f104ec5cc5f841e21a286e2464d4f82a"
+    },
+    {
+      "text": "das Instrument",
+      "file": "audio/tanja-vocab-v2-c6cff598501380291522735a.mp3",
+      "bytes": 13824,
+      "sha256": "f0bf10fd38d85b25aa0196e5548656d3386f4d76bb3722c3ca1369f25c3a0e87"
+    },
+    {
+      "text": "das Internet",
+      "file": "audio/tanja-vocab-v2-749cd78848dcd204dae379ec.mp3",
+      "bytes": 12816,
+      "sha256": "39d24a7400798232985c8ffafd1499c9eec9b781635a5220510085aeecf1af35"
+    },
+    {
+      "text": "das Kabel",
+      "file": "audio/tanja-vocab-v2-665baf19c300c625b1b88956.mp3",
+      "bytes": 11808,
+      "sha256": "810c3ef7ba68dd3392ab144a5ed49da9f89ab9d5c4fac97a8e908b2dc7a3cf35"
+    },
+    {
+      "text": "das Kissen",
+      "file": "audio/tanja-vocab-v2-1fcb668ac5b68a2b903cdbdb.mp3",
+      "bytes": 11376,
+      "sha256": "a91a8c5ee1ffdb6e1517fe06a55c62b774de802269a8f457c941566b06a3fe81"
+    },
+    {
+      "text": "das Konzert",
+      "file": "audio/tanja-vocab-v2-c0483f3882cf2a18c7d93e92.mp3",
+      "bytes": 12672,
+      "sha256": "ed3da6fd003685fa9ccfb3509bae7ff26e598fa579af753f5e27b89b84a17621"
+    },
+    {
+      "text": "das Mikrofon",
+      "file": "audio/tanja-vocab-v2-f8135e99372c61180abf60ea.mp3",
+      "bytes": 13248,
+      "sha256": "cd5ed7f05692384d95bc13254742021606b0aaf45b446d692badbcf52010433e"
+    },
+    {
+      "text": "das Museum",
+      "file": "audio/tanja-vocab-v2-4c5f1f8551126ba2191b87dd.mp3",
+      "bytes": 12528,
+      "sha256": "925435886d5aaa7900210f465417924110d6e6e7ca741eb80ae074b2218ac93d"
+    },
+    {
+      "text": "das Omelett",
+      "file": "audio/tanja-vocab-v2-b0d5c63a9e6b32e9d29369f1.mp3",
+      "bytes": 12384,
+      "sha256": "54c59a8761bd1d888c29b14ba5b7f221c193ed0ec1b28dd47383bfffafd267b1"
+    },
+    {
+      "text": "das Passwort",
+      "file": "audio/tanja-vocab-v2-436bbfe625faf9885edfdcca.mp3",
+      "bytes": 13392,
+      "sha256": "3803c09fd9b5af509c3a760d079ee1e2157f7149364840722056b9f4cff2cfc3"
+    },
+    {
+      "text": "das Projekt",
+      "file": "audio/tanja-vocab-v2-275082f3781b43bf3b0e402b.mp3",
+      "bytes": 12240,
+      "sha256": "65445ac9f2f5efbea57c5d34b65a7c21ff1e3818a437e22d0d2051e019272189"
+    },
+    {
+      "text": "das Quiz",
+      "file": "audio/tanja-vocab-v2-19969f65b272034c542a536b.mp3",
+      "bytes": 11376,
+      "sha256": "c19665e3fb0daf3f26d4cf982cb5eb75f5e0a6a3bf90f12181ba13169203670e"
+    },
+    {
+      "text": "das Radio",
+      "file": "audio/tanja-vocab-v2-39adc0b2f9d30444daeb2426.mp3",
+      "bytes": 12240,
+      "sha256": "bc94689977e28aeb8a14cde9345fb114085bef7d6376bfe3f01962c2540b68d3"
+    },
+    {
+      "text": "das Sandwich",
+      "file": "audio/tanja-vocab-v2-37c17e69a728b735afda7b9f.mp3",
+      "bytes": 13248,
+      "sha256": "d370c388191e59371ae2c0c0a194140dc20c2caa7d1dfb8516f8254d594ff548"
+    },
+    {
+      "text": "das Sofa",
+      "file": "audio/tanja-vocab-v2-2193c991a692fd18fe6458c5.mp3",
+      "bytes": 11664,
+      "sha256": "36d64752690a53a52deebddfdd8d4e17af47d70f602541ae38e54e8f582a5b8f"
+    },
+    {
+      "text": "das Stadion",
+      "file": "audio/tanja-vocab-v2-a4ac9fdb4df03c6f2b83eea3.mp3",
+      "bytes": 12960,
+      "sha256": "221df5505b0606320aa68120dd0134250c1c69c9faa9bbf758289c56b145d02e"
+    },
+    {
+      "text": "das Symptom",
+      "file": "audio/tanja-vocab-v2-6f77523136b09145db979dd1.mp3",
+      "bytes": 12096,
+      "sha256": "366ef24cfca96275d684ec33a4a662dbde7c53696433eee480de0c6a4cf69a12"
+    },
+    {
+      "text": "das Tablet",
+      "file": "audio/tanja-vocab-v2-14fc10c386c566dbfa874018.mp3",
+      "bytes": 12384,
+      "sha256": "7b05bee9af2244033fc8626660c37d08b3c924ef3197eeadfc323579af8b6f1c"
+    },
+    {
+      "text": "das Taxi",
+      "file": "audio/tanja-vocab-v2-380cbcf49a6fafc6899d145c.mp3",
+      "bytes": 11808,
+      "sha256": "baf5ed79e657d7eeafdad50d91c9a873f71a0598abe549209266217f05426fe0"
+    },
+    {
+      "text": "das Team",
+      "file": "audio/tanja-vocab-v2-57a9bc4b38704bae6c214b88.mp3",
+      "bytes": 11232,
+      "sha256": "e8809042d5fd815b9de01d2e83ec41fdbb912e782c3dda9fbcbfa1a3a9795ba4"
+    },
+    {
+      "text": "das Tennis",
+      "file": "audio/tanja-vocab-v2-33d4ee237b7745f21f1269c6.mp3",
+      "bytes": 11808,
+      "sha256": "d4fab9d8df78b7632a84cbeff42778461cb777fa2e21449b9462560235d076d0"
+    },
+    {
+      "text": "das Terminal",
+      "file": "audio/tanja-vocab-v2-bebafefce3b0ab89e78fc505.mp3",
+      "bytes": 12816,
+      "sha256": "6de66e1c4b4ed51f26897687c982f0f4751848dddec8fdf4975a73b53586ace7"
+    },
+    {
+      "text": "das Theater",
+      "file": "audio/tanja-vocab-v2-83110973e33c1e8a7ee334e6.mp3",
+      "bytes": 12384,
+      "sha256": "8e1141cb9aab86cf7ad9dfed000034ad717c2e1084267717fa7d8ba691c527a6"
+    },
+    {
+      "text": "das Thema",
+      "file": "audio/tanja-vocab-v2-0fc28caef3470aef8c1d1973.mp3",
+      "bytes": 11232,
+      "sha256": "ddc79498d8a7c59d753c4a005426eca37cfdf15eb6eaf8c71a1a8a76e256f01a"
+    },
+    {
+      "text": "das Training",
+      "file": "audio/tanja-vocab-v2-89ff07589a3a0190d81054bc.mp3",
+      "bytes": 12240,
+      "sha256": "8c08ce709cb07881b6dae686ad69f28c6bd69cfa407098a2813c6a20f80708c4"
+    },
+    {
+      "text": "das Virus",
+      "file": "audio/tanja-vocab-v2-5c4f5103c5a0b8a64cf959f0.mp3",
+      "bytes": 12240,
+      "sha256": "6f6ef0dc9ce1c098c4329b480ac5812057cfe16b60951320f0708966604c332b"
+    },
+    {
+      "text": "das Visum",
+      "file": "audio/tanja-vocab-v2-a4cc566f5ef2a6766bc97743.mp3",
+      "bytes": 12096,
+      "sha256": "c58698ab07382c56f73f35fa2f5a2b6d4024e2e16efe47f2eb162c7b77ea0a3b"
+    },
+    {
+      "text": "das Yoga",
+      "file": "audio/tanja-vocab-v2-5e406d13804165bc147765ad.mp3",
+      "bytes": 11376,
+      "sha256": "09d7d841bed0be69a2361147460dffdc84a5adcf84ca19b4f4924cafe2ee7bb8"
+    },
+    {
+      "text": "das Zebra",
+      "file": "audio/tanja-vocab-v2-149bc012e6fc74e34d157c4a.mp3",
+      "bytes": 12960,
+      "sha256": "54bf9755036fa4dea0eb97ef0c5b01e1fa011f71bcb69923d74b46dba62cebaf"
+    },
+    {
+      "text": "der Ausflug",
+      "file": "audio/tanja-vocab-v2-f37141f429de79a8859567c5.mp3",
+      "bytes": 12384,
+      "sha256": "00894b84b82c482e1a211fe14a48854471aceb0553827fc5a00fd9bc4089888e"
+    },
+    {
+      "text": "der Balkon",
+      "file": "audio/tanja-vocab-v2-ff29981f98a81bfc00290756.mp3",
+      "bytes": 12096,
+      "sha256": "1fed3663878f4a26bc4ad1db7cdfaf8b27d1b321862e1e3abd80e2fe4840c4a5"
+    },
+    {
+      "text": "der Basketball",
+      "file": "audio/tanja-vocab-v2-2192e7d93597d66fb424ac1e.mp3",
+      "bytes": 13248,
+      "sha256": "59d5097f04f99a7f04c5002e90a79e1dbca47c04364d24723b3bd3fc294b34e4"
+    },
+    {
+      "text": "der Computer",
+      "file": "audio/tanja-vocab-v2-4d0defe675b425c2675309ac.mp3",
+      "bytes": 12528,
+      "sha256": "fbcb723e96c5ac4fdeb327c12364b9731d15864abdc8ca88ca8b0bc27d0b8455"
+    },
+    {
+      "text": "der Delfin",
+      "file": "audio/tanja-vocab-v2-38626485c57a55806cf507e2.mp3",
+      "bytes": 12384,
+      "sha256": "6b5e09b3cc57471e2bcfe4365f742a33392c5b100a93128d2e7a91e1692ad1db"
+    },
+    {
+      "text": "der Elefant",
+      "file": "audio/tanja-vocab-v2-31f8ba1ba17209705f70974a.mp3",
+      "bytes": 12816,
+      "sha256": "e5d0ec964ad6416c91d852b0d62475699b738c6279d584e3cb914aa60e1da401"
+    },
+    {
+      "text": "der Film",
+      "file": "audio/tanja-vocab-v2-2f0ec747beed8288a11ffa70.mp3",
+      "bytes": 11232,
+      "sha256": "5a676752c67ca9140e9851f2b2071637c7d0b715322be761e3bafc3cbd358a9a"
+    },
+    {
+      "text": "der Fußball",
+      "file": "audio/tanja-vocab-v2-c0bc54a3dcae672d71d5dcd7.mp3",
+      "bytes": 12384,
+      "sha256": "61a527c5d0d7862d585a5c410f7d5a322a2048afc88afe9dc94f0b71948a982b"
+    },
+    {
+      "text": "der Geschäftsführer",
+      "file": "audio/tanja-vocab-v2-87359f7756374860b54bc13d.mp3",
+      "bytes": 15264,
+      "sha256": "78f44d41273d1cdb3fa0559f09a75cfde039dea3a387b2ffff16222907d04205"
+    },
+    {
+      "text": "der Gorilla",
+      "file": "audio/tanja-vocab-v2-c5e77026e28d437da9e831e5.mp3",
+      "bytes": 12096,
+      "sha256": "4fd0c26a3ee25d6ba416b40dfc5610fe148edf7d435652f2a32893e8afc2eb3d"
+    },
+    {
+      "text": "der Job",
+      "file": "audio/tanja-vocab-v2-75c9561d41a7e4d09ba3760b.mp3",
+      "bytes": 11232,
+      "sha256": "6ef3c256fb8c4af97a4f58050cabff53ff06333e3c481b7590d90bee7f2456db"
+    },
+    {
+      "text": "der Joghurt",
+      "file": "audio/tanja-vocab-v2-ab42a87439d027844df12c3b.mp3",
+      "bytes": 12384,
+      "sha256": "f8355370359cdb9d79ac9ed92618c2af4a2e06254595eb935ab48d65a1c512fd"
+    },
+    {
+      "text": "der Kaktus",
+      "file": "audio/tanja-vocab-v2-5c0ace52ba320fd126ebc525.mp3",
+      "bytes": 12672,
+      "sha256": "5203cf3bd4dda47130c60baaad7c46470be38b4d56f675b3ed950c3ccd83252b"
+    },
+    {
+      "text": "der Kollege",
+      "file": "audio/tanja-vocab-v2-8d76dec7ecb6691db7c627b2.mp3",
+      "bytes": 11952,
+      "sha256": "540c7ac3c813184d6843604ff7483e7db2410195d822a3af8b39c7d3862a287e"
+    },
+    {
+      "text": "der Kurs",
+      "file": "audio/tanja-vocab-v2-9bed934da45ba8ce82735d87.mp3",
+      "bytes": 11376,
+      "sha256": "58f54bb32a87c0fa99d22dab5078b6eb194a6dfa21d2cc110a4bd88e16977420"
+    },
+    {
+      "text": "der Laptop",
+      "file": "audio/tanja-vocab-v2-108439034c15cd32ab3acd5a.mp3",
+      "bytes": 11808,
+      "sha256": "99cb34370c025b6f3bbfcfd15d32af881ece41adb798b63769ee591284ecadd1"
+    },
+    {
+      "text": "der Leopard",
+      "file": "audio/tanja-vocab-v2-6a3f1b2d99e5165b557d23ea.mp3",
+      "bytes": 12816,
+      "sha256": "67a806d38b43c5acb712f3f8d9509a6e9ebb0a20fab4bce9244ac48cc9d3bd01"
+    },
+    {
+      "text": "der Monitor",
+      "file": "audio/tanja-vocab-v2-07a8d2638dd5dc159f065dad.mp3",
+      "bytes": 12816,
+      "sha256": "7400033e8c529e729726a6df386c7cfdace84b57f837904d53300a7c98be3168"
+    },
+    {
+      "text": "der Pilot",
+      "file": "audio/tanja-vocab-v2-7840165adfd16ad3d8edf111.mp3",
+      "bytes": 12240,
+      "sha256": "1babeb185179dbf678b5440d27afa921af7761b3334be5b538399fde075aeea6"
+    },
+    {
+      "text": "der Salat",
+      "file": "audio/tanja-vocab-v2-ca2cab8f2cb645c7bc5def91.mp3",
+      "bytes": 11952,
+      "sha256": "bd8246d8eff487141e1488d08b0f683bdc9831b534a95f0c50d41d4607500827"
+    },
+    {
+      "text": "der Sport",
+      "file": "audio/tanja-vocab-v2-40dfa339e73864c8cbfc31fe.mp3",
+      "bytes": 11664,
+      "sha256": "a8b2469feae0793fc5711bcb50b51b49b2b8695c2e91c46bc0d1ff5d34aa38a3"
+    },
+    {
+      "text": "der Test",
+      "file": "audio/tanja-vocab-v2-8c24b99dfaaabd8210a8db42.mp3",
+      "bytes": 11376,
+      "sha256": "4b929c0574c6b273edcf869936fa92318854c26d33cf9c82c16131e1c0afb180"
+    },
+    {
+      "text": "der Text",
+      "file": "audio/tanja-vocab-v2-6d6894fb6936d97290aec8f9.mp3",
+      "bytes": 11664,
+      "sha256": "d36f1b6017ae10c7737ffc286f96ed3231e12799330b547f858679bd358d4337"
+    },
+    {
+      "text": "der Tiger",
+      "file": "audio/tanja-vocab-v2-2c67b999d70d17d7c2fa0709.mp3",
+      "bytes": 11808,
+      "sha256": "0885f12a4b3f55f908782b03926cbbf0ec9b79386fa12ce0cc3b75940dc0fa1c"
+    },
+    {
+      "text": "der Tourist",
+      "file": "audio/tanja-vocab-v2-1f81b89a455dd2b3e53e5358.mp3",
+      "bytes": 12240,
+      "sha256": "44a2a8b8ba269529b4fbddae9992bb737d29b28f855c11ed9218c6448fe315d9"
+    },
+    {
+      "text": "der Unterricht",
+      "file": "audio/tanja-vocab-v2-9acd86ca737f063620759a28.mp3",
+      "bytes": 13392,
+      "sha256": "0fde69c89d04514a12c961e74c712cbef67dac390d980439e94c55dacc6549ad"
+    },
+    {
+      "text": "der Volleyball",
+      "file": "audio/tanja-vocab-v2-fdf3bfe98cce11842116190b.mp3",
+      "bytes": 12816,
+      "sha256": "f6859c43d7a1839bdf02db6f9da6d7093371b68b2b8e63d47e1ad170277f7ea5"
+    },
+    {
+      "text": "die Allergie",
+      "file": "audio/tanja-vocab-v2-550c73cead646c5e75e7cb28.mp3",
+      "bytes": 11952,
+      "sha256": "eb30b297f4a34fcd9519d434ac0719c1227917273344beecd42ac94a9886f81a"
+    },
+    {
+      "text": "die Allergien",
+      "file": "audio/tanja-vocab-v2-92453ccd80af8b3567e80f73.mp3",
+      "bytes": 12816,
+      "sha256": "35197aaa9c69e8a9d7756d6cdd82ecb5dd0cfbd8bdcfc3d880a7b5a79c2fa513"
+    },
+    {
+      "text": "die App",
+      "file": "audio/tanja-vocab-v2-56606275661cd324e92e684c.mp3",
+      "bytes": 11232,
+      "sha256": "57f24c4e96bcf4c57e9711aef16b6f0215a99d57974613298132bcdde569dc85"
+    },
+    {
+      "text": "die Apps",
+      "file": "audio/tanja-vocab-v2-284ce5bed76de3af7c83338f.mp3",
+      "bytes": 11232,
+      "sha256": "c90253e3e4de7541da2a67d126195a55fefbdd37e74bf4680c3959be0e6ec7bc"
+    },
+    {
+      "text": "die Ausflüge",
+      "file": "audio/tanja-vocab-v2-988a919c7085db3717814140.mp3",
+      "bytes": 13104,
+      "sha256": "e02cd21acd93796546c4c1a7575a0d93147dddc4acf6ec579bed2803c9683971"
+    },
+    {
+      "text": "die Balkone",
+      "file": "audio/tanja-vocab-v2-64fc8aca2580304a13ac3156.mp3",
+      "bytes": 12096,
+      "sha256": "9232a4a5d7265f0a30a7c00fe0ecf6d1ecc988bd579fec6f899dfd7d159291b2"
+    },
+    {
+      "text": "die Buffets",
+      "file": "audio/tanja-vocab-v2-8092447384867b33af751837.mp3",
+      "bytes": 11808,
+      "sha256": "36866b545a691bebf5bb11f4b8866f2ead1c398551229901a22b225e444bc149"
+    },
+    {
+      "text": "die Computer",
+      "file": "audio/tanja-vocab-v2-15dead717905e564c61561fb.mp3",
+      "bytes": 12528,
+      "sha256": "bff56cbd2b94a2f2f7f8cdbcba836ae595e003e8b1c9d13be8804e149a8acf49"
+    },
+    {
+      "text": "die Delfine",
+      "file": "audio/tanja-vocab-v2-9eabf2c9374046b1482da305.mp3",
+      "bytes": 12384,
+      "sha256": "e8f681b3fa79f4bf3d168913a84528e89b451f6a4dab9aec37e9433eca9b7266"
+    },
+    {
+      "text": "die Desserts",
+      "file": "audio/tanja-vocab-v2-a3f7ead44fae75bf798e13a2.mp3",
+      "bytes": 12096,
+      "sha256": "986192b5bc5418a531b164adbb84fa454eb31b00dcfdf47452077e04d3ca4d8d"
+    },
+    {
+      "text": "die Diplome",
+      "file": "audio/tanja-vocab-v2-68f4fe911e076b8cd1ff1967.mp3",
+      "bytes": 12384,
+      "sha256": "b6f1b19af530a72c16480fbc3bc0047727b802f3a6987020e2d0847b04466f5e"
+    },
+    {
+      "text": "die Dusche",
+      "file": "audio/tanja-vocab-v2-ddcadf8bd419bba005dc6b32.mp3",
+      "bytes": 11376,
+      "sha256": "93a242677a8ed57a36d9aa0c611b49c341d4e1ed14daa5733bfd41286f77009c"
+    },
+    {
+      "text": "die Duschen",
+      "file": "audio/tanja-vocab-v2-475d5625d9a8e212a1c3d1a1.mp3",
+      "bytes": 11520,
+      "sha256": "128820edaa9acdf6c73d50cb21a9ba1b6a60180dfdfd8ba69633c3dc256bfae4"
+    },
+    {
+      "text": "die E-Mail",
+      "file": "audio/tanja-vocab-v2-f07ce6867141d0926230b608.mp3",
+      "bytes": 11232,
+      "sha256": "44170713328bab1025dbd92229d76cb707450b8f418ed7b8a2d9c6b9645da836"
+    },
+    {
+      "text": "die E-Mails",
+      "file": "audio/tanja-vocab-v2-a95cc5332c93e9486e17d50a.mp3",
+      "bytes": 12384,
+      "sha256": "37b4f32ab0ed7db0786bdf0ea5a3aea2986c5da18af7bb9078114e2f5a52740d"
+    },
+    {
+      "text": "die Elefanten",
+      "file": "audio/tanja-vocab-v2-8a28c2a5064b6e42fbf9247f.mp3",
+      "bytes": 13248,
+      "sha256": "4c3f7ba82f13c0b9050027a0720dd3868ff8eb14a81acb025b1eaaf9ed1fa3ce"
+    },
+    {
+      "text": "die Fahrkarte",
+      "file": "audio/tanja-vocab-v2-a686f51d062d36cab1e09fb9.mp3",
+      "bytes": 12816,
+      "sha256": "10811a4740eb9b1e7f1c7a32be98178c9b9c5841a9691a678c4a72d5c2cf578f"
+    },
+    {
+      "text": "die Fahrkarten",
+      "file": "audio/tanja-vocab-v2-b2ac5a4b7b50cfffa63d2080.mp3",
+      "bytes": 13248,
+      "sha256": "105d8ff7f40fda526aa3c0fbfdc9ff2c523948d22ff8569391d3f2ad4227d8c8"
+    },
+    {
+      "text": "die Festivals",
+      "file": "audio/tanja-vocab-v2-2e633385140d09448c7bb085.mp3",
+      "bytes": 13680,
+      "sha256": "57f31df21cbca271e2ceb2374600a0ea3a1f62a3040d4cfc2da9fb2bca324346"
+    },
+    {
+      "text": "die Filme",
+      "file": "audio/tanja-vocab-v2-be8f6f0589ffe1ea5b6400aa.mp3",
+      "bytes": 11376,
+      "sha256": "2306382cf0a6176229bc030ff729347078c3329dba6c4bd82538cfec0a88960b"
+    },
+    {
+      "text": "die Firma",
+      "file": "audio/tanja-vocab-v2-927bb49f1fa2a3324662f23c.mp3",
+      "bytes": 11232,
+      "sha256": "b125739de6902b065692e29ff36d2a6f1be7ccfc7b06fc22b790f5c6bf211a45"
+    },
+    {
+      "text": "die Firmen",
+      "file": "audio/tanja-vocab-v2-31c6e7e8484c14ca9022c60d.mp3",
+      "bytes": 11952,
+      "sha256": "77d8203e30747e1480d3979d01a82f51fce5fb9195ad34a8078d165eba203747"
+    },
+    {
+      "text": "die Galerie",
+      "file": "audio/tanja-vocab-v2-20fa00b6ae587603579fd8ba.mp3",
+      "bytes": 11376,
+      "sha256": "28acb79e5031e9040c2a1cffa5fd3f37e8281eb58ffb7a5cf42302a5cfdf095d"
+    },
+    {
+      "text": "die Galerien",
+      "file": "audio/tanja-vocab-v2-63f183953f481a063fa48589.mp3",
+      "bytes": 12384,
+      "sha256": "c1c711ab2ae6106c2f88b1a02a8f30ced6f60dbc95ace9f2165b9f9002979802"
+    },
+    {
+      "text": "die Garage",
+      "file": "audio/tanja-vocab-v2-2f350a41b665a48daa9f010b.mp3",
+      "bytes": 12384,
+      "sha256": "3f109cfe475572d1968a8d79859809555795798ae7babe25bd9ccfc2ab6e27a8"
+    },
+    {
+      "text": "die Garagen",
+      "file": "audio/tanja-vocab-v2-2f135ac825ccb233abb23811.mp3",
+      "bytes": 12384,
+      "sha256": "c61cf4546aaeabdab950ba981914fee8233e51d9fd6edff108c581ddbdd161bb"
+    },
+    {
+      "text": "die Geschäftsführer",
+      "file": "audio/tanja-vocab-v2-a3c07d0d5917e95f7ffaac85.mp3",
+      "bytes": 14832,
+      "sha256": "bab90557298fd2eb95f2bf75a067f84f6380c5b0467bd3256615b406fe1d2300"
+    },
+    {
+      "text": "die Giraffe",
+      "file": "audio/tanja-vocab-v2-9c6aca734fdc15633f9db020.mp3",
+      "bytes": 12240,
+      "sha256": "aa7e897ca4718962944e8010f25d228d712811ec5508c0848e412478dfa2d3b6"
+    },
+    {
+      "text": "die Giraffen",
+      "file": "audio/tanja-vocab-v2-bbe34bf1c2552b68da6ec509.mp3",
+      "bytes": 12240,
+      "sha256": "619a23403e8274dce0b875369c203465ce0a52db0a9df273ddd3d7b30e8729db"
+    },
+    {
+      "text": "die Gorillas",
+      "file": "audio/tanja-vocab-v2-47224888c2aa6562d83d15f1.mp3",
+      "bytes": 12816,
+      "sha256": "cc82a63a567ea0ca8be304387b65c2a6a7cd51d69b0fb2f9449a18417966cf72"
+    },
+    {
+      "text": "die Grammatik",
+      "file": "audio/tanja-vocab-v2-c83b8bc0ea6ff5afb2790cc5.mp3",
+      "bytes": 12672,
+      "sha256": "11d5c2218ea37993a73bba26705e53de385d3750c734b7921360f3725c027a78"
+    },
+    {
+      "text": "die Grammatiken",
+      "file": "audio/tanja-vocab-v2-b42033d9f516d241e91d21ae.mp3",
+      "bytes": 13680,
+      "sha256": "23a8352be748e928342404bc0efea4ef2410d1d94d236ae0a5f89462b718cc08"
+    },
+    {
+      "text": "die Hostels",
+      "file": "audio/tanja-vocab-v2-27f190d217326dff63af5002.mp3",
+      "bytes": 12672,
+      "sha256": "25aa56bee261d56f774293c895e806013062f8f4b50821003eae8193313c50aa"
+    },
+    {
+      "text": "die Hotels",
+      "file": "audio/tanja-vocab-v2-98aa131d2a0c42891ebe322f.mp3",
+      "bytes": 12528,
+      "sha256": "ce51b0c458c9e05afec0a06c8ba316c16f2e5cf01c7563051f99f33920c566ed"
+    },
+    {
+      "text": "die Industrie",
+      "file": "audio/tanja-vocab-v2-59cdba05151326204e5efa85.mp3",
+      "bytes": 12672,
+      "sha256": "8d9b6380c5bc431c35ef80c580a326e9f01020d4fd6b646cf354e12f32fcad05"
+    },
+    {
+      "text": "die Industrien",
+      "file": "audio/tanja-vocab-v2-5d12bb6e72d363f1e1105b01.mp3",
+      "bytes": 13536,
+      "sha256": "fd50fe2678f91d73f64c23208e810c0fb2b402d8831cf529d40d59eced93f435"
+    },
+    {
+      "text": "die Infektion",
+      "file": "audio/tanja-vocab-v2-67319040fbd317e4156eb6a6.mp3",
+      "bytes": 13392,
+      "sha256": "145829564d98bce143c8f87e3658d34ef2bd0e773fdc6f671b859bb8b87e6743"
+    },
+    {
+      "text": "die Infektionen",
+      "file": "audio/tanja-vocab-v2-9a6304157a4b37facc3b8ae4.mp3",
+      "bytes": 13968,
+      "sha256": "c11d7d63a37781d42881edbf526ec272a4d31906aa18b8bf98321e4dabc6a776"
+    },
+    {
+      "text": "die Instrumente",
+      "file": "audio/tanja-vocab-v2-d40eca000c3845347aa1b086.mp3",
+      "bytes": 13824,
+      "sha256": "e951309ed0f9fc607579ab1b20be048df4b2f76b2f40addd630c267b989792e1"
+    },
+    {
+      "text": "die Jobs",
+      "file": "audio/tanja-vocab-v2-916c3ef24149c6840ff73302.mp3",
+      "bytes": 11376,
+      "sha256": "1848bc77ca3b523922503874bd5852aa425109220bc2cf372037c43c81ef3f03"
+    },
+    {
+      "text": "die Joghurts",
+      "file": "audio/tanja-vocab-v2-19171c7ac49feeef400f1882.mp3",
+      "bytes": 12960,
+      "sha256": "de551b63452c51dcad7df40b57de8e1c0e64959b4c68ad4d7b58f08b76acca30"
+    },
+    {
+      "text": "die Kabel",
+      "file": "audio/tanja-vocab-v2-24daad85937888abe54af787.mp3",
+      "bytes": 11808,
+      "sha256": "063e9d8f4dd82287c23c5e01bd71d6975b79cb710dc697b4444a86d773f2b032"
+    },
+    {
+      "text": "die Kakteen",
+      "file": "audio/tanja-vocab-v2-b81ddd75dddb93dad8b14852.mp3",
+      "bytes": 12672,
+      "sha256": "f0d52bf9b35ffb7659d7e82779638cc01a529e3e8b0211e1538cb890dde22aa4"
+    },
+    {
+      "text": "die Kamera",
+      "file": "audio/tanja-vocab-v2-d461aaf0b5b04f0794e2d8d9.mp3",
+      "bytes": 11808,
+      "sha256": "f095c073504374e6385a57a1bc5ec97ccf983500be4d6bfab8fa3adf70b149cf"
+    },
+    {
+      "text": "die Kameras",
+      "file": "audio/tanja-vocab-v2-c9c1d62e558400cbdf8d089e.mp3",
+      "bytes": 12816,
+      "sha256": "f97f1c15d043e9c07ba2c1bf4118956c6c164b04f4a1433049877da224d508c9"
+    },
+    {
+      "text": "die Karriere",
+      "file": "audio/tanja-vocab-v2-650efbcfbbeb235f137d135c.mp3",
+      "bytes": 12528,
+      "sha256": "074b754a7e9a9637a2e9c2d810ecc907d3a2c4c8379ed1f4d9c42aef1c655f31"
+    },
+    {
+      "text": "die Karrieren",
+      "file": "audio/tanja-vocab-v2-963d8ce289a52a9329c1b2a4.mp3",
+      "bytes": 12960,
+      "sha256": "d46c0e6595e44a488df62dfbdeea95e37d03fe68622d30989e22e3af1b35ea23"
+    },
+    {
+      "text": "die Kissen",
+      "file": "audio/tanja-vocab-v2-8c7857f4dba6134c48ffff8f.mp3",
+      "bytes": 11376,
+      "sha256": "62b62d86abcdeb9e76e9deddedab84f6677b72dc2a8c67f0b2a9f404acde7733"
+    },
+    {
+      "text": "die Klinik",
+      "file": "audio/tanja-vocab-v2-7fb2721320fb28cda26fb0e7.mp3",
+      "bytes": 12096,
+      "sha256": "189df9b6cd734c7efc9d6425ecc540e6ac0e390097bb7d6619b7d2c88d646e9f"
+    },
+    {
+      "text": "die Kliniken",
+      "file": "audio/tanja-vocab-v2-bfc05bc5ff28330f91c6402a.mp3",
+      "bytes": 12528,
+      "sha256": "a2143707b6ce048200c35d621dee46e94fe6850fc0fc205190f3c6c0c9100a41"
+    },
+    {
+      "text": "die Kollegen",
+      "file": "audio/tanja-vocab-v2-0c2adf0352e720426d4a7b9a.mp3",
+      "bytes": 11808,
+      "sha256": "bcecea553315afcf80f680d69f9803b5668287eaddb8f9221d003e9cd6c01d8e"
+    },
+    {
+      "text": "die Konferenz",
+      "file": "audio/tanja-vocab-v2-2fd111347a4f6ca5561220f1.mp3",
+      "bytes": 12960,
+      "sha256": "7db5c75b97cca07dbcedde5fae77d40388e079750595378536e5f974f1583d43"
+    },
+    {
+      "text": "die Konferenzen",
+      "file": "audio/tanja-vocab-v2-e5d4d589b65fc932be4b1141.mp3",
+      "bytes": 13680,
+      "sha256": "7bdb70b4f350a0ec7a7a5a90a01df88f79796b48b645a67d46338097cd02d4d1"
+    },
+    {
+      "text": "die Konzerte",
+      "file": "audio/tanja-vocab-v2-9995ee5fee0634b7f08c2d8e.mp3",
+      "bytes": 12384,
+      "sha256": "044a171c8c94e0d7dcf074cc579f082a30a4b2819df3e324de92f7d47ad765a3"
+    },
+    {
+      "text": "die Kurse",
+      "file": "audio/tanja-vocab-v2-96e7d9e6e15cc515d31ba124.mp3",
+      "bytes": 11808,
+      "sha256": "d3302987a49757bf824e9b2efa2a35ca4e66147392b47c7208e62c1134f409e4"
+    },
+    {
+      "text": "die Lampe",
+      "file": "audio/tanja-vocab-v2-e5bee728d71bfe5fc4f80311.mp3",
+      "bytes": 11232,
+      "sha256": "73e5b0796e82189dd7edc8caf010f1546fabab1ddffbd7205038d036d73aaabf"
+    },
+    {
+      "text": "die Lampen",
+      "file": "audio/tanja-vocab-v2-38fad9b6cac20f40753ecbdc.mp3",
+      "bytes": 11376,
+      "sha256": "372651a7d5db1baee1347be32f4e61d47a51ddbf21da79de46dd5d7c09ab933c"
+    },
+    {
+      "text": "die Laptops",
+      "file": "audio/tanja-vocab-v2-44dcd5fe94bab7b94b4d57c9.mp3",
+      "bytes": 12384,
+      "sha256": "f612b6e346ae6bcf3c4ef811321b3b49134c3d38b67f16650d13bf57960018cf"
+    },
+    {
+      "text": "die Lektion",
+      "file": "audio/tanja-vocab-v2-f5464a71eb4a03d39b358f0f.mp3",
+      "bytes": 12384,
+      "sha256": "e3569d68b2ff24ecf05f1cf63ef42693d62e155f699d92c207ced6cc1fbc07e6"
+    },
+    {
+      "text": "die Lektionen",
+      "file": "audio/tanja-vocab-v2-ae713d0128b16617de65952a.mp3",
+      "bytes": 13104,
+      "sha256": "3d975210031ac7118f5de8965e3462109b434505ad994fa417ffc318cc809a8d"
+    },
+    {
+      "text": "die Leoparden",
+      "file": "audio/tanja-vocab-v2-ca9103bfb79805fd635bf163.mp3",
+      "bytes": 12816,
+      "sha256": "7b2480f7f32930992c10c74b3f9e83b8f1c142ff6018f578c9b92b986ac2dc62"
+    },
+    {
+      "text": "die Matratze",
+      "file": "audio/tanja-vocab-v2-75635cf6d78253796f781dce.mp3",
+      "bytes": 12240,
+      "sha256": "a57e5bc12bb485ff58fd6ed97c8e292caeea83417ba1b9f3f0ba732a4765c7ed"
+    },
+    {
+      "text": "die Matratzen",
+      "file": "audio/tanja-vocab-v2-373eb542fd92644eeb41cb8a.mp3",
+      "bytes": 12240,
+      "sha256": "35116513ce32fffe0bb83535f2b25a8f64cebe8884929a561c62f8531b61162d"
+    },
+    {
+      "text": "die Medaille",
+      "file": "audio/tanja-vocab-v2-559a95518bc399e95c29ef93.mp3",
+      "bytes": 12096,
+      "sha256": "f6fde1addf0d61725eff87be4fbe950ccbc4c17ced8649f642852afb1d3ce91d"
+    },
+    {
+      "text": "die Medaillen",
+      "file": "audio/tanja-vocab-v2-916bc2595f5417689319d7e3.mp3",
+      "bytes": 12672,
+      "sha256": "d28f345f8b2dfc9caf0a947145ce4e5a52ccc090a481e79f6ded88ace10dbc42"
+    },
+    {
+      "text": "die Medizin",
+      "file": "audio/tanja-vocab-v2-d9ec4412ccf7af2c07a7238e.mp3",
+      "bytes": 12384,
+      "sha256": "8c4c751d88389b4dd242a6f9d9b8f84365689d28e6b5a922761ef3e9a291b785"
+    },
+    {
+      "text": "die Methode",
+      "file": "audio/tanja-vocab-v2-4847d05c9d0379b37444f47d.mp3",
+      "bytes": 11952,
+      "sha256": "1526c03903b8c169c4e7845f89911562205cf7c358a742da67db815068595c06"
+    },
+    {
+      "text": "die Methoden",
+      "file": "audio/tanja-vocab-v2-2e083ed363bf5ab7567e79dc.mp3",
+      "bytes": 12240,
+      "sha256": "5f53456db50d7b20f44c763d42cafe974a6f1d186f2eec504f7a4e6b2ee713c0"
+    },
+    {
+      "text": "die Mikrofone",
+      "file": "audio/tanja-vocab-v2-c8c06cc64569b7b53751375e.mp3",
+      "bytes": 13392,
+      "sha256": "d4fc3d7d29aa44f6a02b880894f10552b6ee4cf0f12e346f1fa4faab8b6d3eca"
+    },
+    {
+      "text": "die Monitore",
+      "file": "audio/tanja-vocab-v2-77cbcb443d1d526d318ff638.mp3",
+      "bytes": 13248,
+      "sha256": "330d55009d01379b749934d7d4a64dd04c9d3d7d01345d7da23c9dd51cb3177d"
+    },
+    {
+      "text": "die Museen",
+      "file": "audio/tanja-vocab-v2-7d31a811c60a978ea932b3eb.mp3",
+      "bytes": 11808,
+      "sha256": "f61b7fcd32493d64839631daa8514ce6616a9c58e0a1d6292fb8da2e1a2ca535"
+    },
+    {
+      "text": "die Musik",
+      "file": "audio/tanja-vocab-v2-05a4457bddae90e88574f164.mp3",
+      "bytes": 11520,
+      "sha256": "b3773885ed7a81a4c7f005f3fea0ad860800916347ffc874fafba6dc42c62051"
+    },
+    {
+      "text": "die Omeletts",
+      "file": "audio/tanja-vocab-v2-484f1a25fa5c6d42631a7495.mp3",
+      "bytes": 12096,
+      "sha256": "2809cff1d82a2ce306fffe8914259ecee5fb9d07114f4d907f9399a93dcddde1"
+    },
+    {
+      "text": "die Operation",
+      "file": "audio/tanja-vocab-v2-6547398bfe7d3a97d33676a0.mp3",
+      "bytes": 13680,
+      "sha256": "e56ca57e1df5d426a6cd6b4f2df6a7d49e70591e9d681932a4dfd0d8835d0f8a"
+    },
+    {
+      "text": "die Operationen",
+      "file": "audio/tanja-vocab-v2-99ab352ed623d310efaa5287.mp3",
+      "bytes": 14544,
+      "sha256": "f1ddbaec1d5a6013eacd434f17bb40734e0f4aae69ec7753687c6c2401d534c6"
+    },
+    {
+      "text": "die Organisation",
+      "file": "audio/tanja-vocab-v2-76f6f75b8845d335f00bb7fc.mp3",
+      "bytes": 14544,
+      "sha256": "c339555431235462ff33b69a7756c37b1f127531e4b821063aaa2c1595ba9980"
+    },
+    {
+      "text": "die Organisationen",
+      "file": "audio/tanja-vocab-v2-4d54c7f4303e840cf4a86c2b.mp3",
+      "bytes": 15552,
+      "sha256": "00953b4828b91ea23a00170bcb5544927dd5ff9f392e0170b9a90f66e9897a89"
+    },
+    {
+      "text": "die Palme",
+      "file": "audio/tanja-vocab-v2-c93240695d853dec68e09525.mp3",
+      "bytes": 11664,
+      "sha256": "969b6b5b29955fa96ade5f8d499f4367fd07133db29952386bb9a067bed239e0"
+    },
+    {
+      "text": "die Palmen",
+      "file": "audio/tanja-vocab-v2-a4880f4d98317f264e5db6a1.mp3",
+      "bytes": 12096,
+      "sha256": "08edabcfd2b616a9f63a356d9cc6ced0dd513a5a212b8a859c50985357831e8c"
+    },
+    {
+      "text": "die Passwörter",
+      "file": "audio/tanja-vocab-v2-850b37671fe78c9785b25e63.mp3",
+      "bytes": 13248,
+      "sha256": "21c0d8e8fa150cb2dc9e965ce732a83cef8477edfcaa2f5253f521e5d4b0e596"
+    },
+    {
+      "text": "die Pasta",
+      "file": "audio/tanja-vocab-v2-f9dc4bd1b426e2f57420e355.mp3",
+      "bytes": 11664,
+      "sha256": "2f1a5aa6294ac29923c4fdf00250a93e5736a11d90c45947d530a04a4e24f51e"
+    },
+    {
+      "text": "die Piloten",
+      "file": "audio/tanja-vocab-v2-11ec0915ed7334eb5e06fa29.mp3",
+      "bytes": 12384,
+      "sha256": "fe4afbf0cc2af9c2d1c1193a3dd692d01dc05b5e86b48bfc5be9a3bc2a675960"
+    },
+    {
+      "text": "die Pizza",
+      "file": "audio/tanja-vocab-v2-bec535f70da50b8fa4ddfeed.mp3",
+      "bytes": 11232,
+      "sha256": "d43adeecbb804eed40bbd044c304cd8a35f4937509ff947d4de27a49985651a5"
+    },
+    {
+      "text": "die Pizzen",
+      "file": "audio/tanja-vocab-v2-bf2ebee3cd6858617c0000d3.mp3",
+      "bytes": 11376,
+      "sha256": "d8f8c2f82f498f155c6d0414f2da5a18c27338d5391552d8e86a2c8d637442a2"
+    },
+    {
+      "text": "die Projekte",
+      "file": "audio/tanja-vocab-v2-eccdd6f75df8a1970e75db15.mp3",
+      "bytes": 12672,
+      "sha256": "19bce3dc8c4abcc30ed89aff1ac32856fab403e099e6678868aae1f40942b612"
+    },
+    {
+      "text": "die Quiz",
+      "file": "audio/tanja-vocab-v2-2d8f585c435dab1f6a0e5c0a.mp3",
+      "bytes": 11232,
+      "sha256": "ed0d6ca20a60cf7b85874e51e52abce3a59f52769cd5f528a1ab06224325385b"
+    },
+    {
+      "text": "die Radios",
+      "file": "audio/tanja-vocab-v2-0196f8ae2a247279ec230898.mp3",
+      "bytes": 12096,
+      "sha256": "3164f594b7970e91b5f9f06044470f4be8465a1bc1ff5bbdf756292f9d57a9c1"
+    },
+    {
+      "text": "die Rezeption",
+      "file": "audio/tanja-vocab-v2-4c17ac56d4f06db92ea8f4cc.mp3",
+      "bytes": 13536,
+      "sha256": "f16e7e5d19172a5cb9007ae8cc260811df53d24b7106a4d5d7cb0cc892e3b452"
+    },
+    {
+      "text": "die Rezeptionen",
+      "file": "audio/tanja-vocab-v2-b707664018ada7ece4a672a5.mp3",
+      "bytes": 14256,
+      "sha256": "a5483d02b5fbfb0eb91c611495ef0dd0e5f9db48a58befc439cdee752355c8b9"
+    },
+    {
+      "text": "die Rose",
+      "file": "audio/tanja-vocab-v2-b666f40a7e5162f45d26d832.mp3",
+      "bytes": 11376,
+      "sha256": "0407563e819bbfc8dbff3e14fc0bdc0764d5bb433958cd3b0a210129bce245a3"
+    },
+    {
+      "text": "die Rosen",
+      "file": "audio/tanja-vocab-v2-21fe50fc0290dd95b1c40a37.mp3",
+      "bytes": 11520,
+      "sha256": "55d9fd350949b5841783a0455fa1e2b5e3651352d98a08aaa59d903620f26848"
+    },
+    {
+      "text": "die Salate",
+      "file": "audio/tanja-vocab-v2-ad3708785b2b4fd1f8e8ded2.mp3",
+      "bytes": 12096,
+      "sha256": "8c1082bc2e57559797917bf445b1912e6eaece018e0a52548af4b6602d4f4bf6"
+    },
+    {
+      "text": "die Sandwiches",
+      "file": "audio/tanja-vocab-v2-64658f8cdd493310579d9fde.mp3",
+      "bytes": 13680,
+      "sha256": "991e142ef0b306c91fad3b568246d4f5c12ef9b513f2f98ab11a0d1b826aee73"
+    },
+    {
+      "text": "die Schokolade",
+      "file": "audio/tanja-vocab-v2-a5f9f8dff97158d850227eb3.mp3",
+      "bytes": 12960,
+      "sha256": "9449198a2ae676893c04c69b0da4fc6ebd420737676cadf7e93b9d3741719e57"
+    },
+    {
+      "text": "die Schokoladen",
+      "file": "audio/tanja-vocab-v2-52c23c509cbf1e678dfed0a0.mp3",
+      "bytes": 13248,
+      "sha256": "fb1fa9f39b2b19d91a054fd4216401540d7cf75baed32b51cea986fffd90c2c3"
+    },
+    {
+      "text": "die Sofas",
+      "file": "audio/tanja-vocab-v2-12f169cf44e3a8dc75559308.mp3",
+      "bytes": 12384,
+      "sha256": "5086c80a2bc8c4343dceb854dee75f5a98c985b195612b7e8d1e20aa5449ce90"
+    },
+    {
+      "text": "die Stadien",
+      "file": "audio/tanja-vocab-v2-06e390e6361631d86b541b31.mp3",
+      "bytes": 12528,
+      "sha256": "9d283d3fef402c0e9a6cb28a3cc13bbc6f1f5e6433e89ab98ea55976c1a74ff6"
+    },
+    {
+      "text": "die Suppe",
+      "file": "audio/tanja-vocab-v2-543242b7aa10bd7c977f4283.mp3",
+      "bytes": 11232,
+      "sha256": "43e23396dbd4507faa30a3390d3a2dbdf950c2760525ac5f8dade79757e3282e"
+    },
+    {
+      "text": "die Suppen",
+      "file": "audio/tanja-vocab-v2-99186c91d6a8527e79a6a5ef.mp3",
+      "bytes": 11232,
+      "sha256": "eca2a36d3cf321ce3985823d54f402013f088fe97a4a986da346c6bc0b5d7407"
+    },
+    {
+      "text": "die Symptome",
+      "file": "audio/tanja-vocab-v2-58444e6b073b8ac9fc0978ac.mp3",
+      "bytes": 12384,
+      "sha256": "c65485d449bb5e061f5faa1401cb76e23d5c25db4f632dbe3b59b642c80afbb8"
+    },
+    {
+      "text": "die Tablets",
+      "file": "audio/tanja-vocab-v2-d3d1a27837a17111c93ae6b3.mp3",
+      "bytes": 12240,
+      "sha256": "a5bbfb547864da8d267eb1f6bf6c40ce77420af09d9291946a60043297e42ab9"
+    },
+    {
+      "text": "die Tablette",
+      "file": "audio/tanja-vocab-v2-383f440664dae9215da0e8a9.mp3",
+      "bytes": 11808,
+      "sha256": "bc98ccdfb3212098a995613f0df67465356611a92356f42f0549f18034e5f153"
+    },
+    {
+      "text": "die Tabletten",
+      "file": "audio/tanja-vocab-v2-85edd5f9118cdc5f34a8931c.mp3",
+      "bytes": 12096,
+      "sha256": "b622343a5730569cefa42471be48c192a3f73990d5d9bc0882eda2101a075162"
+    },
+    {
+      "text": "die Taxis",
+      "file": "audio/tanja-vocab-v2-9fa211843e170899d654ba0c.mp3",
+      "bytes": 12528,
+      "sha256": "6c91844623dd9eff63aa479d20c04383151d87dfda8a7f17ceed5d97ce5c8aaa"
+    },
+    {
+      "text": "die Teams",
+      "file": "audio/tanja-vocab-v2-8578fb284f2431914480f8cd.mp3",
+      "bytes": 11664,
+      "sha256": "2d147ac995c27592b4711f4e8b6849e89a236a1426d607c7105f0668fecf30ee"
+    },
+    {
+      "text": "die Temperatur",
+      "file": "audio/tanja-vocab-v2-a14a44b1fcd4c927ad7ef614.mp3",
+      "bytes": 13680,
+      "sha256": "bfab0d1927d2c69adf3ccf17a61f00c5693538ddd00045df33a696b8c4e70bdc"
+    },
+    {
+      "text": "die Temperaturen",
+      "file": "audio/tanja-vocab-v2-35017b1cf523f04f8ff32683.mp3",
+      "bytes": 15120,
+      "sha256": "28af0792a8d481a24854edec58d205cf1bf5665dc7250820ed6e7e3bd6c0a3f9"
+    },
+    {
+      "text": "die Terminals",
+      "file": "audio/tanja-vocab-v2-54d7ea74b8d9bd5ec6d654a5.mp3",
+      "bytes": 13248,
+      "sha256": "7165c750e0e764fdb880302301043ea8681dd9cd52d22bb1b3da75705748f3c9"
+    },
+    {
+      "text": "die Terrasse",
+      "file": "audio/tanja-vocab-v2-4237cf554a48a50f3fc1bc16.mp3",
+      "bytes": 12240,
+      "sha256": "d339646b94dc6546c1aa80c6e3e5879f0894971fb652d08caa3e83fdf6c3b9a5"
+    },
+    {
+      "text": "die Terrassen",
+      "file": "audio/tanja-vocab-v2-c31eae65be53ed58e0c5171f.mp3",
+      "bytes": 12384,
+      "sha256": "d2b5632aeb0a5fc5947fd593b3cbb0932832dface27d10b4a180ac9dd70034bc"
+    },
+    {
+      "text": "die Tests",
+      "file": "audio/tanja-vocab-v2-9029c603c7679cdb5ac43556.mp3",
+      "bytes": 11808,
+      "sha256": "d47555d1c284ff1975a523825cc2930ce905c8c94464483b9fa3c975767497be"
+    },
+    {
+      "text": "die Texte",
+      "file": "audio/tanja-vocab-v2-61145048b04488513fd07d8a.mp3",
+      "bytes": 11520,
+      "sha256": "5f663773236d3f68522ba91c77146f3e24f7bacc22cd6690435de2d122443f33"
+    },
+    {
+      "text": "die Theater",
+      "file": "audio/tanja-vocab-v2-9d7bc0d6df42021477aee129.mp3",
+      "bytes": 12096,
+      "sha256": "607ae026e161849cb3e45ae9cd8558cfd37f12a1561e867cbaa1daaa285f760d"
+    },
+    {
+      "text": "die Themen",
+      "file": "audio/tanja-vocab-v2-2dae746339e76b59cd976072.mp3",
+      "bytes": 11664,
+      "sha256": "f00d539d9a0385263920f547b5222cbb69086620ec0d30176ca8c401e4321185"
+    },
+    {
+      "text": "die Therapie",
+      "file": "audio/tanja-vocab-v2-38bf5eb456c0400a94fb7709.mp3",
+      "bytes": 11952,
+      "sha256": "d9892906ed08ce585f01c75d0e23cc55731e442d8f9f430876e58472f327dbcc"
+    },
+    {
+      "text": "die Therapien",
+      "file": "audio/tanja-vocab-v2-0a48abc1d92065f1e41f3c8a.mp3",
+      "bytes": 13248,
+      "sha256": "11f6514e4e8d623d7f11819655154fb5837c555decbd31b8405a50d4085ec798"
+    },
+    {
+      "text": "die Tiger",
+      "file": "audio/tanja-vocab-v2-4a5c4e7ee3f31c5a39780691.mp3",
+      "bytes": 11664,
+      "sha256": "02b71095623bc615db424e96f2f662c030634ca415e540f1245b7c84bb68206a"
+    },
+    {
+      "text": "die Toilette",
+      "file": "audio/tanja-vocab-v2-1468f0594768ec5bff4b4e30.mp3",
+      "bytes": 12096,
+      "sha256": "71b9eac8caf4fb03326bff0b3dcbacdf40b962c5bca8d50a70decc77a59a418b"
+    },
+    {
+      "text": "die Toiletten",
+      "file": "audio/tanja-vocab-v2-b57e027f075a9d7aabf5de69.mp3",
+      "bytes": 11808,
+      "sha256": "13b29032b946cc7bbd2d5fd840e7bfa6bd7000552a43d43114001a2c89fdcc25"
+    },
+    {
+      "text": "die Touristen",
+      "file": "audio/tanja-vocab-v2-36d0939a186573fa3f665434.mp3",
+      "bytes": 12960,
+      "sha256": "93fdcb1a9fba6b0fa74fc2c3defbcaa476bb3d688922d8c9a2a0733f9eee0f51"
+    },
+    {
+      "text": "die Trainings",
+      "file": "audio/tanja-vocab-v2-2cc921105e649fdf94450fc0.mp3",
+      "bytes": 12816,
+      "sha256": "27b3ada4cdf5148543e65f0d3e25766e2799289e8e964b867af776190168f871"
+    },
+    {
+      "text": "die Vase",
+      "file": "audio/tanja-vocab-v2-6161728ddab9e8d8287744d9.mp3",
+      "bytes": 11520,
+      "sha256": "e474ffe3ea90357c955af4c674a9bcca911c174b384ca0026368842b045e2c60"
+    },
+    {
+      "text": "die Vasen",
+      "file": "audio/tanja-vocab-v2-b6e819235e4d45990e72e724.mp3",
+      "bytes": 11376,
+      "sha256": "b579989052e6ecf8b47d1a9c6157061607c4d8df35d22af1d0093d979c5cd8c3"
+    },
+    {
+      "text": "die Viren",
+      "file": "audio/tanja-vocab-v2-1b69b0db764d99dd0433d466.mp3",
+      "bytes": 11664,
+      "sha256": "40d56d6be5a1b553cdcff889476a2ae7b317acbd55bdf782bf764f72d9b5826c"
+    },
+    {
+      "text": "die Visa",
+      "file": "audio/tanja-vocab-v2-b9a476693ada0e75e9e819bf.mp3",
+      "bytes": 11376,
+      "sha256": "a925bf902d49d5d78e47b73f6f79e798091a439361858846d67ecafa7d459cda"
+    },
+    {
+      "text": "die Zebras",
+      "file": "audio/tanja-vocab-v2-fb0915fc836bb331041aee49.mp3",
+      "bytes": 12816,
+      "sha256": "45243e4c04e1755d14ab7083f3b60818d8043a00262a06e03d321909327d5d3b"
+    },
+    {
+      "text": "digital",
+      "file": "audio/tanja-vocab-v2-cda3c373f19f1c5114f0f6ec.mp3",
+      "bytes": 11232,
+      "sha256": "87edddb975c96d65018f30a32dfa36d70037987a1a966d75ebfd768564dd3b6e"
+    },
+    {
+      "text": "dynamisch",
+      "file": "audio/tanja-vocab-v2-be2eec241f805472da27fb45.mp3",
+      "bytes": 11664,
+      "sha256": "68e33b8610ae104ab0b2bc8646b2e5c975d6d674b558f10db27443c06c53788c"
+    },
+    {
+      "text": "elastisch",
+      "file": "audio/tanja-vocab-v2-01aa0a9bcd9d93e83c6b5ce9.mp3",
+      "bytes": 11808,
+      "sha256": "e2b16753de012c090dafe500d365108fcfc341852c309558576aaee1f06c09c4"
+    },
+    {
+      "text": "elegant",
+      "file": "audio/tanja-vocab-v2-b4c3858f5f1e123198e835de.mp3",
+      "bytes": 11232,
+      "sha256": "3ffe6356c131c2825ab8e6b5a78c759a6efd518723ab4da827b6e3527c0b32c0"
+    },
+    {
+      "text": "elektrisch",
+      "file": "audio/tanja-vocab-v2-9fe403871bb2703dd98e1133.mp3",
+      "bytes": 11664,
+      "sha256": "ef17468c4888c9e694056e3170c9e85288757640b7bc4e21bda96d0d75171da3"
+    },
+    {
+      "text": "elektronisch",
+      "file": "audio/tanja-vocab-v2-8146f4e2671255d67806bd31.mp3",
+      "bytes": 12816,
+      "sha256": "9189e80175d48c08dc074950ed4b8f76e0053deb89f789989cd411db4bdaab1d"
+    },
+    {
+      "text": "flexibel",
+      "file": "audio/tanja-vocab-v2-f5c862f72e17967428fda038.mp3",
+      "bytes": 11664,
+      "sha256": "ee54119554c0adb2254f0923d127d0b7e533fb47b7fadad393f165e75daa8171"
+    },
+    {
+      "text": "frisch",
+      "file": "audio/tanja-vocab-v2-69e86cae43a127b0222e132d.mp3",
+      "bytes": 11232,
+      "sha256": "d8afa9556099e18ce2bca422993386fd9477a2389189b84ada1859b24bcc2330"
+    },
+    {
+      "text": "ideal",
+      "file": "audio/tanja-vocab-v2-cbc8a8ffa86a593fb890aea1.mp3",
+      "bytes": 11232,
+      "sha256": "6d2d3046a3796327794c3c371ae3c1e20fc2f3f318d543184c85978b5359f5bd"
+    },
+    {
+      "text": "intelligent",
+      "file": "audio/tanja-vocab-v2-040eb379271f55d0ddbc0abc.mp3",
+      "bytes": 12096,
+      "sha256": "74074655fe3c1e2de075cd79198264cfe49b3884474fcdf218538c489564be29"
+    },
+    {
+      "text": "interaktiv",
+      "file": "audio/tanja-vocab-v2-52ec63c5d0bffbe11dfa6c17.mp3",
+      "bytes": 13248,
+      "sha256": "32124603e546c596c87c8d4db339ee492011e2aa6ca2f69b916ddd3ff6104f13"
+    },
+    {
+      "text": "klassisch",
+      "file": "audio/tanja-vocab-v2-acc3455851492b5319d550b1.mp3",
+      "bytes": 11232,
+      "sha256": "7975cefd8da00654e0ffd32108cab3687b68c4d23a5a0b7fd899786212ba49b4"
+    },
+    {
+      "text": "kompakt",
+      "file": "audio/tanja-vocab-v2-34a451d75459298a5b9800bd.mp3",
+      "bytes": 11376,
+      "sha256": "bee4d0c5eb9cbdb42efb90cf11856aae05383ce5d2fcc7da1b8b47d73b87812b"
+    },
+    {
+      "text": "kompatibel",
+      "file": "audio/tanja-vocab-v2-b81ecd1764226917651d899d.mp3",
+      "bytes": 12384,
+      "sha256": "ff946f8bf98edee6aa3b847c5190fe83ee00dbd3d84402d1204a89b7a7e6c789"
+    },
+    {
+      "text": "korrekt",
+      "file": "audio/tanja-vocab-v2-3bf4d393f44fa9694c615e63.mp3",
+      "bytes": 11232,
+      "sha256": "b12c4ba536e041393624abc3cde8214a203b8d9978a45efbf90505fe6e34b8dd"
+    },
+    {
+      "text": "kreativ",
+      "file": "audio/tanja-vocab-v2-f45ad1d5f26fc1254706d411.mp3",
+      "bytes": 11808,
+      "sha256": "11bd1bb8339688305a94546b341957830a01986bca92477355f8947d83763f01"
+    },
+    {
+      "text": "logisch",
+      "file": "audio/tanja-vocab-v2-4e2bbfa78e8e2506e4b2720b.mp3",
+      "bytes": 11232,
+      "sha256": "353c928cecbbf50e65afa1fea6521f5eda2b09e7efdc6c919d3c4e9be0cd4c21"
+    },
+    {
+      "text": "mild",
+      "file": "audio/tanja-vocab-v2-8290c583738717f6ceea216b.mp3",
+      "bytes": 9648,
+      "sha256": "1af795d1b84010085557daef4fefd86f521b178a7aa99d1e9d0edda25a845701"
+    },
+    {
+      "text": "mobil",
+      "file": "audio/tanja-vocab-v2-403b42efc1997638d33da8f5.mp3",
+      "bytes": 11232,
+      "sha256": "88bd69c80316dedae6e3440290d41d39e7c7cbafbf3d96d3f3e242ca34ead4d6"
+    },
+    {
+      "text": "modern",
+      "file": "audio/tanja-vocab-v2-774cdf08f6a80fc9dded9eea.mp3",
+      "bytes": 11232,
+      "sha256": "2a8465738e9f92e0b63522a7207b6bf1c6a7fd70ca838512d433279c8da0bc0c"
+    },
+    {
+      "text": "negativ",
+      "file": "audio/tanja-vocab-v2-f21f49f31d04ffcd422f5036.mp3",
+      "bytes": 11952,
+      "sha256": "4310e6ad1070389bf7dc01f8d815099ed6c44a06e0dffae33883adb54765c214"
+    },
+    {
+      "text": "nervös",
+      "file": "audio/tanja-vocab-v2-b1b3f26e7fff0c0e366f4a3a.mp3",
+      "bytes": 11232,
+      "sha256": "2b71d2f70cdd5a872a916243a5c8715e70f19c992a2cbac3c02f8c0bea7bcb58"
+    },
+    {
+      "text": "normal",
+      "file": "audio/tanja-vocab-v2-317b32c143692b9939c197f6.mp3",
+      "bytes": 11232,
+      "sha256": "4f215cf58dd1985ed8abfaf5186df013fd5cb313df362be569184b080b0dbf45"
+    },
+    {
+      "text": "optimistisch",
+      "file": "audio/tanja-vocab-v2-9974062c1437a50cd3120cd2.mp3",
+      "bytes": 12816,
+      "sha256": "9cf0d62db974de9b95198af5198103e925f3db9aaa70b280b2f0c04071dba1b2"
+    },
+    {
+      "text": "perfekt",
+      "file": "audio/tanja-vocab-v2-be90a010f80db4c7953850a8.mp3",
+      "bytes": 11232,
+      "sha256": "fb5581dc98e3762e7cb08b4015220ff69b5cb3282d64bfd5e80328393999c240"
+    },
+    {
+      "text": "positiv",
+      "file": "audio/tanja-vocab-v2-59708eef00d6f524b16b2ceb.mp3",
+      "bytes": 12096,
+      "sha256": "fcd715ea14347e676657f1cac15650cdfe65a5da9aea9af3acb698cf69c87524"
+    },
+    {
+      "text": "praktisch",
+      "file": "audio/tanja-vocab-v2-644039d078a71ca9ddb461e2.mp3",
+      "bytes": 11376,
+      "sha256": "1eb8bcbab57ac1837af3ba2743b94d400b040d28c02a164d3fafada7eead3a4f"
+    },
+    {
+      "text": "realistisch",
+      "file": "audio/tanja-vocab-v2-26bdc6f307b53d7508df9cc4.mp3",
+      "bytes": 12816,
+      "sha256": "57513c37078ec561efaf2aaaf5920acee117cfc488a4dffc263606cbef062e0f"
+    },
+    {
+      "text": "reif",
+      "file": "audio/tanja-vocab-v2-ab50d9a54477a1a3b433cdb0.mp3",
+      "bytes": 11232,
+      "sha256": "fcfd7d815147eee0289d4af7255186b1a1f17b089c25dabf072e9b080f26bda9"
+    },
+    {
+      "text": "robust",
+      "file": "audio/tanja-vocab-v2-3f650dce81c641b4cf5870ea.mp3",
+      "bytes": 11376,
+      "sha256": "e8bca64969b8e1fd9b61ce23618c3d1d5e819d7f386c0ed24c83da883799184a"
+    },
+    {
+      "text": "salzig",
+      "file": "audio/tanja-vocab-v2-b6ef2f2448b6629a69b81a55.mp3",
+      "bytes": 11520,
+      "sha256": "f1469070c4237c930aa832d3d1f56d97ee9588411e64e8ced573a9d8bcb3677e"
+    },
+    {
+      "text": "scharf",
+      "file": "audio/tanja-vocab-v2-c65b733137d39a4a9324efff.mp3",
+      "bytes": 11232,
+      "sha256": "b4cfada0c9faebe5058afea4b3cd4e73c9e9634e9e0fc6d50fce24246c0ca437"
+    },
+    {
+      "text": "sensibel",
+      "file": "audio/tanja-vocab-v2-b7543965fce8e6d6f511aae3.mp3",
+      "bytes": 11232,
+      "sha256": "f798937267fdb8d132b573840d5b75abc8d94ef518d96bb5c4a99fab84a5f4f4"
+    },
+    {
+      "text": "sozial",
+      "file": "audio/tanja-vocab-v2-b9aa32123afefcd652a0c7a7.mp3",
+      "bytes": 11232,
+      "sha256": "52e51ce448bc9e9a93ff3e4793e50fa7105fe135703afc850e58bc2e3b669557"
+    },
+    {
+      "text": "spontan",
+      "file": "audio/tanja-vocab-v2-e5e10f7b0fbccf34e146f2c1.mp3",
+      "bytes": 11664,
+      "sha256": "0582654ee07f1ee02917ee268176eb15c4819f45666d2caf1caa68826df593f0"
+    },
+    {
+      "text": "stabil",
+      "file": "audio/tanja-vocab-v2-b49f1c4fc6fc103edf27fc97.mp3",
+      "bytes": 11232,
+      "sha256": "c76c98d6637b273a657d0346621dc8ddccc1981bc3b39e7d343985a4c8dd3229"
+    },
+    {
+      "text": "sympathisch",
+      "file": "audio/tanja-vocab-v2-8fb6008ef45fa2b42ee23d70.mp3",
+      "bytes": 12384,
+      "sha256": "6ea7df873eb97680314c494166934bfdbc3dc662a79940642f8566a1158d6404"
+    },
+    {
+      "text": "tolerant",
+      "file": "audio/tanja-vocab-v2-ed80ec951eb5c9e17ad9204d.mp3",
+      "bytes": 11232,
+      "sha256": "2c1b139b1812eeaa2ceb04a716e8a95b132f39d60368d659c3adceda14c73fba"
+    },
+    {
+      "text": "typisch",
+      "file": "audio/tanja-vocab-v2-4aecd0315aa7b6be5f95c1a6.mp3",
+      "bytes": 11232,
+      "sha256": "0dd90507c3234d9f3f22a380d0bc070aef9807de66d716b94b4531d2b6371129"
+    },
+    {
+      "text": "vegan",
+      "file": "audio/tanja-vocab-v2-1f10711a285fd3cc3ade7cce.mp3",
+      "bytes": 11232,
+      "sha256": "d00aab329e538edf2112f32abaf2c24d6ed20261357933255ef46771d035a038"
+    },
+    {
+      "text": "vegetarisch",
+      "file": "audio/tanja-vocab-v2-581e53a064af816dfb45a9a2.mp3",
+      "bytes": 12816,
+      "sha256": "383c933dedcf1eb0763ece426464881a8c0cd40b22e6c696da4afc1267c44dc6"
+    },
+    {
+      "text": "virtuell",
+      "file": "audio/tanja-vocab-v2-be7b20920e522edd5ecdf17b.mp3",
+      "bytes": 11232,
+      "sha256": "deb04ef10fac372ffe2a3229b57924909b52b44b44780801c9136c906517fa75"
+    }
+  ]
+}
