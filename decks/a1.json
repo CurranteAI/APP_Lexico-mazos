@@ -1,1019 +1,1250 @@
 {
- "format": "lexico-mazo",
- "version": 1,
- "deck": {
-  "id": "a1",
-  "name": "Alemán · Primeros pasos",
-  "status": "active"
- },
- "words": [
-  {
-   "id": "seed0",
-   "family": "Pronombres personales",
-   "de": "ich",
-   "es": "yo"
-  },
-  {
-   "id": "seed1",
-   "family": "Pronombres personales",
-   "de": "du",
-   "es": "tú"
-  },
-  {
-   "id": "seed2",
-   "family": "Pronombres personales",
-   "de": "er",
-   "es": "él"
-  },
-  {
-   "id": "seed3",
-   "family": "Pronombres personales",
-   "de": "sie",
-   "es": "ella"
-  },
-  {
-   "id": "seed4",
-   "family": "Pronombres personales",
-   "de": "es",
-   "es": "ello; neutro"
-  },
-  {
-   "id": "seed5",
-   "family": "Pronombres personales",
-   "de": "wir",
-   "es": "nosotros/as"
-  },
-  {
-   "id": "seed6",
-   "family": "Pronombres personales",
-   "de": "ihr",
-   "es": "vosotros/as"
-  },
-  {
-   "id": "seed7",
-   "family": "Pronombres personales",
-   "de": "sie",
-   "es": "ellos/as"
-  },
-  {
-   "id": "seed8",
-   "family": "Pronombres personales",
-   "de": "Sie",
-   "es": "usted / ustedes"
-  },
-  {
-   "id": "seed9",
-   "family": "Artículos",
-   "de": "der Mann",
-   "es": "el hombre"
-  },
-  {
-   "id": "seed10",
-   "family": "Artículos",
-   "de": "die Frau",
-   "es": "la mujer"
-  },
-  {
-   "id": "seed11",
-   "family": "Artículos",
-   "de": "das Kind",
-   "es": "el niño / la niña"
-  },
-  {
-   "id": "seed12",
-   "family": "Artículos",
-   "de": "die Kinder",
-   "es": "los niños / las niñas"
-  },
-  {
-   "id": "seed13",
-   "family": "Artículos",
-   "de": "ein Mann",
-   "es": "un hombre"
-  },
-  {
-   "id": "seed14",
-   "family": "Artículos",
-   "de": "eine Frau",
-   "es": "una mujer"
-  },
-  {
-   "id": "seed15",
-   "family": "Artículos",
-   "de": "ein Kind",
-   "es": "un niño / una niña"
-  },
-  {
-   "id": "seed16",
-   "family": "Verbos esenciales",
-   "de": "sein",
-   "es": "ser / estar"
-  },
-  {
-   "id": "seed17",
-   "family": "Verbos esenciales",
-   "de": "haben",
-   "es": "tener"
-  },
-  {
-   "id": "seed18",
-   "family": "Verbos esenciales",
-   "de": "heißen",
-   "es": "llamarse"
-  },
-  {
-   "id": "seed19",
-   "family": "Verbos esenciales",
-   "de": "kommen",
-   "es": "venir"
-  },
-  {
-   "id": "seed20",
-   "family": "Verbos esenciales",
-   "de": "wohnen",
-   "es": "vivir / residir"
-  },
-  {
-   "id": "seed21",
-   "family": "Verbos esenciales",
-   "de": "sprechen",
-   "es": "hablar"
-  },
-  {
-   "id": "seed22",
-   "family": "Verbos esenciales",
-   "de": "lernen",
-   "es": "aprender"
-  },
-  {
-   "id": "seed23",
-   "family": "Verbos esenciales",
-   "de": "gehen",
-   "es": "ir / andar"
-  },
-  {
-   "id": "seed24",
-   "family": "Verbos esenciales",
-   "de": "brauchen",
-   "es": "necesitar"
-  },
-  {
-   "id": "seed25",
-   "family": "Verbos esenciales",
-   "de": "mögen",
-   "es": "gustar"
-  },
-  {
-   "id": "seed26",
-   "family": "Verbos esenciales",
-   "de": "essen",
-   "es": "comer"
-  },
-  {
-   "id": "seed27",
-   "family": "Verbos esenciales",
-   "de": "trinken",
-   "es": "beber"
-  },
-  {
-   "id": "seed28",
-   "family": "Verbos esenciales",
-   "de": "machen",
-   "es": "hacer"
-  },
-  {
-   "id": "seed29",
-   "family": "Verbos esenciales",
-   "de": "arbeiten",
-   "es": "trabajar"
-  },
-  {
-   "id": "seed30",
-   "family": "Verbos esenciales",
-   "de": "kaufen",
-   "es": "comprar"
-  },
-  {
-   "id": "seed31",
-   "family": "Verbos esenciales",
-   "de": "suchen",
-   "es": "buscar"
-  },
-  {
-   "id": "seed32",
-   "family": "Verbos esenciales",
-   "de": "verstehen",
-   "es": "entender"
-  },
-  {
-   "id": "seed33",
-   "family": "Verbos esenciales",
-   "de": "können",
-   "es": "poder"
-  },
-  {
-   "id": "seed34",
-   "family": "Verbos esenciales",
-   "de": "wollen",
-   "es": "querer"
-  },
-  {
-   "id": "seed35",
-   "family": "Verbos esenciales",
-   "de": "wissen",
-   "es": "saber un dato"
-  },
-  {
-   "id": "seed36",
-   "family": "Preguntas",
-   "de": "wer",
-   "es": "quién"
-  },
-  {
-   "id": "seed37",
-   "family": "Preguntas",
-   "de": "was",
-   "es": "qué"
-  },
-  {
-   "id": "seed38",
-   "family": "Preguntas",
-   "de": "wo",
-   "es": "dónde"
-  },
-  {
-   "id": "seed39",
-   "family": "Preguntas",
-   "de": "wohin",
-   "es": "adónde"
-  },
-  {
-   "id": "seed40",
-   "family": "Preguntas",
-   "de": "woher",
-   "es": "de dónde"
-  },
-  {
-   "id": "seed41",
-   "family": "Preguntas",
-   "de": "wie",
-   "es": "cómo"
-  },
-  {
-   "id": "seed42",
-   "family": "Preguntas",
-   "de": "wann",
-   "es": "cuándo"
-  },
-  {
-   "id": "seed43",
-   "family": "Preguntas",
-   "de": "warum",
-   "es": "por qué"
-  },
-  {
-   "id": "seed44",
-   "family": "Preguntas",
-   "de": "wie viel",
-   "es": "cuánto"
-  },
-  {
-   "id": "seed45",
-   "family": "Saludos y expresiones",
-   "de": "Hallo",
-   "es": "Hola"
-  },
-  {
-   "id": "seed46",
-   "family": "Saludos y expresiones",
-   "de": "Guten Morgen",
-   "es": "Buenos días"
-  },
-  {
-   "id": "seed47",
-   "family": "Saludos y expresiones",
-   "de": "Guten Tag",
-   "es": "Buenos días / buenas tardes"
-  },
-  {
-   "id": "seed48",
-   "family": "Saludos y expresiones",
-   "de": "Guten Abend",
-   "es": "Buenas tardes / noches al llegar"
-  },
-  {
-   "id": "seed49",
-   "family": "Saludos y expresiones",
-   "de": "Gute Nacht",
-   "es": "Buenas noches antes de dormir"
-  },
-  {
-   "id": "seed50",
-   "family": "Saludos y expresiones",
-   "de": "Tschüss",
-   "es": "Adiós informal"
-  },
-  {
-   "id": "seed51",
-   "family": "Saludos y expresiones",
-   "de": "Auf Wiedersehen",
-   "es": "Adiós formal"
-  },
-  {
-   "id": "seed52",
-   "family": "Saludos y expresiones",
-   "de": "bitte",
-   "es": "por favor / de nada"
-  },
-  {
-   "id": "seed53",
-   "family": "Saludos y expresiones",
-   "de": "danke",
-   "es": "gracias"
-  },
-  {
-   "id": "seed54",
-   "family": "Saludos y expresiones",
-   "de": "Entschuldigung",
-   "es": "perdón"
-  },
-  {
-   "id": "seed55",
-   "family": "Saludos y expresiones",
-   "de": "Ich heiße Roi.",
-   "es": "Me llamo Roi."
-  },
-  {
-   "id": "seed56",
-   "family": "Saludos y expresiones",
-   "de": "Ich brauche Hilfe.",
-   "es": "Necesito ayuda."
-  },
-  {
-   "id": "seed57",
-   "family": "Colores",
-   "de": "schwarz",
-   "es": "negro"
-  },
-  {
-   "id": "seed58",
-   "family": "Colores",
-   "de": "weiß",
-   "es": "blanco"
-  },
-  {
-   "id": "seed59",
-   "family": "Colores",
-   "de": "rot",
-   "es": "rojo"
-  },
-  {
-   "id": "seed60",
-   "family": "Colores",
-   "de": "blau",
-   "es": "azul"
-  },
-  {
-   "id": "seed61",
-   "family": "Colores",
-   "de": "grün",
-   "es": "verde"
-  },
-  {
-   "id": "seed62",
-   "family": "Colores",
-   "de": "gelb",
-   "es": "amarillo"
-  },
-  {
-   "id": "seed63",
-   "family": "Colores",
-   "de": "orange",
-   "es": "naranja"
-  },
-  {
-   "id": "seed64",
-   "family": "Colores",
-   "de": "rosa",
-   "es": "rosa"
-  },
-  {
-   "id": "seed65",
-   "family": "Colores",
-   "de": "lila",
-   "es": "violeta"
-  },
-  {
-   "id": "seed66",
-   "family": "Colores",
-   "de": "grau",
-   "es": "gris"
-  },
-  {
-   "id": "seed67",
-   "family": "Números 0–100",
-   "de": "null",
-   "es": "0"
-  },
-  {
-   "id": "seed68",
-   "family": "Números 0–100",
-   "de": "eins",
-   "es": "1"
-  },
-  {
-   "id": "seed69",
-   "family": "Números 0–100",
-   "de": "zwei",
-   "es": "2"
-  },
-  {
-   "id": "seed70",
-   "family": "Números 0–100",
-   "de": "drei",
-   "es": "3"
-  },
-  {
-   "id": "seed71",
-   "family": "Números 0–100",
-   "de": "vier",
-   "es": "4"
-  },
-  {
-   "id": "seed72",
-   "family": "Números 0–100",
-   "de": "fünf",
-   "es": "5"
-  },
-  {
-   "id": "seed73",
-   "family": "Números 0–100",
-   "de": "sechs",
-   "es": "6"
-  },
-  {
-   "id": "seed74",
-   "family": "Números 0–100",
-   "de": "sieben",
-   "es": "7"
-  },
-  {
-   "id": "seed75",
-   "family": "Números 0–100",
-   "de": "acht",
-   "es": "8"
-  },
-  {
-   "id": "seed76",
-   "family": "Números 0–100",
-   "de": "neun",
-   "es": "9"
-  },
-  {
-   "id": "seed77",
-   "family": "Números 0–100",
-   "de": "zehn",
-   "es": "10"
-  },
-  {
-   "id": "seed78",
-   "family": "Números 0–100",
-   "de": "elf",
-   "es": "11"
-  },
-  {
-   "id": "seed79",
-   "family": "Números 0–100",
-   "de": "zwölf",
-   "es": "12"
-  },
-  {
-   "id": "seed80",
-   "family": "Números 0–100",
-   "de": "dreizehn",
-   "es": "13"
-  },
-  {
-   "id": "seed81",
-   "family": "Números 0–100",
-   "de": "vierzehn",
-   "es": "14"
-  },
-  {
-   "id": "seed82",
-   "family": "Números 0–100",
-   "de": "fünfzehn",
-   "es": "15"
-  },
-  {
-   "id": "seed83",
-   "family": "Números 0–100",
-   "de": "sechzehn",
-   "es": "16"
-  },
-  {
-   "id": "seed84",
-   "family": "Números 0–100",
-   "de": "siebzehn",
-   "es": "17"
-  },
-  {
-   "id": "seed85",
-   "family": "Números 0–100",
-   "de": "achtzehn",
-   "es": "18"
-  },
-  {
-   "id": "seed86",
-   "family": "Números 0–100",
-   "de": "neunzehn",
-   "es": "19"
-  },
-  {
-   "id": "seed87",
-   "family": "Números 0–100",
-   "de": "zwanzig",
-   "es": "20"
-  },
-  {
-   "id": "seed88",
-   "family": "Números 0–100",
-   "de": "einundzwanzig",
-   "es": "21"
-  },
-  {
-   "id": "seed89",
-   "family": "Números 0–100",
-   "de": "zweiundzwanzig",
-   "es": "22"
-  },
-  {
-   "id": "seed90",
-   "family": "Números 0–100",
-   "de": "dreiundzwanzig",
-   "es": "23"
-  },
-  {
-   "id": "seed91",
-   "family": "Números 0–100",
-   "de": "vierundzwanzig",
-   "es": "24"
-  },
-  {
-   "id": "seed92",
-   "family": "Números 0–100",
-   "de": "fünfundzwanzig",
-   "es": "25"
-  },
-  {
-   "id": "seed93",
-   "family": "Números 0–100",
-   "de": "sechsundzwanzig",
-   "es": "26"
-  },
-  {
-   "id": "seed94",
-   "family": "Números 0–100",
-   "de": "siebenundzwanzig",
-   "es": "27"
-  },
-  {
-   "id": "seed95",
-   "family": "Números 0–100",
-   "de": "achtundzwanzig",
-   "es": "28"
-  },
-  {
-   "id": "seed96",
-   "family": "Números 0–100",
-   "de": "neunundzwanzig",
-   "es": "29"
-  },
-  {
-   "id": "seed97",
-   "family": "Números 0–100",
-   "de": "dreißig",
-   "es": "30"
-  },
-  {
-   "id": "seed98",
-   "family": "Números 0–100",
-   "de": "einunddreißig",
-   "es": "31"
-  },
-  {
-   "id": "seed99",
-   "family": "Números 0–100",
-   "de": "zweiunddreißig",
-   "es": "32"
-  },
-  {
-   "id": "seed100",
-   "family": "Números 0–100",
-   "de": "dreiunddreißig",
-   "es": "33"
-  },
-  {
-   "id": "seed101",
-   "family": "Números 0–100",
-   "de": "vierunddreißig",
-   "es": "34"
-  },
-  {
-   "id": "seed102",
-   "family": "Números 0–100",
-   "de": "fünfunddreißig",
-   "es": "35"
-  },
-  {
-   "id": "seed103",
-   "family": "Números 0–100",
-   "de": "sechsunddreißig",
-   "es": "36"
-  },
-  {
-   "id": "seed104",
-   "family": "Números 0–100",
-   "de": "siebenunddreißig",
-   "es": "37"
-  },
-  {
-   "id": "seed105",
-   "family": "Números 0–100",
-   "de": "achtunddreißig",
-   "es": "38"
-  },
-  {
-   "id": "seed106",
-   "family": "Números 0–100",
-   "de": "neununddreißig",
-   "es": "39"
-  },
-  {
-   "id": "seed107",
-   "family": "Números 0–100",
-   "de": "vierzig",
-   "es": "40"
-  },
-  {
-   "id": "seed108",
-   "family": "Números 0–100",
-   "de": "einundvierzig",
-   "es": "41"
-  },
-  {
-   "id": "seed109",
-   "family": "Números 0–100",
-   "de": "zweiundvierzig",
-   "es": "42"
-  },
-  {
-   "id": "seed110",
-   "family": "Números 0–100",
-   "de": "dreiundvierzig",
-   "es": "43"
-  },
-  {
-   "id": "seed111",
-   "family": "Números 0–100",
-   "de": "vierundvierzig",
-   "es": "44"
-  },
-  {
-   "id": "seed112",
-   "family": "Números 0–100",
-   "de": "fünfundvierzig",
-   "es": "45"
-  },
-  {
-   "id": "seed113",
-   "family": "Números 0–100",
-   "de": "sechsundvierzig",
-   "es": "46"
-  },
-  {
-   "id": "seed114",
-   "family": "Números 0–100",
-   "de": "siebenundvierzig",
-   "es": "47"
-  },
-  {
-   "id": "seed115",
-   "family": "Números 0–100",
-   "de": "achtundvierzig",
-   "es": "48"
-  },
-  {
-   "id": "seed116",
-   "family": "Números 0–100",
-   "de": "neunundvierzig",
-   "es": "49"
-  },
-  {
-   "id": "seed117",
-   "family": "Números 0–100",
-   "de": "fünfzig",
-   "es": "50"
-  },
-  {
-   "id": "seed118",
-   "family": "Números 0–100",
-   "de": "einundfünfzig",
-   "es": "51"
-  },
-  {
-   "id": "seed119",
-   "family": "Números 0–100",
-   "de": "zweiundfünfzig",
-   "es": "52"
-  },
-  {
-   "id": "seed120",
-   "family": "Números 0–100",
-   "de": "dreiundfünfzig",
-   "es": "53"
-  },
-  {
-   "id": "seed121",
-   "family": "Números 0–100",
-   "de": "vierundfünfzig",
-   "es": "54"
-  },
-  {
-   "id": "seed122",
-   "family": "Números 0–100",
-   "de": "fünfundfünfzig",
-   "es": "55"
-  },
-  {
-   "id": "seed123",
-   "family": "Números 0–100",
-   "de": "sechsundfünfzig",
-   "es": "56"
-  },
-  {
-   "id": "seed124",
-   "family": "Números 0–100",
-   "de": "siebenundfünfzig",
-   "es": "57"
-  },
-  {
-   "id": "seed125",
-   "family": "Números 0–100",
-   "de": "achtundfünfzig",
-   "es": "58"
-  },
-  {
-   "id": "seed126",
-   "family": "Números 0–100",
-   "de": "neunundfünfzig",
-   "es": "59"
-  },
-  {
-   "id": "seed127",
-   "family": "Números 0–100",
-   "de": "sechzig",
-   "es": "60"
-  },
-  {
-   "id": "seed128",
-   "family": "Números 0–100",
-   "de": "einundsechzig",
-   "es": "61"
-  },
-  {
-   "id": "seed129",
-   "family": "Números 0–100",
-   "de": "zweiundsechzig",
-   "es": "62"
-  },
-  {
-   "id": "seed130",
-   "family": "Números 0–100",
-   "de": "dreiundsechzig",
-   "es": "63"
-  },
-  {
-   "id": "seed131",
-   "family": "Números 0–100",
-   "de": "vierundsechzig",
-   "es": "64"
-  },
-  {
-   "id": "seed132",
-   "family": "Números 0–100",
-   "de": "fünfundsechzig",
-   "es": "65"
-  },
-  {
-   "id": "seed133",
-   "family": "Números 0–100",
-   "de": "sechsundsechzig",
-   "es": "66"
-  },
-  {
-   "id": "seed134",
-   "family": "Números 0–100",
-   "de": "siebenundsechzig",
-   "es": "67"
-  },
-  {
-   "id": "seed135",
-   "family": "Números 0–100",
-   "de": "achtundsechzig",
-   "es": "68"
-  },
-  {
-   "id": "seed136",
-   "family": "Números 0–100",
-   "de": "neunundsechzig",
-   "es": "69"
-  },
-  {
-   "id": "seed137",
-   "family": "Números 0–100",
-   "de": "siebzig",
-   "es": "70"
-  },
-  {
-   "id": "seed138",
-   "family": "Números 0–100",
-   "de": "einundsiebzig",
-   "es": "71"
-  },
-  {
-   "id": "seed139",
-   "family": "Números 0–100",
-   "de": "zweiundsiebzig",
-   "es": "72"
-  },
-  {
-   "id": "seed140",
-   "family": "Números 0–100",
-   "de": "dreiundsiebzig",
-   "es": "73"
-  },
-  {
-   "id": "seed141",
-   "family": "Números 0–100",
-   "de": "vierundsiebzig",
-   "es": "74"
-  },
-  {
-   "id": "seed142",
-   "family": "Números 0–100",
-   "de": "fünfundsiebzig",
-   "es": "75"
-  },
-  {
-   "id": "seed143",
-   "family": "Números 0–100",
-   "de": "sechsundsiebzig",
-   "es": "76"
-  },
-  {
-   "id": "seed144",
-   "family": "Números 0–100",
-   "de": "siebenundsiebzig",
-   "es": "77"
-  },
-  {
-   "id": "seed145",
-   "family": "Números 0–100",
-   "de": "achtundsiebzig",
-   "es": "78"
-  },
-  {
-   "id": "seed146",
-   "family": "Números 0–100",
-   "de": "neunundsiebzig",
-   "es": "79"
-  },
-  {
-   "id": "seed147",
-   "family": "Números 0–100",
-   "de": "achtzig",
-   "es": "80"
-  },
-  {
-   "id": "seed148",
-   "family": "Números 0–100",
-   "de": "einundachtzig",
-   "es": "81"
-  },
-  {
-   "id": "seed149",
-   "family": "Números 0–100",
-   "de": "zweiundachtzig",
-   "es": "82"
-  },
-  {
-   "id": "seed150",
-   "family": "Números 0–100",
-   "de": "dreiundachtzig",
-   "es": "83"
-  },
-  {
-   "id": "seed151",
-   "family": "Números 0–100",
-   "de": "vierundachtzig",
-   "es": "84"
-  },
-  {
-   "id": "seed152",
-   "family": "Números 0–100",
-   "de": "fünfundachtzig",
-   "es": "85"
-  },
-  {
-   "id": "seed153",
-   "family": "Números 0–100",
-   "de": "sechsundachtzig",
-   "es": "86"
-  },
-  {
-   "id": "seed154",
-   "family": "Números 0–100",
-   "de": "siebenundachtzig",
-   "es": "87"
-  },
-  {
-   "id": "seed155",
-   "family": "Números 0–100",
-   "de": "achtundachtzig",
-   "es": "88"
-  },
-  {
-   "id": "seed156",
-   "family": "Números 0–100",
-   "de": "neunundachtzig",
-   "es": "89"
-  },
-  {
-   "id": "seed157",
-   "family": "Números 0–100",
-   "de": "neunzig",
-   "es": "90"
-  },
-  {
-   "id": "seed158",
-   "family": "Números 0–100",
-   "de": "einundneunzig",
-   "es": "91"
-  },
-  {
-   "id": "seed159",
-   "family": "Números 0–100",
-   "de": "zweiundneunzig",
-   "es": "92"
-  },
-  {
-   "id": "seed160",
-   "family": "Números 0–100",
-   "de": "dreiundneunzig",
-   "es": "93"
-  },
-  {
-   "id": "seed161",
-   "family": "Números 0–100",
-   "de": "vierundneunzig",
-   "es": "94"
-  },
-  {
-   "id": "seed162",
-   "family": "Números 0–100",
-   "de": "fünfundneunzig",
-   "es": "95"
-  },
-  {
-   "id": "seed163",
-   "family": "Números 0–100",
-   "de": "sechsundneunzig",
-   "es": "96"
-  },
-  {
-   "id": "seed164",
-   "family": "Números 0–100",
-   "de": "siebenundneunzig",
-   "es": "97"
-  },
-  {
-   "id": "seed165",
-   "family": "Números 0–100",
-   "de": "achtundneunzig",
-   "es": "98"
-  },
-  {
-   "id": "seed166",
-   "family": "Números 0–100",
-   "de": "neunundneunzig",
-   "es": "99"
-  },
-  {
-   "id": "seed167",
-   "family": "Números 0–100",
-   "de": "hundert",
-   "es": "100"
-  }
- ]
+  "format": "lexico-mazo",
+  "version": 1,
+  "deck": {
+    "id": "a1",
+    "name": "Alemán · Primeros pasos",
+    "status": "active"
+  },
+  "words": [
+    {
+      "id": "seed0",
+      "family": "Pronombres personales",
+      "de": "ich",
+      "es": "yo",
+      "audio": "audio/piper-thorsten-84c92d8abf326bdb52f1.mp3"
+    },
+    {
+      "id": "seed1",
+      "family": "Pronombres personales",
+      "de": "du",
+      "es": "tú",
+      "audio": "audio/piper-thorsten-601b2c2473811afea786.mp3"
+    },
+    {
+      "id": "seed2",
+      "family": "Pronombres personales",
+      "de": "er",
+      "es": "él",
+      "audio": "audio/piper-thorsten-cc7e4412564ba8a761bd.mp3"
+    },
+    {
+      "id": "seed3",
+      "family": "Pronombres personales",
+      "de": "sie",
+      "es": "ella",
+      "audio": "audio/piper-thorsten-70f0b8e6e13410a68525.mp3"
+    },
+    {
+      "id": "seed4",
+      "family": "Pronombres personales",
+      "de": "es",
+      "es": "ello; neutro",
+      "audio": "audio/piper-thorsten-c0bc1e08f9743b2d50d5.mp3"
+    },
+    {
+      "id": "seed5",
+      "family": "Pronombres personales",
+      "de": "wir",
+      "es": "nosotros/as",
+      "audio": "audio/piper-thorsten-999da4de4d657b8e65d5.mp3"
+    },
+    {
+      "id": "seed6",
+      "family": "Pronombres personales",
+      "de": "ihr",
+      "es": "vosotros/as",
+      "audio": "audio/piper-thorsten-f15e811721cd2c91e969.mp3"
+    },
+    {
+      "id": "seed7",
+      "family": "Pronombres personales",
+      "de": "sie",
+      "es": "ellos/as",
+      "audio": "audio/piper-thorsten-70f0b8e6e13410a68525.mp3"
+    },
+    {
+      "id": "seed8",
+      "family": "Pronombres personales",
+      "de": "Sie",
+      "es": "usted / ustedes",
+      "audio": "audio/piper-thorsten-752dd02be4dfaa40b951.mp3"
+    },
+    {
+      "id": "seed9",
+      "family": "Artículos",
+      "de": "der Mann",
+      "es": "el hombre",
+      "audio": "audio/piper-thorsten-05d5f842296e77f3931b.mp3"
+    },
+    {
+      "id": "seed10",
+      "family": "Artículos",
+      "de": "die Frau",
+      "es": "la mujer",
+      "audio": "audio/piper-thorsten-86d4dc95732c901f3619.mp3"
+    },
+    {
+      "id": "seed11",
+      "family": "Artículos",
+      "de": "das Kind",
+      "es": "el niño / la niña",
+      "audio": "audio/piper-thorsten-1bf9a16f327c342b7b1c.mp3"
+    },
+    {
+      "id": "seed12",
+      "family": "Artículos",
+      "de": "die Kinder",
+      "es": "los niños / las niñas",
+      "audio": "audio/piper-thorsten-09594b9df4c75a262988.mp3"
+    },
+    {
+      "id": "seed13",
+      "family": "Artículos",
+      "de": "ein Mann",
+      "es": "un hombre",
+      "audio": "audio/piper-thorsten-064503c0c6df71208e8f.mp3"
+    },
+    {
+      "id": "seed14",
+      "family": "Artículos",
+      "de": "eine Frau",
+      "es": "una mujer",
+      "audio": "audio/piper-thorsten-44e2cd14aab0506e10af.mp3"
+    },
+    {
+      "id": "seed15",
+      "family": "Artículos",
+      "de": "ein Kind",
+      "es": "un niño / una niña",
+      "audio": "audio/piper-thorsten-6240aa3e5393d92fa8ff.mp3"
+    },
+    {
+      "id": "seed16",
+      "family": "Verbos esenciales",
+      "de": "sein",
+      "es": "ser / estar",
+      "audio": "audio/piper-thorsten-f0abec8675ebc5503c13.mp3"
+    },
+    {
+      "id": "seed17",
+      "family": "Verbos esenciales",
+      "de": "haben",
+      "es": "tener",
+      "audio": "audio/piper-thorsten-ba9d261f6e9cec059a82.mp3"
+    },
+    {
+      "id": "seed18",
+      "family": "Verbos esenciales",
+      "de": "heißen",
+      "es": "llamarse",
+      "audio": "audio/piper-thorsten-d291857f6b4bf4627935.mp3"
+    },
+    {
+      "id": "seed19",
+      "family": "Verbos esenciales",
+      "de": "kommen",
+      "es": "venir",
+      "audio": "audio/piper-thorsten-529f00bc62dff975aab2.mp3"
+    },
+    {
+      "id": "seed20",
+      "family": "Verbos esenciales",
+      "de": "wohnen",
+      "es": "vivir / residir",
+      "audio": "audio/piper-thorsten-4944af70480b82a6c300.mp3"
+    },
+    {
+      "id": "seed21",
+      "family": "Verbos esenciales",
+      "de": "sprechen",
+      "es": "hablar",
+      "audio": "audio/piper-thorsten-71b9f9cbf552fb790af9.mp3"
+    },
+    {
+      "id": "seed22",
+      "family": "Verbos esenciales",
+      "de": "lernen",
+      "es": "aprender",
+      "audio": "audio/piper-thorsten-9533f477c512a096fa5f.mp3"
+    },
+    {
+      "id": "seed23",
+      "family": "Verbos esenciales",
+      "de": "gehen",
+      "es": "ir / andar",
+      "audio": "audio/piper-thorsten-837ceb63da7920ad96d1.mp3"
+    },
+    {
+      "id": "seed24",
+      "family": "Verbos esenciales",
+      "de": "brauchen",
+      "es": "necesitar",
+      "audio": "audio/piper-thorsten-16a104d33063b4f60d6d.mp3"
+    },
+    {
+      "id": "seed25",
+      "family": "Verbos esenciales",
+      "de": "mögen",
+      "es": "gustar",
+      "audio": "audio/piper-thorsten-da4c4ad8b5593cb87849.mp3"
+    },
+    {
+      "id": "seed26",
+      "family": "Verbos esenciales",
+      "de": "essen",
+      "es": "comer",
+      "audio": "audio/piper-thorsten-119ee6901316eec1fa79.mp3"
+    },
+    {
+      "id": "seed27",
+      "family": "Verbos esenciales",
+      "de": "trinken",
+      "es": "beber",
+      "audio": "audio/piper-thorsten-7ab5d8bd3e5fc8eb3ca2.mp3"
+    },
+    {
+      "id": "seed28",
+      "family": "Verbos esenciales",
+      "de": "machen",
+      "es": "hacer",
+      "audio": "audio/piper-thorsten-8740c3f7ac25c8871b88.mp3"
+    },
+    {
+      "id": "seed29",
+      "family": "Verbos esenciales",
+      "de": "arbeiten",
+      "es": "trabajar",
+      "audio": "audio/piper-thorsten-f1ce4cfaa9130b286bb7.mp3"
+    },
+    {
+      "id": "seed30",
+      "family": "Verbos esenciales",
+      "de": "kaufen",
+      "es": "comprar",
+      "audio": "audio/piper-thorsten-168ec2b7d6cc9e85709b.mp3"
+    },
+    {
+      "id": "seed31",
+      "family": "Verbos esenciales",
+      "de": "suchen",
+      "es": "buscar",
+      "audio": "audio/piper-thorsten-a02b10335a385c04ca0c.mp3"
+    },
+    {
+      "id": "seed32",
+      "family": "Verbos esenciales",
+      "de": "verstehen",
+      "es": "entender",
+      "audio": "audio/piper-thorsten-bd001d4ba948e64b1665.mp3"
+    },
+    {
+      "id": "seed33",
+      "family": "Verbos esenciales",
+      "de": "können",
+      "es": "poder",
+      "audio": "audio/piper-thorsten-9bbc28d7306fc59307a7.mp3"
+    },
+    {
+      "id": "seed34",
+      "family": "Verbos esenciales",
+      "de": "wollen",
+      "es": "querer",
+      "audio": "audio/piper-thorsten-75e6d0fc3c87a18eefea.mp3"
+    },
+    {
+      "id": "seed35",
+      "family": "Verbos esenciales",
+      "de": "wissen",
+      "es": "saber un dato",
+      "audio": "audio/piper-thorsten-ed83bb1519d2dd3e9797.mp3"
+    },
+    {
+      "id": "seed36",
+      "family": "Preguntas",
+      "de": "wer",
+      "es": "quién",
+      "audio": "audio/piper-thorsten-e797c0013811a1d1e35a.mp3"
+    },
+    {
+      "id": "seed37",
+      "family": "Preguntas",
+      "de": "was",
+      "es": "qué",
+      "audio": "audio/piper-thorsten-b63b99f6383ba713b57d.mp3"
+    },
+    {
+      "id": "seed38",
+      "family": "Preguntas",
+      "de": "wo",
+      "es": "dónde",
+      "audio": "audio/piper-thorsten-f8f26225fd1d7a1c6898.mp3"
+    },
+    {
+      "id": "seed39",
+      "family": "Preguntas",
+      "de": "wohin",
+      "es": "adónde",
+      "audio": "audio/piper-thorsten-5d0f856ff3a6f5417820.mp3"
+    },
+    {
+      "id": "seed40",
+      "family": "Preguntas",
+      "de": "woher",
+      "es": "de dónde",
+      "audio": "audio/piper-thorsten-c58061e325595c5714b8.mp3"
+    },
+    {
+      "id": "seed41",
+      "family": "Preguntas",
+      "de": "wie",
+      "es": "cómo",
+      "audio": "audio/piper-thorsten-4a3f1139f614aab2af8d.mp3"
+    },
+    {
+      "id": "seed42",
+      "family": "Preguntas",
+      "de": "wann",
+      "es": "cuándo",
+      "audio": "audio/piper-thorsten-5d99599b60a043d42543.mp3"
+    },
+    {
+      "id": "seed43",
+      "family": "Preguntas",
+      "de": "warum",
+      "es": "por qué",
+      "audio": "audio/piper-thorsten-8686500d6c75cc9bb928.mp3"
+    },
+    {
+      "id": "seed44",
+      "family": "Preguntas",
+      "de": "wie viel",
+      "es": "cuánto",
+      "audio": "audio/piper-thorsten-3c37e4ca7c9e0e88693c.mp3"
+    },
+    {
+      "id": "seed45",
+      "family": "Saludos y expresiones",
+      "de": "Hallo",
+      "es": "Hola",
+      "audio": "audio/piper-thorsten-753692ec36adb4c794c9.mp3"
+    },
+    {
+      "id": "seed46",
+      "family": "Saludos y expresiones",
+      "de": "Guten Morgen",
+      "es": "Buenos días",
+      "audio": "audio/piper-thorsten-c872cd6d08e13b1c0d98.mp3"
+    },
+    {
+      "id": "seed47",
+      "family": "Saludos y expresiones",
+      "de": "Guten Tag",
+      "es": "Buenos días / buenas tardes",
+      "audio": "audio/piper-thorsten-6b973d266dfceb93f1bb.mp3"
+    },
+    {
+      "id": "seed48",
+      "family": "Saludos y expresiones",
+      "de": "Guten Abend",
+      "es": "Buenas tardes / noches al llegar",
+      "audio": "audio/piper-thorsten-fa5eacd79f716293744c.mp3"
+    },
+    {
+      "id": "seed49",
+      "family": "Saludos y expresiones",
+      "de": "Gute Nacht",
+      "es": "Buenas noches antes de dormir",
+      "audio": "audio/piper-thorsten-1a88dbfbc73aecbdc39c.mp3"
+    },
+    {
+      "id": "seed50",
+      "family": "Saludos y expresiones",
+      "de": "Tschüss",
+      "es": "Adiós informal",
+      "audio": "audio/piper-thorsten-ae04312b91230acc7575.mp3"
+    },
+    {
+      "id": "seed51",
+      "family": "Saludos y expresiones",
+      "de": "Auf Wiedersehen",
+      "es": "Adiós formal",
+      "audio": "audio/piper-thorsten-6a8284819483191d2080.mp3"
+    },
+    {
+      "id": "seed52",
+      "family": "Saludos y expresiones",
+      "de": "bitte",
+      "es": "por favor / de nada",
+      "audio": "audio/piper-thorsten-cca501495f4d40c2a3c5.mp3"
+    },
+    {
+      "id": "seed53",
+      "family": "Saludos y expresiones",
+      "de": "danke",
+      "es": "gracias",
+      "audio": "audio/piper-thorsten-ff1fd0804def10ad2c64.mp3"
+    },
+    {
+      "id": "seed54",
+      "family": "Saludos y expresiones",
+      "de": "Entschuldigung",
+      "es": "perdón",
+      "audio": "audio/piper-thorsten-e71b04791a00ccfb0a0b.mp3"
+    },
+    {
+      "id": "seed55",
+      "family": "Saludos y expresiones",
+      "de": "Ich heiße Roi.",
+      "es": "Me llamo Roi.",
+      "audio": "audio/piper-thorsten-aae5f68da5a718b7d380.mp3"
+    },
+    {
+      "id": "seed56",
+      "family": "Saludos y expresiones",
+      "de": "Ich brauche Hilfe.",
+      "es": "Necesito ayuda.",
+      "audio": "audio/piper-thorsten-da4092712b6cb476ca50.mp3"
+    },
+    {
+      "id": "seed57",
+      "family": "Colores",
+      "de": "schwarz",
+      "es": "negro",
+      "audio": "audio/piper-thorsten-2993f8453f06da87d9df.mp3"
+    },
+    {
+      "id": "seed58",
+      "family": "Colores",
+      "de": "weiß",
+      "es": "blanco",
+      "audio": "audio/piper-thorsten-5281e4cf0e28cc0e53f4.mp3"
+    },
+    {
+      "id": "seed59",
+      "family": "Colores",
+      "de": "rot",
+      "es": "rojo",
+      "audio": "audio/piper-thorsten-7ec879c8c860699e2314.mp3"
+    },
+    {
+      "id": "seed60",
+      "family": "Colores",
+      "de": "blau",
+      "es": "azul",
+      "audio": "audio/piper-thorsten-f4335a17539e2af6bc91.mp3"
+    },
+    {
+      "id": "seed61",
+      "family": "Colores",
+      "de": "grün",
+      "es": "verde",
+      "audio": "audio/piper-thorsten-fe263064ba02eaeac482.mp3"
+    },
+    {
+      "id": "seed62",
+      "family": "Colores",
+      "de": "gelb",
+      "es": "amarillo",
+      "audio": "audio/piper-thorsten-c55da503600697df3f5d.mp3"
+    },
+    {
+      "id": "seed63",
+      "family": "Colores",
+      "de": "orange",
+      "es": "naranja",
+      "audio": "audio/piper-thorsten-1b4c9133da73a7113224.mp3"
+    },
+    {
+      "id": "seed64",
+      "family": "Colores",
+      "de": "rosa",
+      "es": "rosa",
+      "audio": "audio/piper-thorsten-6a61eb7383e868f226d3.mp3"
+    },
+    {
+      "id": "seed65",
+      "family": "Colores",
+      "de": "lila",
+      "es": "violeta",
+      "audio": "audio/piper-thorsten-e6ae6e617178aca2cc02.mp3"
+    },
+    {
+      "id": "seed66",
+      "family": "Colores",
+      "de": "grau",
+      "es": "gris",
+      "audio": "audio/piper-thorsten-b10ed66742452fffadf1.mp3"
+    },
+    {
+      "id": "seed67",
+      "family": "Números 0–100",
+      "de": "null",
+      "es": "0",
+      "audio": "audio/piper-thorsten-74234e98afe7498fb5da.mp3"
+    },
+    {
+      "id": "seed68",
+      "family": "Números 0–100",
+      "de": "eins",
+      "es": "1",
+      "audio": "audio/piper-thorsten-bfd6b995588ec54ce168.mp3"
+    },
+    {
+      "id": "seed69",
+      "family": "Números 0–100",
+      "de": "zwei",
+      "es": "2",
+      "audio": "audio/piper-thorsten-9dbe3cfc5af797f3516e.mp3"
+    },
+    {
+      "id": "seed70",
+      "family": "Números 0–100",
+      "de": "drei",
+      "es": "3",
+      "audio": "audio/piper-thorsten-6b70e2d592dd17196b79.mp3"
+    },
+    {
+      "id": "seed71",
+      "family": "Números 0–100",
+      "de": "vier",
+      "es": "4",
+      "audio": "audio/piper-thorsten-6b8baccb2f21e7cc3496.mp3"
+    },
+    {
+      "id": "seed72",
+      "family": "Números 0–100",
+      "de": "fünf",
+      "es": "5",
+      "audio": "audio/piper-thorsten-d26898598758e7790be4.mp3"
+    },
+    {
+      "id": "seed73",
+      "family": "Números 0–100",
+      "de": "sechs",
+      "es": "6",
+      "audio": "audio/piper-thorsten-ed8862db32fe9ba7a0a0.mp3"
+    },
+    {
+      "id": "seed74",
+      "family": "Números 0–100",
+      "de": "sieben",
+      "es": "7",
+      "audio": "audio/piper-thorsten-1e9d34deb9f990273293.mp3"
+    },
+    {
+      "id": "seed75",
+      "family": "Números 0–100",
+      "de": "acht",
+      "es": "8",
+      "audio": "audio/piper-thorsten-fb33ab7105db46d8a430.mp3"
+    },
+    {
+      "id": "seed76",
+      "family": "Números 0–100",
+      "de": "neun",
+      "es": "9",
+      "audio": "audio/piper-thorsten-d5b7e81295ca0471ca6d.mp3"
+    },
+    {
+      "id": "seed77",
+      "family": "Números 0–100",
+      "de": "zehn",
+      "es": "10",
+      "audio": "audio/piper-thorsten-bedd6f98909f0da2622f.mp3"
+    },
+    {
+      "id": "seed78",
+      "family": "Números 0–100",
+      "de": "elf",
+      "es": "11",
+      "audio": "audio/piper-thorsten-780d84b20d7ae7e62929.mp3"
+    },
+    {
+      "id": "seed79",
+      "family": "Números 0–100",
+      "de": "zwölf",
+      "es": "12",
+      "audio": "audio/piper-thorsten-70f5f8852578418e8af2.mp3"
+    },
+    {
+      "id": "seed80",
+      "family": "Números 0–100",
+      "de": "dreizehn",
+      "es": "13",
+      "audio": "audio/piper-thorsten-c7c7556a0110b2d723bc.mp3"
+    },
+    {
+      "id": "seed81",
+      "family": "Números 0–100",
+      "de": "vierzehn",
+      "es": "14",
+      "audio": "audio/piper-thorsten-7fd87fbf5eca102248d8.mp3"
+    },
+    {
+      "id": "seed82",
+      "family": "Números 0–100",
+      "de": "fünfzehn",
+      "es": "15",
+      "audio": "audio/piper-thorsten-86d832a39638f3a82335.mp3"
+    },
+    {
+      "id": "seed83",
+      "family": "Números 0–100",
+      "de": "sechzehn",
+      "es": "16",
+      "audio": "audio/piper-thorsten-2cf3fbb812da4a3a2fb5.mp3"
+    },
+    {
+      "id": "seed84",
+      "family": "Números 0–100",
+      "de": "siebzehn",
+      "es": "17",
+      "audio": "audio/piper-thorsten-154020524df61c3fed53.mp3"
+    },
+    {
+      "id": "seed85",
+      "family": "Números 0–100",
+      "de": "achtzehn",
+      "es": "18",
+      "audio": "audio/piper-thorsten-1d5dadc8645bcb5ad7ea.mp3"
+    },
+    {
+      "id": "seed86",
+      "family": "Números 0–100",
+      "de": "neunzehn",
+      "es": "19",
+      "audio": "audio/piper-thorsten-06385de71001e52363a0.mp3"
+    },
+    {
+      "id": "seed87",
+      "family": "Números 0–100",
+      "de": "zwanzig",
+      "es": "20",
+      "audio": "audio/piper-thorsten-cd2a56ee1cb695c0678e.mp3"
+    },
+    {
+      "id": "seed88",
+      "family": "Números 0–100",
+      "de": "einundzwanzig",
+      "es": "21",
+      "audio": "audio/piper-thorsten-c89c1f59565b0bbfd0bf.mp3"
+    },
+    {
+      "id": "seed89",
+      "family": "Números 0–100",
+      "de": "zweiundzwanzig",
+      "es": "22",
+      "audio": "audio/piper-thorsten-f7ecf587ae23d08151e3.mp3"
+    },
+    {
+      "id": "seed90",
+      "family": "Números 0–100",
+      "de": "dreiundzwanzig",
+      "es": "23",
+      "audio": "audio/piper-thorsten-15175528482f38edfc19.mp3"
+    },
+    {
+      "id": "seed91",
+      "family": "Números 0–100",
+      "de": "vierundzwanzig",
+      "es": "24",
+      "audio": "audio/piper-thorsten-08d45bd491765ce9d4c6.mp3"
+    },
+    {
+      "id": "seed92",
+      "family": "Números 0–100",
+      "de": "fünfundzwanzig",
+      "es": "25",
+      "audio": "audio/piper-thorsten-6e6dc944a83476676da4.mp3"
+    },
+    {
+      "id": "seed93",
+      "family": "Números 0–100",
+      "de": "sechsundzwanzig",
+      "es": "26",
+      "audio": "audio/piper-thorsten-7f60bc06d7cc83ebbfc5.mp3"
+    },
+    {
+      "id": "seed94",
+      "family": "Números 0–100",
+      "de": "siebenundzwanzig",
+      "es": "27",
+      "audio": "audio/piper-thorsten-25c6fc8bf8fb8adb53e6.mp3"
+    },
+    {
+      "id": "seed95",
+      "family": "Números 0–100",
+      "de": "achtundzwanzig",
+      "es": "28",
+      "audio": "audio/piper-thorsten-fbbbc9228ea184256d65.mp3"
+    },
+    {
+      "id": "seed96",
+      "family": "Números 0–100",
+      "de": "neunundzwanzig",
+      "es": "29",
+      "audio": "audio/piper-thorsten-628c0cd262e63b2d3719.mp3"
+    },
+    {
+      "id": "seed97",
+      "family": "Números 0–100",
+      "de": "dreißig",
+      "es": "30",
+      "audio": "audio/piper-thorsten-211a0073b640cb262d96.mp3"
+    },
+    {
+      "id": "seed98",
+      "family": "Números 0–100",
+      "de": "einunddreißig",
+      "es": "31",
+      "audio": "audio/piper-thorsten-69014ec5cb2f71bcee80.mp3"
+    },
+    {
+      "id": "seed99",
+      "family": "Números 0–100",
+      "de": "zweiunddreißig",
+      "es": "32",
+      "audio": "audio/piper-thorsten-39dd89026754a4540094.mp3"
+    },
+    {
+      "id": "seed100",
+      "family": "Números 0–100",
+      "de": "dreiunddreißig",
+      "es": "33",
+      "audio": "audio/piper-thorsten-475f56f9e7e5c0977630.mp3"
+    },
+    {
+      "id": "seed101",
+      "family": "Números 0–100",
+      "de": "vierunddreißig",
+      "es": "34",
+      "audio": "audio/piper-thorsten-61e3f68b89b093f18580.mp3"
+    },
+    {
+      "id": "seed102",
+      "family": "Números 0–100",
+      "de": "fünfunddreißig",
+      "es": "35",
+      "audio": "audio/piper-thorsten-8c84310f2fd43ff1cc64.mp3"
+    },
+    {
+      "id": "seed103",
+      "family": "Números 0–100",
+      "de": "sechsunddreißig",
+      "es": "36",
+      "audio": "audio/piper-thorsten-1e024c888ecc998e8cdc.mp3"
+    },
+    {
+      "id": "seed104",
+      "family": "Números 0–100",
+      "de": "siebenunddreißig",
+      "es": "37",
+      "audio": "audio/piper-thorsten-0d0cd216e2afa2edf438.mp3"
+    },
+    {
+      "id": "seed105",
+      "family": "Números 0–100",
+      "de": "achtunddreißig",
+      "es": "38",
+      "audio": "audio/piper-thorsten-2e91a9d103e870aeadc3.mp3"
+    },
+    {
+      "id": "seed106",
+      "family": "Números 0–100",
+      "de": "neununddreißig",
+      "es": "39",
+      "audio": "audio/piper-thorsten-18b62d2b1d872bb3e5ab.mp3"
+    },
+    {
+      "id": "seed107",
+      "family": "Números 0–100",
+      "de": "vierzig",
+      "es": "40",
+      "audio": "audio/piper-thorsten-ac478c92465a4e3ccdcf.mp3"
+    },
+    {
+      "id": "seed108",
+      "family": "Números 0–100",
+      "de": "einundvierzig",
+      "es": "41",
+      "audio": "audio/piper-thorsten-4301739b4cbb798570e8.mp3"
+    },
+    {
+      "id": "seed109",
+      "family": "Números 0–100",
+      "de": "zweiundvierzig",
+      "es": "42",
+      "audio": "audio/piper-thorsten-06961f330de0f7c56adf.mp3"
+    },
+    {
+      "id": "seed110",
+      "family": "Números 0–100",
+      "de": "dreiundvierzig",
+      "es": "43",
+      "audio": "audio/piper-thorsten-0a5adffc1e8fae48773b.mp3"
+    },
+    {
+      "id": "seed111",
+      "family": "Números 0–100",
+      "de": "vierundvierzig",
+      "es": "44",
+      "audio": "audio/piper-thorsten-ca419677a5f031fc0c15.mp3"
+    },
+    {
+      "id": "seed112",
+      "family": "Números 0–100",
+      "de": "fünfundvierzig",
+      "es": "45",
+      "audio": "audio/piper-thorsten-9e710f85cbfeb9b38090.mp3"
+    },
+    {
+      "id": "seed113",
+      "family": "Números 0–100",
+      "de": "sechsundvierzig",
+      "es": "46",
+      "audio": "audio/piper-thorsten-56799127133a4fd0e40d.mp3"
+    },
+    {
+      "id": "seed114",
+      "family": "Números 0–100",
+      "de": "siebenundvierzig",
+      "es": "47",
+      "audio": "audio/piper-thorsten-ab8e06e8bf570e09f63b.mp3"
+    },
+    {
+      "id": "seed115",
+      "family": "Números 0–100",
+      "de": "achtundvierzig",
+      "es": "48",
+      "audio": "audio/piper-thorsten-61efa025758c11d2aef8.mp3"
+    },
+    {
+      "id": "seed116",
+      "family": "Números 0–100",
+      "de": "neunundvierzig",
+      "es": "49",
+      "audio": "audio/piper-thorsten-f03857e8313886de08ea.mp3"
+    },
+    {
+      "id": "seed117",
+      "family": "Números 0–100",
+      "de": "fünfzig",
+      "es": "50",
+      "audio": "audio/piper-thorsten-269973463ed6c0ce6111.mp3"
+    },
+    {
+      "id": "seed118",
+      "family": "Números 0–100",
+      "de": "einundfünfzig",
+      "es": "51",
+      "audio": "audio/piper-thorsten-f175c1e5563393988df2.mp3"
+    },
+    {
+      "id": "seed119",
+      "family": "Números 0–100",
+      "de": "zweiundfünfzig",
+      "es": "52",
+      "audio": "audio/piper-thorsten-66fa2f475bf5374c9706.mp3"
+    },
+    {
+      "id": "seed120",
+      "family": "Números 0–100",
+      "de": "dreiundfünfzig",
+      "es": "53",
+      "audio": "audio/piper-thorsten-c8269723863ba86c2dc1.mp3"
+    },
+    {
+      "id": "seed121",
+      "family": "Números 0–100",
+      "de": "vierundfünfzig",
+      "es": "54",
+      "audio": "audio/piper-thorsten-ca1658130034cbf88093.mp3"
+    },
+    {
+      "id": "seed122",
+      "family": "Números 0–100",
+      "de": "fünfundfünfzig",
+      "es": "55",
+      "audio": "audio/piper-thorsten-2ca786c9be7ef24574c3.mp3"
+    },
+    {
+      "id": "seed123",
+      "family": "Números 0–100",
+      "de": "sechsundfünfzig",
+      "es": "56",
+      "audio": "audio/piper-thorsten-cce26e4d18b2b3223c60.mp3"
+    },
+    {
+      "id": "seed124",
+      "family": "Números 0–100",
+      "de": "siebenundfünfzig",
+      "es": "57",
+      "audio": "audio/piper-thorsten-b70603ca04ebd677ac28.mp3"
+    },
+    {
+      "id": "seed125",
+      "family": "Números 0–100",
+      "de": "achtundfünfzig",
+      "es": "58",
+      "audio": "audio/piper-thorsten-f9301efccb96679aa535.mp3"
+    },
+    {
+      "id": "seed126",
+      "family": "Números 0–100",
+      "de": "neunundfünfzig",
+      "es": "59",
+      "audio": "audio/piper-thorsten-98ea239a45eca44bc71e.mp3"
+    },
+    {
+      "id": "seed127",
+      "family": "Números 0–100",
+      "de": "sechzig",
+      "es": "60",
+      "audio": "audio/piper-thorsten-a1510e7837174e85d9a0.mp3"
+    },
+    {
+      "id": "seed128",
+      "family": "Números 0–100",
+      "de": "einundsechzig",
+      "es": "61",
+      "audio": "audio/piper-thorsten-7fbfa166e67808e3da09.mp3"
+    },
+    {
+      "id": "seed129",
+      "family": "Números 0–100",
+      "de": "zweiundsechzig",
+      "es": "62",
+      "audio": "audio/piper-thorsten-9d0e1726863488008334.mp3"
+    },
+    {
+      "id": "seed130",
+      "family": "Números 0–100",
+      "de": "dreiundsechzig",
+      "es": "63",
+      "audio": "audio/piper-thorsten-44f282ddba7942d76a36.mp3"
+    },
+    {
+      "id": "seed131",
+      "family": "Números 0–100",
+      "de": "vierundsechzig",
+      "es": "64",
+      "audio": "audio/piper-thorsten-c67dfca8d14af76e9f44.mp3"
+    },
+    {
+      "id": "seed132",
+      "family": "Números 0–100",
+      "de": "fünfundsechzig",
+      "es": "65",
+      "audio": "audio/piper-thorsten-d44a27a4234608925b23.mp3"
+    },
+    {
+      "id": "seed133",
+      "family": "Números 0–100",
+      "de": "sechsundsechzig",
+      "es": "66",
+      "audio": "audio/piper-thorsten-a53e905c8031e6344605.mp3"
+    },
+    {
+      "id": "seed134",
+      "family": "Números 0–100",
+      "de": "siebenundsechzig",
+      "es": "67",
+      "audio": "audio/piper-thorsten-031f2396c2902627f895.mp3"
+    },
+    {
+      "id": "seed135",
+      "family": "Números 0–100",
+      "de": "achtundsechzig",
+      "es": "68",
+      "audio": "audio/piper-thorsten-be2a18547da815be8dcb.mp3"
+    },
+    {
+      "id": "seed136",
+      "family": "Números 0–100",
+      "de": "neunundsechzig",
+      "es": "69",
+      "audio": "audio/piper-thorsten-9dfd56f44f7f39e08427.mp3"
+    },
+    {
+      "id": "seed137",
+      "family": "Números 0–100",
+      "de": "siebzig",
+      "es": "70",
+      "audio": "audio/piper-thorsten-d98122c7190fda25ac2f.mp3"
+    },
+    {
+      "id": "seed138",
+      "family": "Números 0–100",
+      "de": "einundsiebzig",
+      "es": "71",
+      "audio": "audio/piper-thorsten-07b4855d6d26ade2babf.mp3"
+    },
+    {
+      "id": "seed139",
+      "family": "Números 0–100",
+      "de": "zweiundsiebzig",
+      "es": "72",
+      "audio": "audio/piper-thorsten-a592025cbfd9358a4c7e.mp3"
+    },
+    {
+      "id": "seed140",
+      "family": "Números 0–100",
+      "de": "dreiundsiebzig",
+      "es": "73",
+      "audio": "audio/piper-thorsten-56129d50e3ec666c2791.mp3"
+    },
+    {
+      "id": "seed141",
+      "family": "Números 0–100",
+      "de": "vierundsiebzig",
+      "es": "74",
+      "audio": "audio/piper-thorsten-c471b7edcba69b785dc8.mp3"
+    },
+    {
+      "id": "seed142",
+      "family": "Números 0–100",
+      "de": "fünfundsiebzig",
+      "es": "75",
+      "audio": "audio/piper-thorsten-90772c3f79ec017ccc1c.mp3"
+    },
+    {
+      "id": "seed143",
+      "family": "Números 0–100",
+      "de": "sechsundsiebzig",
+      "es": "76",
+      "audio": "audio/piper-thorsten-0bef3a877bb2008fe2f7.mp3"
+    },
+    {
+      "id": "seed144",
+      "family": "Números 0–100",
+      "de": "siebenundsiebzig",
+      "es": "77",
+      "audio": "audio/piper-thorsten-bb4342149bcfff3735fa.mp3"
+    },
+    {
+      "id": "seed145",
+      "family": "Números 0–100",
+      "de": "achtundsiebzig",
+      "es": "78",
+      "audio": "audio/piper-thorsten-0644e5b7e4aa61f5f599.mp3"
+    },
+    {
+      "id": "seed146",
+      "family": "Números 0–100",
+      "de": "neunundsiebzig",
+      "es": "79",
+      "audio": "audio/piper-thorsten-8a944e2cfeced9055b9a.mp3"
+    },
+    {
+      "id": "seed147",
+      "family": "Números 0–100",
+      "de": "achtzig",
+      "es": "80",
+      "audio": "audio/piper-thorsten-32323f5eb965e5394a82.mp3"
+    },
+    {
+      "id": "seed148",
+      "family": "Números 0–100",
+      "de": "einundachtzig",
+      "es": "81",
+      "audio": "audio/piper-thorsten-cb0b19b668d8208263c9.mp3"
+    },
+    {
+      "id": "seed149",
+      "family": "Números 0–100",
+      "de": "zweiundachtzig",
+      "es": "82",
+      "audio": "audio/piper-thorsten-a254bf3db3877f6931c9.mp3"
+    },
+    {
+      "id": "seed150",
+      "family": "Números 0–100",
+      "de": "dreiundachtzig",
+      "es": "83",
+      "audio": "audio/piper-thorsten-af70a3d10d9155e4b8cc.mp3"
+    },
+    {
+      "id": "seed151",
+      "family": "Números 0–100",
+      "de": "vierundachtzig",
+      "es": "84",
+      "audio": "audio/piper-thorsten-4445476161dc810a821f.mp3"
+    },
+    {
+      "id": "seed152",
+      "family": "Números 0–100",
+      "de": "fünfundachtzig",
+      "es": "85",
+      "audio": "audio/piper-thorsten-2f4998605547cb2bb34b.mp3"
+    },
+    {
+      "id": "seed153",
+      "family": "Números 0–100",
+      "de": "sechsundachtzig",
+      "es": "86",
+      "audio": "audio/piper-thorsten-caf491c901f2afced283.mp3"
+    },
+    {
+      "id": "seed154",
+      "family": "Números 0–100",
+      "de": "siebenundachtzig",
+      "es": "87",
+      "audio": "audio/piper-thorsten-d27ab87860a16544896e.mp3"
+    },
+    {
+      "id": "seed155",
+      "family": "Números 0–100",
+      "de": "achtundachtzig",
+      "es": "88",
+      "audio": "audio/piper-thorsten-d4ab17bbe9dabe57adc8.mp3"
+    },
+    {
+      "id": "seed156",
+      "family": "Números 0–100",
+      "de": "neunundachtzig",
+      "es": "89",
+      "audio": "audio/piper-thorsten-e485e1b725b8eca98127.mp3"
+    },
+    {
+      "id": "seed157",
+      "family": "Números 0–100",
+      "de": "neunzig",
+      "es": "90",
+      "audio": "audio/piper-thorsten-38ed1bfd317f6615816d.mp3"
+    },
+    {
+      "id": "seed158",
+      "family": "Números 0–100",
+      "de": "einundneunzig",
+      "es": "91",
+      "audio": "audio/piper-thorsten-ffc11fc31de399d22a7d.mp3"
+    },
+    {
+      "id": "seed159",
+      "family": "Números 0–100",
+      "de": "zweiundneunzig",
+      "es": "92",
+      "audio": "audio/piper-thorsten-2f0abf5a75d425784f8f.mp3"
+    },
+    {
+      "id": "seed160",
+      "family": "Números 0–100",
+      "de": "dreiundneunzig",
+      "es": "93",
+      "audio": "audio/piper-thorsten-5c3956e6f9403c9a6e93.mp3"
+    },
+    {
+      "id": "seed161",
+      "family": "Números 0–100",
+      "de": "vierundneunzig",
+      "es": "94",
+      "audio": "audio/piper-thorsten-24876618ab2bd493d1eb.mp3"
+    },
+    {
+      "id": "seed162",
+      "family": "Números 0–100",
+      "de": "fünfundneunzig",
+      "es": "95",
+      "audio": "audio/piper-thorsten-4ad132b6481ce161a799.mp3"
+    },
+    {
+      "id": "seed163",
+      "family": "Números 0–100",
+      "de": "sechsundneunzig",
+      "es": "96",
+      "audio": "audio/piper-thorsten-0b948679f157ab1062aa.mp3"
+    },
+    {
+      "id": "seed164",
+      "family": "Números 0–100",
+      "de": "siebenundneunzig",
+      "es": "97",
+      "audio": "audio/piper-thorsten-99a51e9e2108c95038bf.mp3"
+    },
+    {
+      "id": "seed165",
+      "family": "Números 0–100",
+      "de": "achtundneunzig",
+      "es": "98",
+      "audio": "audio/piper-thorsten-8ffd384ef5e7166279ec.mp3"
+    },
+    {
+      "id": "seed166",
+      "family": "Números 0–100",
+      "de": "neunundneunzig",
+      "es": "99",
+      "audio": "audio/piper-thorsten-8f58daeba6f028ac7688.mp3"
+    },
+    {
+      "id": "seed167",
+      "family": "Números 0–100",
+      "de": "hundert",
+      "es": "100",
+      "audio": "audio/piper-thorsten-9c39e25180169d262c6f.mp3"
+    },
+    {
+      "id": "seed168",
+      "family": "Números 0–100",
+      "de": "hunderteins",
+      "es": "101",
+      "audio": "audio/piper-thorsten-06bce27c231be6aa5155.mp3"
+    },
+    {
+      "id": "seed169",
+      "family": "Números 0–100",
+      "de": "hundertzwei",
+      "es": "102",
+      "audio": "audio/piper-thorsten-46574951236c0f2d2f2a.mp3"
+    },
+    {
+      "id": "seed170",
+      "family": "Números 0–100",
+      "de": "hundertdrei",
+      "es": "103",
+      "audio": "audio/piper-thorsten-306d8858408f7785928c.mp3"
+    },
+    {
+      "id": "seed171",
+      "family": "Números 0–100",
+      "de": "hundertvier",
+      "es": "104",
+      "audio": "audio/piper-thorsten-2138b0e7e0097aa28224.mp3"
+    },
+    {
+      "id": "seed172",
+      "family": "Números 0–100",
+      "de": "hundertfünf",
+      "es": "105",
+      "audio": "audio/piper-thorsten-bee1784432473e01454e.mp3"
+    },
+    {
+      "id": "seed173",
+      "family": "Números 0–100",
+      "de": "hundertsechs",
+      "es": "106",
+      "audio": "audio/piper-thorsten-217e1b9d7eb390b86458.mp3"
+    },
+    {
+      "id": "seed174",
+      "family": "Números 0–100",
+      "de": "hundertsieben",
+      "es": "107",
+      "audio": "audio/piper-thorsten-651950625c05606db23e.mp3"
+    },
+    {
+      "id": "seed175",
+      "family": "Números 0–100",
+      "de": "hundertacht",
+      "es": "108",
+      "audio": "audio/piper-thorsten-b8762a0732bd05909f99.mp3"
+    },
+    {
+      "id": "seed176",
+      "family": "Números 0–100",
+      "de": "hundertneun",
+      "es": "109",
+      "audio": "audio/piper-thorsten-d9da2779151c268f866e.mp3"
+    }
+  ]
 }

@@ -9,8 +9,8 @@
       "name": "Alemán · Primeros pasos",
       "description": "Vocabulario básico: números, colores, verbos y palabras de uso diario.",
       "file": "decks/a1.json",
-      "words": 168,
-      "version": 1
+      "words": 177,
+      "version": 2
     },
     {
       "kind": "deck",
@@ -28,7 +28,7 @@
       "description": "100 frases fáciles en dos niveles de dificultad.",
       "file": "decks/phrases-a1-100.json",
       "words": 100,
-      "version": 1
+      "version": 2
     },
     {
       "kind": "theory",
@@ -46,7 +46,7 @@
       "description": "37 verbos de las 100 frases y 3 adicionales, en 4 submazos de 10. Orden orientativo por semejanza léxica con español, inglés y latín; no es una escala etimológica medida.",
       "file": "decks/verbs-40.json",
       "words": 40,
-      "version": 2
+      "version": 3
     },
     {
       "kind": "deck",

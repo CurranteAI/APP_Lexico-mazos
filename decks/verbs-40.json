@@ -11,241 +11,281 @@
       "id": "verb-40-organisieren",
       "family": "01 · Dificultad 1",
       "de": "organisieren",
-      "es": "organizar"
+      "es": "organizar",
+      "audio": "audio/piper-thorsten-4138ba06a160b81cf5c3.mp3"
     },
     {
       "id": "verb-40-telefonieren",
       "family": "01 · Dificultad 1",
       "de": "telefonieren",
-      "es": "hablar por teléfono"
+      "es": "hablar por teléfono",
+      "audio": "audio/piper-thorsten-d5e24b5d72b01245b77d.mp3"
     },
     {
       "id": "verb-40-studieren",
       "family": "01 · Dificultad 1",
       "de": "studieren",
-      "es": "cursar estudios universitarios"
+      "es": "cursar estudios universitarios",
+      "audio": "audio/piper-thorsten-50cd374e6307b6ab595a.mp3"
     },
     {
       "id": "verb-40-bringen",
       "family": "01 · Dificultad 1",
       "de": "bringen",
-      "es": "traer / llevar"
+      "es": "traer / llevar",
+      "audio": "audio/piper-thorsten-0d561bbc5bf15c639a7b.mp3"
     },
     {
       "id": "verb-40-helfen",
       "family": "01 · Dificultad 1",
       "de": "helfen",
-      "es": "ayudar"
+      "es": "ayudar",
+      "audio": "audio/piper-thorsten-7d00e0f8e43792fdb209.mp3"
     },
     {
       "id": "verb-40-hören",
       "family": "01 · Dificultad 1",
       "de": "hören",
-      "es": "oír / escuchar"
+      "es": "oír / escuchar",
+      "audio": "audio/piper-thorsten-71f063f406bc357915ac.mp3"
     },
     {
       "id": "verb-40-sehen",
       "family": "01 · Dificultad 1",
       "de": "sehen",
-      "es": "ver"
+      "es": "ver",
+      "audio": "audio/piper-thorsten-b2e07b1cd677c28ecb97.mp3"
     },
     {
       "id": "verb-40-sitzen",
       "family": "01 · Dificultad 1",
       "de": "sitzen",
-      "es": "estar sentado"
+      "es": "estar sentado",
+      "audio": "audio/piper-thorsten-7f45a1ec065bc9767136.mp3"
     },
     {
       "id": "verb-40-liegen",
       "family": "01 · Dificultad 1",
       "de": "liegen",
-      "es": "estar tumbado / estar situado"
+      "es": "estar tumbado / estar situado",
+      "audio": "audio/piper-thorsten-e1e2f4cee6d2d584f670.mp3"
     },
     {
       "id": "verb-40-stehen",
       "family": "01 · Dificultad 1",
       "de": "stehen",
-      "es": "estar de pie / estar situado"
+      "es": "estar de pie / estar situado",
+      "audio": "audio/piper-thorsten-066399c5204672ada5ec.mp3"
     },
     {
       "id": "verb-40-hängen",
       "family": "02 · Dificultad 2",
       "de": "hängen",
-      "es": "colgar / estar colgado"
+      "es": "colgar / estar colgado",
+      "audio": "audio/piper-thorsten-86c5fd302fa24bb1ae33.mp3"
     },
     {
       "id": "verb-40-schlafen",
       "family": "02 · Dificultad 2",
       "de": "schlafen",
-      "es": "dormir"
+      "es": "dormir",
+      "audio": "audio/piper-thorsten-beeb26352f357172e30f.mp3"
     },
     {
       "id": "verb-40-kochen",
       "family": "02 · Dificultad 2",
       "de": "kochen",
-      "es": "cocinar"
+      "es": "cocinar",
+      "audio": "audio/piper-thorsten-813b6c181061cdf5bcbd.mp3"
     },
     {
       "id": "verb-40-regnen",
       "family": "02 · Dificultad 2",
       "de": "regnen",
-      "es": "llover"
+      "es": "llover",
+      "audio": "audio/piper-thorsten-d08d6b2fc265248b555c.mp3"
     },
     {
       "id": "verb-40-warten",
       "family": "02 · Dificultad 2",
       "de": "warten",
-      "es": "esperar"
+      "es": "esperar",
+      "audio": "audio/piper-thorsten-227835ebcc7b746ea42d.mp3"
     },
     {
       "id": "verb-40-nehmen",
       "family": "02 · Dificultad 2",
       "de": "nehmen",
-      "es": "tomar / coger"
+      "es": "tomar / coger",
+      "audio": "audio/piper-thorsten-4b7da3b65aec30ecd9bf.mp3"
     },
     {
       "id": "verb-40-fahren",
       "family": "02 · Dificultad 2",
       "de": "fahren",
-      "es": "ir en un vehículo / conducir"
+      "es": "ir en un vehículo / conducir",
+      "audio": "audio/piper-thorsten-2372b70bf01af83236ae.mp3"
     },
     {
       "id": "verb-40-sagen",
       "family": "02 · Dificultad 2",
       "de": "sagen",
-      "es": "decir"
+      "es": "decir",
+      "audio": "audio/piper-thorsten-7c12f957e1f567602f34.mp3"
     },
     {
       "id": "verb-40-bleiben",
       "family": "02 · Dificultad 2",
       "de": "bleiben",
-      "es": "quedarse / permanecer"
+      "es": "quedarse / permanecer",
+      "audio": "audio/piper-thorsten-164a704b9bfca06690f9.mp3"
     },
     {
       "id": "verb-40-spielen",
       "family": "02 · Dificultad 2",
       "de": "spielen",
-      "es": "jugar / tocar un instrumento"
+      "es": "jugar / tocar un instrumento",
+      "audio": "audio/piper-thorsten-b98ccbb62227b538a5b8.mp3"
     },
     {
       "id": "verb-40-lesen",
       "family": "03 · Dificultad 3",
       "de": "lesen",
-      "es": "leer"
+      "es": "leer",
+      "audio": "audio/piper-thorsten-9508201864adb962ccc1.mp3"
     },
     {
       "id": "verb-40-schreiben",
       "family": "03 · Dificultad 3",
       "de": "schreiben",
-      "es": "escribir"
+      "es": "escribir",
+      "audio": "audio/piper-thorsten-92da5df94e32706190e3.mp3"
     },
     {
       "id": "verb-40-besuchen",
       "family": "03 · Dificultad 3",
       "de": "besuchen",
-      "es": "visitar"
+      "es": "visitar",
+      "audio": "audio/piper-thorsten-374a7a908d98207293f8.mp3"
     },
     {
       "id": "verb-40-spazieren",
       "family": "03 · Dificultad 3",
       "de": "spazieren",
-      "es": "pasear"
+      "es": "pasear",
+      "audio": "audio/piper-thorsten-d7a3754227fc2a0110dc.mp3"
     },
     {
       "id": "verb-40-mitbringen",
       "family": "03 · Dificultad 3",
       "de": "mitbringen",
-      "es": "traer consigo"
+      "es": "traer consigo",
+      "audio": "audio/piper-thorsten-18b85bf570a1a3e01052.mp3"
     },
     {
       "id": "verb-40-mitnehmen",
       "family": "03 · Dificultad 3",
       "de": "mitnehmen",
-      "es": "llevarse / llevar consigo"
+      "es": "llevarse / llevar consigo",
+      "audio": "audio/piper-thorsten-e3db3c0f8a2452650d40.mp3"
     },
     {
       "id": "verb-40-aufstehen",
       "family": "03 · Dificultad 3",
       "de": "aufstehen",
-      "es": "levantarse"
+      "es": "levantarse",
+      "audio": "audio/piper-thorsten-3003bdc228aafc2cd4ee.mp3"
     },
     {
       "id": "verb-40-anfangen",
       "family": "03 · Dificultad 3",
       "de": "anfangen",
-      "es": "empezar"
+      "es": "empezar",
+      "audio": "audio/piper-thorsten-f11617fbf2e8496e1035.mp3"
     },
     {
       "id": "verb-40-einkaufen",
       "family": "03 · Dificultad 3",
       "de": "einkaufen",
-      "es": "hacer la compra"
+      "es": "hacer la compra",
+      "audio": "audio/piper-thorsten-8bf19962db2d1fc6163d.mp3"
     },
     {
       "id": "verb-40-aufmachen",
       "family": "03 · Dificultad 3",
       "de": "aufmachen",
-      "es": "abrir"
+      "es": "abrir",
+      "audio": "audio/piper-thorsten-c2a6f143d4d32f0f77de.mp3"
     },
     {
       "id": "verb-40-ausmachen",
       "family": "04 · Dificultad 4",
       "de": "ausmachen",
-      "es": "apagar"
+      "es": "apagar",
+      "audio": "audio/piper-thorsten-c9577218cfbae549b638.mp3"
     },
     {
       "id": "verb-40-anrufen",
       "family": "04 · Dificultad 4",
       "de": "anrufen",
-      "es": "llamar por teléfono"
+      "es": "llamar por teléfono",
+      "audio": "audio/piper-thorsten-48b5c857bebb092aef3a.mp3"
     },
     {
       "id": "verb-40-aufräumen",
       "family": "04 · Dificultad 4",
       "de": "aufräumen",
-      "es": "ordenar / recoger"
+      "es": "ordenar / recoger",
+      "audio": "audio/piper-thorsten-8ffb38ee99234e8de647.mp3"
     },
     {
       "id": "verb-40-abwaschen",
       "family": "04 · Dificultad 4",
       "de": "abwaschen",
-      "es": "lavar los platos"
+      "es": "lavar los platos",
+      "audio": "audio/piper-thorsten-0919ae9f40731d6952e1.mp3"
     },
     {
       "id": "verb-40-zeigen",
       "family": "04 · Dificultad 4",
       "de": "zeigen",
-      "es": "mostrar / indicar"
+      "es": "mostrar / indicar",
+      "audio": "audio/piper-thorsten-46c96d17bab4baad86e1.mp3"
     },
     {
       "id": "verb-40-üben",
       "family": "04 · Dificultad 4",
       "de": "üben",
-      "es": "practicar"
+      "es": "practicar",
+      "audio": "audio/piper-thorsten-9f2aaaa62593233232d3.mp3"
     },
     {
       "id": "verb-40-müssen",
       "family": "04 · Dificultad 4",
       "de": "müssen",
-      "es": "tener que / deber por necesidad"
+      "es": "tener que / deber por necesidad",
+      "audio": "audio/piper-thorsten-5e6e2b33d6e8ae856678.mp3"
     },
     {
       "id": "verb-40-dürfen",
       "family": "04 · Dificultad 4",
       "de": "dürfen",
-      "es": "poder por permiso / tener permiso"
+      "es": "poder por permiso / tener permiso",
+      "audio": "audio/piper-thorsten-0bd0a852b8dfe843655e.mp3"
     },
     {
       "id": "verb-40-sollen",
       "family": "04 · Dificultad 4",
       "de": "sollen",
-      "es": "deber por encargo o recomendación"
+      "es": "deber por encargo o recomendación",
+      "audio": "audio/piper-thorsten-d1759198baa0eef62dd5.mp3"
     },
     {
       "id": "verb-40-glauben",
       "family": "04 · Dificultad 4",
       "de": "glauben",
-      "es": "creer"
+      "es": "creer",
+      "audio": "audio/piper-thorsten-fdfc3d156a1099dec19c.mp3"
     }
   ]
 }
