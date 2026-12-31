@@ -14,30 +14,12 @@
     },
     {
       "kind": "deck",
-      "id": "nouns-a1-100",
-      "name": "Alemán · 100 sustantivos",
-      "description": "100 sustantivos básicos repartidos en diez temas.",
-      "file": "decks/nouns-a1-100.json",
-      "words": 100,
-      "version": 1
-    },
-    {
-      "kind": "deck",
       "id": "phrases-a1-100",
       "name": "Alemán · 100 frases fáciles",
       "description": "100 frases fáciles en dos niveles de dificultad.",
       "file": "decks/phrases-a1-100.json",
       "words": 100,
       "version": 2
-    },
-    {
-      "kind": "theory",
-      "id": "gramatica",
-      "name": "Gramática alemana",
-      "description": "Interrogativos, artículos, verbos y otras reglas con ejemplos.",
-      "file": "teoria/gramatica.json",
-      "sections": 13,
-      "version": 1
     },
     {
       "kind": "deck",
@@ -47,15 +29,6 @@
       "file": "decks/verbs-40.json",
       "words": 40,
       "version": 3
-    },
-    {
-      "kind": "deck",
-      "id": "gramatica",
-      "name": "Gramática",
-      "description": "148 tarjetas en 10 submazos. Frase de apoyo hasta acertar; vuelve tras un fallo. Audio de cada palabra.",
-      "file": "decks/gramatica.json",
-      "words": 148,
-      "version": 1
     },
     {
       "kind": "deck",
@@ -74,15 +47,6 @@
       "file": "decks/gramatica_correccion.json",
       "words": 148,
       "version": 3
-    },
-    {
-      "kind": "deck",
-      "id": "nouns-100-v2",
-      "name": "100 sustantivos v2",
-      "description": "Vocabulario revisado por temas, con audio alemán. Artículo, género y plurales de uso habitual.",
-      "file": "decks/nouns-100-v2.json",
-      "words": 100,
-      "version": 1
     },
     {
       "kind": "deck",
